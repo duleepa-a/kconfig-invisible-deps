@@ -23,7 +23,7 @@ text, unclass, _ = netdep.parse_text_refs(obj, 'classify_cases.o', res, lay.fiel
 data, _ = netdep.parse_data_refs(obj, 'classify_cases.o', res, lay.field_path)
 rows = text + data
 
-exp_re = re.compile(r'//\s*EXPECT:\s*(\S+)\s+(\S+)(?:\s+field=(\S+))?')
+exp_re = re.compile(r'^\s*//\s*EXPECT:\s*(\S+)\s+(\S+)(?:\s+field=(\S+))?')
 bad = 0
 for line in open(os.path.join(here, 'classify_cases.c')):
     m = exp_re.search(line)
