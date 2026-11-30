@@ -107,8 +107,8 @@ You need:
 | **Time** | The kernel build is the slow step: expect tens of minutes on a 12-core machine (not timed precisely). Extraction takes a few minutes. |
 
 Software inside the container (already installed by the provided Dockerfile): Ubuntu 18.04, gcc 7.5, GNU make,
-binutils (`readelf`, `objdump`, `nm`), Python 3.6, git. All scripts use only the Python standard library
-(no `pip install` needed).
+binutils (`readelf`, `objdump`, `nm`), Python 3.6, git. Extraction and matching use only the Python
+standard library. The optional `kconfig_sep.py` assignment check also requires `kconfiglib`.
 
 ---
 
@@ -269,7 +269,7 @@ python3 /Cozart/research/netdep/netdep.py --root /work/linux-cosmic \
 ```
 
 Each run prints progress (`200/1870 objects processed`, ...) and finishes with a line like
-`done: 39624 global symbols, 207254 reference sites, 14 unclassified instructions, ...`.
+`done: 39624 global symbols, 242504 reference sites, 0 unclassified instructions, ...`.
 It writes `globals.tsv` (every global variable and where it is defined), `xref.tsv` (every place that
 reads or writes one) and `unclassified.txt` (instructions it could not classify; should be small).
 
@@ -572,28 +572,57 @@ The resulting table is `results/positive_control.tsv` (filled in by hand).
 
 ## 9. Numbers you should get
 
-For the pinned kernel (commit `66e4c0b79`), Cozart's `base.config`, and the option list from Step 10.
-If yours differ, first re-check the commit, the config hash (Step 5) and the object counts (Step 6).
+The verified **29 November 2026** run used the pinned kernel (`66e4c0b79`), the retained reference
+objects, the same resolved base configuration (SHA-256 starts `dbbaf4cff8ee83fa`), and the historical
+composed nginx option list. It re-extracted both populations and ran all three matching scopes with
+the current default options. The kernel was not rebuilt and QEMU witnesses were not rerun.
 
 | | boot, `net/` | lazy, `net/` | boot, `fs/` |
 |---|---|---|---|
-| F0 definitions / distinct symbols | 33,125 / 31,046 | 33,125 / 31,046 | 53,847 / 51,032 |
-| F1 symbols with a writer | 212 | 315 | 340 |
-| F2 also read in reader dir | 76 | 117 | 151 |
-| F3 cross-object pairs | 4,103 | 3,561 | 2,396 |
-| F4 pairs surviving | 1,817 | 2,764 | 611 |
-| F5 pairs = rows in `candidates.tsv` | 1,739 | 2,610 | 126 |
-| F6 / F7 / F8 flagged pairs | 17 / 58 / 706 | 13 / 84 / 1,100 | 1 / 0 / 36 |
-| F9 exposed pairs | 2 | 12 | 0 |
-| Distinct variables in `candidates.tsv` | 34 | 42 | 4 |
+| Candidate function-pair rows | 244 | 488 | 26 |
+| Distinct candidate symbols | 34 | 44 | 3 |
+| F5 surviving site pairs | 923 | 1,405 | 85 |
+| F9 exposed site pairs | 2 | 12 | 0 |
 
-Extraction: 39,624 symbols and 207,254 reference sites (net/kernel/mm/lib), 67,257 and 386,851 (with `fs/`).
+There are **758 rows across 50 distinct symbols** in the combined output. Function-pair rows collapse
+multiple access sites; do not compare their count directly with historical site-pair rows.
 
-The `allyesconfig` variant (section 7) gives: 2,008 objects; boot F5 = 2,657 pairs (34 distinct symbols);
-lazy F5 = 1,959 pairs (42 distinct symbols).
+| Extraction population | Objects after exclusions | Definitions | Reference sites |
+|---|---:|---:|---:|
+| `net/kernel/mm/lib` | 1,870 | 39,624 | 242,504 |
+| with `fs/` | 3,026 | 67,257 | 447,818 |
 
-A complete reference run, with hashes and the exact commands, is in `results/run_20260925_004337/`
-(see its `run_info.txt`).
+Both extractions reported zero unclassified instructions. That is coverage of the classifier's
+categories, not proof of correctness; unresolved section-relative relocations are still dropped.
+
+Results: [report](results/run_20261129_verified/report.txt),
+[counts and comparisons](results/run_20261129_verified/comparison/counts.csv),
+[readable candidates](results/run_20261129_verified/readable.csv),
+[distinct symbols](results/run_20261129_verified/distinct_variables.csv), and
+[commands, inputs and tool hashes](results/run_20261129_verified/manifest.json).
+Historical annotations are carried forward, not re-audited: 23 rows across six symbols have no verdict.
+
+Reproduce the verification in the existing reference container with a **new** output directory:
+
+```bash
+python3 /Cozart/research/netdep/verify_pipeline.py --root /work/cz --out /work/run_new_verification
+```
+
+The runner checks the reference inputs, runs all three regression checks, freezes its tools and inputs,
+extracts both populations, runs current and legacy matching, exports CSVs, and runs Kconfig assignment
+checks. It requires the retained build and supporting inputs in `/work`; see `--help`.
+
+### Historical comparison
+
+The saved September run (`results/run_20260925_004337/`) contains **1,723 / 2,608 / 126** site-pair rows
+and **17 / 27 / 0** exposed pairs for boot/lazy/fs. Current `--legacy` on those archived extraction
+tables instead gives **1,739 / 2,610 / 126** rows and **2 / 12 / 0** exposed pairs: Makefile-condition
+resolution has improved and is not reverted by `--legacy`. The fs output matches on all original
+columns after source-path normalization; boot/lazy do not. Fresh extraction plus `--legacy` gives
+**1,075 / 6,737 / 96** rows, so the flag alone cannot reproduce historical numbers.
+
+The earlier `allyesconfig` variant (section 7) reported 2,008 objects; boot F5 = 2,657 pairs (34 symbols)
+and lazy F5 = 1,959 pairs (42 symbols). That variant was not rerun in November.
 
 ---
 
@@ -606,16 +635,18 @@ column), `netdep.py --self-test`, `match.py --include-indirect`, `match.py --fie
 `xref.tsv` also has `addr`, `off`, `field`, `sym_bind`, `guard`; `globals.tsv` has `value`, `sec_flags`.
 
 `match.py` now matches symbols by linkage and defining object, not by bare name, and writes one row per
-(symbol, writer function, reader function). **The numbers in section 9 come from the earlier name-based matching:**
-re-extract with the current `netdep.py` and add `--legacy` to `match.py` to reproduce them. F6-F9 are ranking
+(symbol, writer function, reader function). Section 9 distinguishes the current results from historical
+site-pair results; `--legacy` does not revert extractor or Makefile-resolver changes. F6-F9 are ranking
 features, not validation; `score_validation.py` compares them with the manual verdicts. After `match.py`, run
-`kconfig_sep.py --root <tree> --candidates candidates.tsv --out verdicts.tsv` for the Kconfig-solver check of F5.
+`kconfig_sep.py --root <tree> --candidates candidates.tsv --out verdicts.tsv` for a Kconfig assignment
+attempt. This is not an exhaustive solver: its `no` means this attempt did not find a separation.
 
 * The tools list **structural possibilities** (a writer and a reader that a build configuration could separate).
   They do not show that any of them fails at run time.
 * F5 compares Makefile conditions **as text**. It ignores Kconfig `depends on` / `select`. Two options that look
   independent may in fact be forced together. Step 13's `olddefconfig` experiment, or reading the Kconfig
-  entries, is the real check. No script solves Kconfig for you.
+  entries, provides stronger evidence. `kconfig_sep.py` tries assignments and reads their resolved values;
+  it does not prove inseparability or validate linking, loading, or runtime reachability.
 * F8 (no guard seen) is weak and produced only false alarms in the Cozart-exposed rows.
 * Only global variables and function pointers that appear as ELF symbols are seen. Per-namespace struct fields,
   registration state, initialisation-order races and calls through function pointers are **not** covered.
@@ -648,6 +679,7 @@ features, not validation; `score_validation.py` compares them with the manual ve
 | Path | What it is |
 |---|---|
 | `netdep.py` | Reads `.o` files; writes `globals.tsv`, `xref.tsv`, `unclassified.txt`. |
+| `verify_pipeline.py` | Checks the retained reference build, runs tests and fresh extraction/matching, and saves provenance and historical comparisons (section 9). |
 | `match.py` | The F0 to F9 filter; writes `candidates.tsv`, `funnel.txt`. |
 | `makefile_cond.py` | Works out which `CONFIG_*` options gate a source file, following the Makefile hierarchy. Used by `match.py`. |
 | `join_makefile_continuations.py` | Joins `\`-continued Makefile lines (Step 4). |

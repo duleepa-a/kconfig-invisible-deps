@@ -32,9 +32,10 @@ Supported target: x86-64, AT&T-syntax `objdump` output, Linux kernel objects bui
 ## Matching funnel (`match.py`), items 19-42
 
 Default behaviour changed with these fixes; `match.py --legacy` restores the previous name-matching and the
-previous F6/F7/F8 definitions so the numbers in README section 9 can be reproduced. The `--legacy` equivalence is
-argued from the code and covered by `tests/test_match.py`, but has **not** been checked against the real
-kernel extraction yet. Re-extract with the current `netdep.py` (it adds `sym_bind`, `value`, `sec_flags`, `guard`);
+previous F6/F7/F8 definitions, but does not revert extractor or Makefile-resolver changes. The November 2026
+verification found exact historical equivalence only for fs on archived extraction: boot/lazy differ due
+to the newer build conditions. See README section 9 and `results/run_20261129_verified/comparison/`.
+Re-extract with the current `netdep.py` (it adds `sym_bind`, `value`, `sec_flags`, `guard`);
 against an older `xref.tsv` (no `sym_bind`) `match.py` warns and falls back to name matching.
 
 | # | Limitation | Status | What was done / what remains |
@@ -49,7 +50,7 @@ against an older `xref.tsv` (no `sym_bind`) `match.py` warns and falls back to n
 | 26 | F3 assumes different objects are separable | open | F3 is only a structural prefilter; Kbuild may always build the two objects together. F5 and the solver step, not F3, carry the build-condition reasoning. |
 | 27 | F4 is not a link test | open | F4 means "a definition lives in another object". Nothing links the proposed configuration; build it and inspect symbol resolution and module/built-in compatibility before relying on a candidate. |
 | 28 | F4 misses `#ifdef`-removed initializers in one source file | open here, separate path | A writer and definition in the same object are skipped by the cross-unit check by design. That case is covered by `match_p1b.py` / `guardmap.py`, not by this funnel. |
-| 29 | F5 compares expressions | mitigated | F5 stays a textual prefilter. `kconfig_sep.py` is the real check and now asks *definition present AND reader present AND writer absent* against Kconfig; run it on `candidates.tsv`. It is a separate step, not folded into `match.py`, and has not been run since this change. |
+| 29 | F5 compares expressions | mitigated | F5 stays a textual prefilter. `kconfig_sep.py` attempts *definition present AND reader present AND writer absent* against Kconfig. Run on all three current populations in November 2026. It tries one assignment strategy, not an exhaustive search: `no` is failure to find a witness, not proof of inseparability. Linking and runtime reachability remain unchecked. |
 | 30 | Intra-file preprocessor conditions | opt-in | `--ifdef-guards` reads the writer/reader source lines under `--root`, computes their presence conditions with `guardmap.py`, and adds `writer_ifdef`, `reader_ifdef`, `ifdef_separable` (yes/no/unknown, combined with the Makefile gates). Unreadable files give `unknown`, never a guess. The DWARF line can point into an inlined header, in which case the condition is that header line's. Not run on real sources yet. |
 | 31 | F6 counts ADDR as writers | fixed | F6 counts only writes (direct and inferred); `addr_taken` reports address escape separately. |
 | 32 | F6 counts sites, not paths | mitigated | F6 counts distinct writer *functions* (`n_writer_funcs`), so several stores in one function are one writer. Callers of a shared helper and path feasibility are not modelled. |
@@ -73,20 +74,26 @@ against an older `xref.tsv` (no `sym_bind`) `match.py` warns and falls back to n
   protects the use.
 * Per-CPU variables (`%gs:` accesses) are recognised as memory operands; per-CPU offsets are not resolved to a
   CPU-specific object.
-* `xref.tsv` gains `addr`, `off`, `field` (appended; the first nine columns are unchanged). Expect small,
-  explainable differences from the numbers in README section 9: reclassified `or`-family and `add $imm` sites,
-  newly resolved section-relative references, and new `INDIRECT_CALL_READ` rows. The README numbers have not been
-  regenerated for this change.
+* `xref.tsv` gains `addr`, `off`, `field` (appended; the first nine columns are unchanged). November's fresh
+  extraction has 242,504 / 447,818 references versus 207,254 / 386,851 in September. Access-class comparisons
+  are saved in `results/run_20261129_verified/comparison/summary.json`. Changes include newly resolved
+  section-relative references, indirect calls split from CALL, and reclassified arithmetic/store sites.
 
 ## How this was checked
 
-* `python3 netdep.py --self-test`: labeled instruction table, relocation-role/offset arithmetic, section-relative
-  resolution, register tracking, branch-target reset. Run locally; passes.
-* `sh tests/run_classify_cases.sh`: compiles `tests/classify_cases.c` and checks extractor output (including
-  struct fields and a static ops table). Needs a Linux/ELF toolchain; **not run yet** (the dev machine only has a
-  Windows MinGW toolchain, which produces PE objects).
-* `python3 tests/test_match.py`: synthetic extraction covering linkage-aware identity, aliases, section flags,
-  F6/F7/F8/F9 changes, dedupe, evidence labels and `--legacy`. Run locally; passes.
-* `python3 score_validation.py`: smoke-tested on made-up rows only; not yet run on real candidates.
-* Not yet done: a full kernel re-extraction, an old-vs-new comparison of `xref.tsv` by access class, a check that
-  `match.py --legacy` reproduces README section 9, and a run of `kconfig_sep.py` (needs kconfiglib and the tree).
+Verified in the Linux container on 29 November 2026; logs and frozen tools are in
+`results/run_20261129_verified/`.
+
+* `python3 netdep.py --self-test`: all 49 labeled instruction cases and supporting assertions pass.
+* `sh tests/run_classify_cases.sh`: all 14 compiler-generated expectations pass with gcc 7.5.0,
+  including struct fields and a static ops table. Fixed the harness to ignore the documentation's
+  inline `EXPECT` example; it previously counted the example as a failing case.
+* `python3 tests/test_match.py`: all matcher regression checks pass.
+* Fresh extraction of both reference populations, all three matching scopes, access-class comparison,
+  and legacy matching on both fresh and archived extraction completed. Legacy caveats are described above.
+* `score_validation.py` ran on the fresh candidates: 735 historically labeled rows, two positive rows
+  for the same known `nf_ipv6_ops` reader, and 23 unlabeled rows. Historical labels were not re-audited.
+* `kconfig_sep.py` completed on all three scopes using Kconfiglib 14.1.0; treat its outputs as assignment
+  attempts, not SAT/UNSAT proofs.
+* Still not done in this verification: a new kernel build, QEMU replay, full-population `--dwarf-fields`,
+  opt-in field/indirect/ifdef matching, a fresh manual audit, or exhaustive Kconfig solving.
