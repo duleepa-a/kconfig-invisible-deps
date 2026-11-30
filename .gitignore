@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+
+# Portable exports duplicate the versioned, unpacked experiment bundles.
+/netdep/results/run_*.tar.gz

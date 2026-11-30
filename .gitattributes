@@ -1,0 +1,5 @@
+# Linux regression scripts must remain runnable after a Windows checkout.
+*.sh text eol=lf
+
+# Frozen evidence includes checksums over exact bytes, including CSV line endings.
+netdep/results/run_20261129_verified/** -text
