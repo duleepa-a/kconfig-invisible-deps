@@ -1,0 +1,14 @@
+pairs: 488   distinct symbols: 44
+separable by solver:   232 pairs, 8 symbols
+NOT separable:         256 pairs
+unknown (symbol absent from Kconfig): 0 symbols
+
+symbols still separable:
+   arp_tbl
+   br_fdb_test_addr_hook
+   br_should_route_hook
+   init_net
+   netlabel_mgmt_protocount
+   node_states
+   nr_online_nodes
+   system_freezing_cnt

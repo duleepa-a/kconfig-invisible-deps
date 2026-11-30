@@ -1,0 +1,15 @@
+ok   g_store    STORE                              
+ok   g_rmw      RMW                                
+ok   g_cas      RMW                                
+ok   g_handler  INDIRECT_CALL_READ                 
+ok   g_handler  STORE                              
+ok   cb         ADDR                               
+ok   g_state    STORE                              field=enabled
+ok   g_state    LOAD|LOAD_GUARD|INDIRECT_CALL_READ field=handler
+ok   g_guard    LOAD_GUARD|LOAD                    
+ok   g_arr      STORE                              
+ok   s_cnt      RMW|LOAD|STORE                     
+ok   g_bits     RMW                                
+ok   cb         DATAREF                            
+
+0 unclassified instructions

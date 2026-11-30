@@ -1,0 +1,51 @@
+﻿symbol,runs,pairs,distinct_writers,distinct_readers,defined_in,section,definition_built_when,writer_built_when
+init_net,boot+fs+lazy,528,6,92,net/core/net_namespace.o,.data,CONFIG_NET,CONFIG_INET | CONFIG_SYSCTL and CONFIG_INET | CONFIG_SYSCTL and CONFIG_NET
+xt_recseq,lazy,24,6,6,net/netfilter/x_tables.o,.data..percpu,CONFIG_NETFILTER_XTABLES and CONFIG_NETFILTER,CONFIG_IP6_NF_IPTABLES and CONFIG_NETFILTER and CONFIG_NET | CONFIG_IP_NF_ARPTABLES and CONFIG_NETFILTER and CONFIG_INET | CONFIG_IP_NF_IPTABLES and CONFIG_NETFILTER and CONFIG_INET
+totalram_pages,boot+fs,21,1,21,mm/page_alloc.o,.data..read_mostly,obj-y,CONFIG_HAVE_MEMBLOCK
+nf_ipv6_ops,boot+lazy,20,2,10,net/netfilter/core.o,.data..read_mostly,CONFIG_NETFILTER,CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET
+system_freezing_cnt,lazy,12,3,4,kernel/freezer.o,.bss,CONFIG_FREEZER,CONFIG_CGROUP_FREEZER and CONFIG_CGROUPS
+nfnl_ct_hook,boot+lazy,10,2,5,net/netfilter/core.o,.data..read_mostly,CONFIG_NETFILTER,CONFIG_NF_CT_NETLINK and CONFIG_NETFILTER
+nf_nat_sip_hooks,boot+lazy,10,2,5,net/netfilter/nf_conntrack_sip.o,.bss,CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER,CONFIG_NF_NAT_SIP and CONFIG_NETFILTER
+pingv6_ops,boot+lazy,8,2,4,net/ipv4/ping.o,.bss,CONFIG_INET,CONFIG_IPV6 and CONFIG_NET
+rps_cpu_mask,lazy,8,1,8,net/core/dev.o,.data..read_mostly,CONFIG_NET,CONFIG_SYSCTL and CONFIG_NET
+node_states,lazy,8,4,2,mm/page_alloc.o,.data..read_mostly,obj-y,CONFIG_MEMORY_HOTPLUG
+rps_sock_flow_table,lazy,8,1,8,net/core/dev.o,.data..read_mostly,CONFIG_NET,CONFIG_SYSCTL and CONFIG_NET
+arp_tbl,lazy,7,1,7,net/ipv4/arp.o,.data,CONFIG_INET,CONFIG_ATM_CLIP and CONFIG_ATM
+ipv6_stub,boot,6,1,6,net/ipv6/addrconf_core.o,.data..read_mostly,CONFIG_NET,CONFIG_IPV6 and CONFIG_NET
+nf_nat_hook,boot+lazy,6,2,3,net/netfilter/core.o,.data..read_mostly,CONFIG_NETFILTER,CONFIG_NF_NAT and CONFIG_NETFILTER
+nf_skb_duplicated,lazy,6,2,4,net/netfilter/core.o,.data..percpu,CONFIG_NETFILTER,CONFIG_NF_DUP_IPV4 and CONFIG_NETFILTER and CONFIG_INET | CONFIG_NF_DUP_IPV6 and CONFIG_NETFILTER and CONFIG_NET
+__fib6_flush_trees,boot,4,1,4,net/ipv6/addrconf_core.o,.bss,CONFIG_NET,CONFIG_IPV6 and CONFIG_NET
+set_h225_addr_hook,boot+lazy,4,2,2,net/netfilter/nf_conntrack_h323_main.o,.data..read_mostly,CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER,CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET
+nf_ct_timeout_put_hook,boot+lazy,4,2,2,net/netfilter/nf_conntrack_timeout.o,.data..read_mostly,CONFIG_NF_CONNTRACK_TIMEOUT and CONFIG_NF_CONNTRACK and CONFIG_NETFILTER,CONFIG_NF_CT_NETLINK_TIMEOUT and CONFIG_NETFILTER
+nf_ct_hook,lazy,4,2,2,net/netfilter/core.o,.data..read_mostly,CONFIG_NETFILTER,CONFIG_NF_CONNTRACK and CONFIG_NETFILTER
+bpfilter_process_sockopt,boot+lazy,3,3,1,net/ipv4/bpfilter/sockopt.o,.bss,CONFIG_BPFILTER and CONFIG_INET,CONFIG_BPFILTER_UMH and CONFIG_BPFILTER
+default_qdisc_ops,lazy,3,1,3,net/sched/sch_generic.o,.data,CONFIG_NET,CONFIG_NET_SCHED and CONFIG_NET
+nr_online_nodes,lazy,3,3,1,mm/page_alloc.o,.data..read_mostly,obj-y,CONFIG_MEMORY_HOTPLUG
+nat_q931_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_h323_main.o,.data..read_mostly,CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER,CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET
+nf_nat_snmp_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_snmp.o,.bss,CONFIG_NF_CONNTRACK_SNMP and CONFIG_NETFILTER,CONFIG_NF_NAT_SNMP_BASIC and CONFIG_NETFILTER and CONFIG_INET
+br_fdb_test_addr_hook,boot+lazy,2,2,1,net/core/dev.o,.data..read_mostly,CONFIG_NET,CONFIG_BRIDGE
+nf_nat_ftp_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_ftp.o,.bss,CONFIG_NF_CONNTRACK_FTP and CONFIG_NETFILTER,CONFIG_NF_NAT_FTP and CONFIG_NETFILTER
+nf_br_ops,boot+lazy,2,2,1,net/bridge/br_device.o,.data..read_mostly,CONFIG_BRIDGE,CONFIG_BRIDGE_NETFILTER and CONFIG_BRIDGE
+br_should_route_hook,boot+lazy,2,2,1,net/bridge/br_input.o,.data..read_mostly,CONFIG_BRIDGE,CONFIG_BRIDGE_EBT_BROUTE and CONFIG_NETFILTER and CONFIG_BRIDGE
+set_sig_addr_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_h323_main.o,.data..read_mostly,CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER,CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET
+set_ras_addr_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_h323_main.o,.data..read_mostly,CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER,CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET
+nat_rtp_rtcp_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_h323_main.o,.data..read_mostly,CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER,CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET
+nat_t120_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_h323_main.o,.data..read_mostly,CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER,CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET
+nat_h245_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_h323_main.o,.data..read_mostly,CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER,CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET
+nat_callforwarding_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_h323_main.o,.data..read_mostly,CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER,CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET
+nf_nat_pptp_hook_outbound,boot+lazy,2,2,1,net/netfilter/nf_conntrack_pptp.o,.data..read_mostly,CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER,CONFIG_NF_NAT_PPTP and CONFIG_NETFILTER and CONFIG_INET
+nf_nat_pptp_hook_inbound,boot+lazy,2,2,1,net/netfilter/nf_conntrack_pptp.o,.data..read_mostly,CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER,CONFIG_NF_NAT_PPTP and CONFIG_NETFILTER and CONFIG_INET
+nf_nat_pptp_hook_exp_gre,boot+lazy,2,2,1,net/netfilter/nf_conntrack_pptp.o,.data..read_mostly,CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER,CONFIG_NF_NAT_PPTP and CONFIG_NETFILTER and CONFIG_INET
+nf_nat_pptp_hook_expectfn,boot+lazy,2,2,1,net/netfilter/nf_conntrack_pptp.o,.data..read_mostly,CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER,CONFIG_NF_NAT_PPTP and CONFIG_NETFILTER and CONFIG_INET
+nf_nat_amanda_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_amanda.o,.data..read_mostly,CONFIG_NF_CONNTRACK_AMANDA and CONFIG_NETFILTER,CONFIG_NF_NAT_AMANDA and CONFIG_NETFILTER
+nf_nat_irc_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_irc.o,.data..read_mostly,CONFIG_NF_CONNTRACK_IRC and CONFIG_NETFILTER,CONFIG_NF_NAT_IRC and CONFIG_NETFILTER
+nf_nat_tftp_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_tftp.o,.data..read_mostly,CONFIG_NF_CONNTRACK_TFTP and CONFIG_NETFILTER,CONFIG_NF_NAT_TFTP and CONFIG_NETFILTER
+nf_ct_timeout_find_get_hook,boot+lazy,2,2,1,net/netfilter/nf_conntrack_timeout.o,.data..read_mostly,CONFIG_NF_CONNTRACK_TIMEOUT and CONFIG_NF_CONNTRACK and CONFIG_NETFILTER,CONFIG_NF_CT_NETLINK_TIMEOUT and CONFIG_NETFILTER
+netlabel_mgmt_protocount,lazy,2,2,1,net/netlabel/netlabel_mgmt.o,.bss,CONFIG_NETLABEL,CONFIG_IPV6 and CONFIG_NETLABEL
+iptun_encaps,lazy,2,2,1,net/ipv4/ip_tunnel_core.o,.data..read_mostly,CONFIG_INET,CONFIG_NET_IP_TUNNEL and CONFIG_INET
+ip_ct_attach,lazy,2,2,1,net/netfilter/core.o,.data..read_mostly,CONFIG_NETFILTER,CONFIG_NF_CONNTRACK and CONFIG_NETFILTER
+crc32c_csum_stub,boot,1,1,1,net/core/skbuff.o,.data..read_mostly,CONFIG_NET,CONFIG_IP_SCTP
+ipv6_bpf_stub,boot,1,1,1,net/core/filter.o,.data..read_mostly,CONFIG_NET,CONFIG_IPV6 and CONFIG_NET
+dev_tx_weight,lazy,1,1,1,net/core/dev.o,.data..read_mostly,CONFIG_NET,CONFIG_SYSCTL and CONFIG_NET
+dev_rx_weight,lazy,1,1,1,net/core/dev.o,.data..read_mostly,CONFIG_NET,CONFIG_SYSCTL and CONFIG_NET
+totalcma_pages,fs,1,1,1,mm/page_alloc.o,.data..read_mostly,obj-y,CONFIG_CMA

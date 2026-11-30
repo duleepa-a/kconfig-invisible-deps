@@ -1,0 +1,460 @@
+{
+  "extraction": {
+    "net": {
+      "archived": {
+        "definitions": 39624,
+        "references": 207254,
+        "access_classes": {
+          "ADDR": 9247,
+          "CALL": 164705,
+          "DATAREF": 8271,
+          "LOAD": 18724,
+          "LOAD_GUARD": 4627,
+          "RMW": 363,
+          "STORE": 1303,
+          "UNKNOWN": 14
+        }
+      },
+      "current": {
+        "definitions": 39624,
+        "references": 242504,
+        "access_classes": {
+          "ADDR": 24858,
+          "CALL": 160662,
+          "DATAREF": 16302,
+          "INDIRECT_CALL_READ": 4043,
+          "IND_LOAD": 203,
+          "IND_STORE": 70,
+          "LOAD": 25405,
+          "LOAD_GUARD": 5324,
+          "RMW": 1376,
+          "STORE": 4261
+        }
+      }
+    },
+    "fs": {
+      "archived": {
+        "definitions": 67257,
+        "references": 386851,
+        "access_classes": {
+          "ADDR": 14619,
+          "CALL": 313493,
+          "DATAREF": 13166,
+          "LOAD": 32773,
+          "LOAD_GUARD": 10529,
+          "RMW": 559,
+          "STORE": 1634,
+          "UNKNOWN": 78
+        }
+      },
+      "current": {
+        "definitions": 67257,
+        "references": 447818,
+        "access_classes": {
+          "ADDR": 44673,
+          "CALL": 304764,
+          "DATAREF": 28666,
+          "INDIRECT_CALL_READ": 8729,
+          "IND_LOAD": 279,
+          "IND_STORE": 78,
+          "LOAD": 41844,
+          "LOAD_GUARD": 11341,
+          "RMW": 1887,
+          "STORE": 5557
+        }
+      }
+    }
+  },
+  "runs": {
+    "boot": {
+      "archived": {
+        "rows": 1723,
+        "symbols": 31,
+        "funnel": {
+          "F0_definitions": 33125,
+          "F0_distinct_symbols": 31046,
+          "F1_symbols_with_init_writer": 212,
+          "F2_symbols_with_init_writer_and_net_reader": 76,
+          "F3_cross_unit_pairs": 4103,
+          "F4_link_error_filter_survives": 1817,
+          "F5_kconfig_separable_pairs": 1723,
+          "F6_sole_writer_pairs": 1,
+          "F7_risky_section_pairs": 54,
+          "F8_unguarded_reader_pairs": 690,
+          "F9_cozart_exposed_pairs": 17,
+          "candidates_total": 1723
+        }
+      },
+      "current": {
+        "rows": 244,
+        "symbols": 34,
+        "funnel": {
+          "F0_definitions": 17793,
+          "F0_distinct_symbols": 17790,
+          "F0_global": 1769,
+          "F0_weak": 13,
+          "F0_local": 16011,
+          "F0_other_binding": 0,
+          "F0_excluded_read_only": 21831,
+          "F1_symbols_with_init_writer": 211,
+          "F2_symbols_with_init_writer_and_net_reader": 75,
+          "F3_cross_unit_pairs": 3064,
+          "F4_link_error_filter_survives": 986,
+          "F5_kconfig_separable_pairs": 923,
+          "F6_sole_writer_pairs": 17,
+          "F7_risky_section_pairs": 58,
+          "F8_unguarded_reader_pairs": 717,
+          "F9_cozart_exposed_pairs": 2,
+          "F9_writer_module_unloaded_pairs": 0,
+          "candidates_total": 244,
+          "candidates_distinct_symbols": 34,
+          "candidates_distinct_writer_funcs": 23,
+          "candidates_distinct_reader_funcs": 150
+        },
+        "added_symbols": [
+          "__fib6_flush_trees",
+          "ipv6_bpf_stub",
+          "ipv6_stub"
+        ],
+        "removed_symbols": []
+      },
+      "legacy_fresh": {
+        "rows": 1075,
+        "symbols": 42,
+        "funnel": {
+          "F0_definitions": 33125,
+          "F0_distinct_symbols": 31046,
+          "F0_global": 1771,
+          "F0_weak": 13,
+          "F0_local": 31341,
+          "F0_other_binding": 0,
+          "F0_excluded_read_only": 6499,
+          "F1_symbols_with_init_writer": 657,
+          "F2_symbols_with_init_writer_and_net_reader": 226,
+          "F3_cross_unit_pairs": 3216,
+          "F4_link_error_filter_survives": 1138,
+          "F5_kconfig_separable_pairs": 1075,
+          "F6_sole_writer_pairs": 17,
+          "F7_risky_section_pairs": 125,
+          "F8_unguarded_reader_pairs": 980,
+          "F9_cozart_exposed_pairs": 2,
+          "F9_writer_module_unloaded_pairs": 0,
+          "candidates_total": 1075,
+          "candidates_distinct_symbols": 42,
+          "candidates_distinct_writer_funcs": 39,
+          "candidates_distinct_reader_funcs": 200
+        },
+        "added_symbols": [
+          "__fib6_flush_trees",
+          "filter_ops",
+          "info",
+          "ipv6_bpf_stub",
+          "ipv6_stub",
+          "mangle_ops",
+          "mrt_cachep",
+          "ports",
+          "ports_c",
+          "rawtable_ops",
+          "sectbl_ops"
+        ],
+        "removed_symbols": []
+      },
+      "legacy_archived": {
+        "rows": 1739,
+        "symbols": 34,
+        "funnel": {
+          "F0_definitions": 33125,
+          "F0_distinct_symbols": 31046,
+          "F0_global": 1771,
+          "F0_weak": 13,
+          "F0_local": 31341,
+          "F0_other_binding": 0,
+          "F0_excluded_read_only": 6499,
+          "F1_symbols_with_init_writer": 212,
+          "F2_symbols_with_init_writer_and_net_reader": 76,
+          "F3_cross_unit_pairs": 4103,
+          "F4_link_error_filter_survives": 1817,
+          "F5_kconfig_separable_pairs": 1739,
+          "F6_sole_writer_pairs": 17,
+          "F7_risky_section_pairs": 58,
+          "F8_unguarded_reader_pairs": 706,
+          "F9_cozart_exposed_pairs": 2,
+          "F9_writer_module_unloaded_pairs": 0,
+          "candidates_total": 1739,
+          "candidates_distinct_symbols": 34,
+          "candidates_distinct_writer_funcs": 23,
+          "candidates_distinct_reader_funcs": 240
+        },
+        "added_symbols": [
+          "__fib6_flush_trees",
+          "ipv6_bpf_stub",
+          "ipv6_stub"
+        ],
+        "removed_symbols": []
+      }
+    },
+    "lazy": {
+      "archived": {
+        "rows": 2608,
+        "symbols": 41,
+        "funnel": {
+          "F0_definitions": 33125,
+          "F0_distinct_symbols": 31046,
+          "F1_symbols_with_init_writer": 315,
+          "F2_symbols_with_init_writer_and_net_reader": 117,
+          "F3_cross_unit_pairs": 3561,
+          "F4_link_error_filter_survives": 2764,
+          "F5_kconfig_separable_pairs": 2608,
+          "F6_sole_writer_pairs": 13,
+          "F7_risky_section_pairs": 82,
+          "F8_unguarded_reader_pairs": 1098,
+          "F9_cozart_exposed_pairs": 27,
+          "candidates_total": 2608
+        }
+      },
+      "current": {
+        "rows": 488,
+        "symbols": 44,
+        "funnel": {
+          "F0_definitions": 17793,
+          "F0_distinct_symbols": 17790,
+          "F0_global": 1769,
+          "F0_weak": 13,
+          "F0_local": 16011,
+          "F0_other_binding": 0,
+          "F0_excluded_read_only": 21831,
+          "F1_symbols_with_init_writer": 329,
+          "F2_symbols_with_init_writer_and_net_reader": 123,
+          "F3_cross_unit_pairs": 2024,
+          "F4_link_error_filter_survives": 1531,
+          "F5_kconfig_separable_pairs": 1405,
+          "F6_sole_writer_pairs": 36,
+          "F7_risky_section_pairs": 84,
+          "F8_unguarded_reader_pairs": 1072,
+          "F9_cozart_exposed_pairs": 12,
+          "F9_writer_module_unloaded_pairs": 0,
+          "candidates_total": 488,
+          "candidates_distinct_symbols": 44,
+          "candidates_distinct_writer_funcs": 48,
+          "candidates_distinct_reader_funcs": 173
+        },
+        "added_symbols": [
+          "iptun_encaps",
+          "netlabel_mgmt_protocount",
+          "node_states"
+        ],
+        "removed_symbols": []
+      },
+      "legacy_fresh": {
+        "rows": 6737,
+        "symbols": 58,
+        "funnel": {
+          "F0_definitions": 33125,
+          "F0_distinct_symbols": 31046,
+          "F0_global": 1771,
+          "F0_weak": 13,
+          "F0_local": 31341,
+          "F0_other_binding": 0,
+          "F0_excluded_read_only": 6499,
+          "F1_symbols_with_init_writer": 1887,
+          "F2_symbols_with_init_writer_and_net_reader": 872,
+          "F3_cross_unit_pairs": 7360,
+          "F4_link_error_filter_survives": 6867,
+          "F5_kconfig_separable_pairs": 6737,
+          "F6_sole_writer_pairs": 13,
+          "F7_risky_section_pairs": 135,
+          "F8_unguarded_reader_pairs": 1379,
+          "F9_cozart_exposed_pairs": 12,
+          "F9_writer_module_unloaded_pairs": 0,
+          "candidates_total": 6737,
+          "candidates_distinct_symbols": 58,
+          "candidates_distinct_writer_funcs": 128,
+          "candidates_distinct_reader_funcs": 260
+        },
+        "added_symbols": [
+          "__warned.51215",
+          "__warned.51224",
+          "__warned.51723",
+          "__warned.51732",
+          "__warned.51822",
+          "__warned.52330",
+          "__warned.54126",
+          "info",
+          "iptun_encaps",
+          "jhash_initval",
+          "loopback_queue",
+          "loopback_timer",
+          "netlabel_mgmt_protocount",
+          "node_states",
+          "proto_tab",
+          "saved_tcpv6_prot",
+          "sunrpc_table_header"
+        ],
+        "removed_symbols": []
+      },
+      "legacy_archived": {
+        "rows": 2610,
+        "symbols": 42,
+        "funnel": {
+          "F0_definitions": 33125,
+          "F0_distinct_symbols": 31046,
+          "F0_global": 1771,
+          "F0_weak": 13,
+          "F0_local": 31341,
+          "F0_other_binding": 0,
+          "F0_excluded_read_only": 6499,
+          "F1_symbols_with_init_writer": 315,
+          "F2_symbols_with_init_writer_and_net_reader": 117,
+          "F3_cross_unit_pairs": 3561,
+          "F4_link_error_filter_survives": 2764,
+          "F5_kconfig_separable_pairs": 2610,
+          "F6_sole_writer_pairs": 13,
+          "F7_risky_section_pairs": 84,
+          "F8_unguarded_reader_pairs": 1100,
+          "F9_cozart_exposed_pairs": 12,
+          "F9_writer_module_unloaded_pairs": 0,
+          "candidates_total": 2610,
+          "candidates_distinct_symbols": 42,
+          "candidates_distinct_writer_funcs": 45,
+          "candidates_distinct_reader_funcs": 261
+        },
+        "added_symbols": [
+          "netlabel_mgmt_protocount"
+        ],
+        "removed_symbols": []
+      }
+    },
+    "fs": {
+      "archived": {
+        "rows": 126,
+        "symbols": 4,
+        "funnel": {
+          "F0_definitions": 53847,
+          "F0_distinct_symbols": 51032,
+          "F1_symbols_with_init_writer": 340,
+          "F2_symbols_with_init_writer_and_net_reader": 151,
+          "F3_cross_unit_pairs": 2396,
+          "F4_link_error_filter_survives": 611,
+          "F5_kconfig_separable_pairs": 126,
+          "F6_sole_writer_pairs": 1,
+          "F7_risky_section_pairs": 0,
+          "F8_unguarded_reader_pairs": 36,
+          "F9_cozart_exposed_pairs": 0,
+          "candidates_total": 126
+        }
+      },
+      "current": {
+        "rows": 26,
+        "symbols": 3,
+        "funnel": {
+          "F0_definitions": 32735,
+          "F0_distinct_symbols": 32732,
+          "F0_global": 3614,
+          "F0_weak": 13,
+          "F0_local": 29108,
+          "F0_other_binding": 0,
+          "F0_excluded_read_only": 34522,
+          "F1_symbols_with_init_writer": 339,
+          "F2_symbols_with_init_writer_and_net_reader": 148,
+          "F3_cross_unit_pairs": 2228,
+          "F4_link_error_filter_survives": 555,
+          "F5_kconfig_separable_pairs": 85,
+          "F6_sole_writer_pairs": 1,
+          "F7_risky_section_pairs": 0,
+          "F8_unguarded_reader_pairs": 72,
+          "F9_cozart_exposed_pairs": 0,
+          "F9_writer_module_unloaded_pairs": 0,
+          "candidates_total": 26,
+          "candidates_distinct_symbols": 3,
+          "candidates_distinct_writer_funcs": 4,
+          "candidates_distinct_reader_funcs": 21
+        },
+        "added_symbols": [],
+        "removed_symbols": [
+          "init_user_ns"
+        ]
+      },
+      "legacy_fresh": {
+        "rows": 96,
+        "symbols": 6,
+        "funnel": {
+          "F0_definitions": 53847,
+          "F0_distinct_symbols": 51032,
+          "F0_global": 3616,
+          "F0_weak": 13,
+          "F0_local": 50218,
+          "F0_other_binding": 0,
+          "F0_excluded_read_only": 13410,
+          "F1_symbols_with_init_writer": 1021,
+          "F2_symbols_with_init_writer_and_net_reader": 375,
+          "F3_cross_unit_pairs": 2239,
+          "F4_link_error_filter_survives": 566,
+          "F5_kconfig_separable_pairs": 96,
+          "F6_sole_writer_pairs": 1,
+          "F7_risky_section_pairs": 9,
+          "F8_unguarded_reader_pairs": 83,
+          "F9_cozart_exposed_pairs": 0,
+          "F9_writer_module_unloaded_pairs": 0,
+          "candidates_total": 96,
+          "candidates_distinct_symbols": 6,
+          "candidates_distinct_writer_funcs": 8,
+          "candidates_distinct_reader_funcs": 32
+        },
+        "added_symbols": [
+          "p_nls",
+          "pwq_cache",
+          "tfm"
+        ],
+        "removed_symbols": [
+          "init_user_ns"
+        ]
+      },
+      "legacy_archived": {
+        "rows": 126,
+        "symbols": 4,
+        "funnel": {
+          "F0_definitions": 53847,
+          "F0_distinct_symbols": 51032,
+          "F0_global": 3616,
+          "F0_weak": 13,
+          "F0_local": 50218,
+          "F0_other_binding": 0,
+          "F0_excluded_read_only": 13410,
+          "F1_symbols_with_init_writer": 340,
+          "F2_symbols_with_init_writer_and_net_reader": 151,
+          "F3_cross_unit_pairs": 2396,
+          "F4_link_error_filter_survives": 611,
+          "F5_kconfig_separable_pairs": 126,
+          "F6_sole_writer_pairs": 1,
+          "F7_risky_section_pairs": 0,
+          "F8_unguarded_reader_pairs": 36,
+          "F9_cozart_exposed_pairs": 0,
+          "F9_writer_module_unloaded_pairs": 0,
+          "candidates_total": 126,
+          "candidates_distinct_symbols": 4,
+          "candidates_distinct_writer_funcs": 5,
+          "candidates_distinct_reader_funcs": 37
+        },
+        "added_symbols": [],
+        "removed_symbols": []
+      }
+    }
+  },
+  "legacy_archived_checks": {
+    "boot": {
+      "equal_on_original_columns_ignoring_order_and_source_root": false,
+      "removed_rows": 205,
+      "added_rows": 221
+    },
+    "lazy": {
+      "equal_on_original_columns_ignoring_order_and_source_root": false,
+      "removed_rows": 281,
+      "added_rows": 283
+    },
+    "fs": {
+      "equal_on_original_columns_ignoring_order_and_source_root": true,
+      "removed_rows": 0,
+      "added_rows": 0
+    }
+  }
+}

@@ -1,0 +1,3385 @@
+scripts/kconfig/conf  --syncconfig Kconfig
+  SYSTBL  arch/x86/include/generated/asm/syscalls_32.h
+  SYSHDR  arch/x86/include/generated/asm/unistd_32_ia32.h
+  WRAP    arch/x86/include/generated/uapi/asm/bpf_perf_event.h
+  SYSHDR  arch/x86/include/generated/asm/unistd_64_x32.h
+  WRAP    arch/x86/include/generated/uapi/asm/poll.h
+  SYSTBL  arch/x86/include/generated/asm/syscalls_64.h
+  HOSTCC  scripts/basic/bin2c
+  HYPERCALLS arch/x86/include/generated/asm/xen-hypercalls.h
+  UPD     include/generated/uapi/linux/version.h
+  SYSHDR  arch/x86/include/generated/uapi/asm/unistd_32.h
+  SYSHDR  arch/x86/include/generated/uapi/asm/unistd_64.h
+  SYSHDR  arch/x86/include/generated/uapi/asm/unistd_x32.h
+  DESCEND  objtool
+  WRAP    arch/x86/include/generated/asm/dma-contiguous.h
+  WRAP    arch/x86/include/generated/asm/early_ioremap.h
+  WRAP    arch/x86/include/generated/asm/mcs_spinlock.h
+  WRAP    arch/x86/include/generated/asm/mm-arch-hooks.h
+  HOSTCC  arch/x86/tools/relocs_32.o
+  HOSTCC  arch/x86/tools/relocs_64.o
+  HOSTCC  arch/x86/tools/relocs_common.o
+  HOSTCC   /work/cz/tools/objtool/fixdep.o
+  HOSTLD   /work/cz/tools/objtool/fixdep-in.o
+  LINK     /work/cz/tools/objtool/fixdep
+  CC       /work/cz/tools/objtool/builtin-check.o
+  CC       /work/cz/tools/objtool/arch/x86/decode.o
+  CC       /work/cz/tools/objtool/exec-cmd.o
+  CC       /work/cz/tools/objtool/builtin-orc.o
+  UPD     include/config/kernel.release
+  CC       /work/cz/tools/objtool/help.o
+  CC       /work/cz/tools/objtool/check.o
+  HOSTLD  arch/x86/tools/relocs
+  UPD     include/generated/utsrelease.h
+  CC       /work/cz/tools/objtool/pager.o
+  CC       /work/cz/tools/objtool/orc_gen.o
+  CC       /work/cz/tools/objtool/parse-options.o
+  CC       /work/cz/tools/objtool/run-command.o
+  CC       /work/cz/tools/objtool/orc_dump.o
+  CC       /work/cz/tools/objtool/sigchain.o
+  LD       /work/cz/tools/objtool/arch/x86/objtool-in.o
+  CC       /work/cz/tools/objtool/elf.o
+  CC       /work/cz/tools/objtool/subcmd-config.o
+  CC       /work/cz/tools/objtool/special.o
+  CC       /work/cz/tools/objtool/objtool.o
+  CC       /work/cz/tools/objtool/libstring.o
+  CC       /work/cz/tools/objtool/str_error_r.o
+  LD       /work/cz/tools/objtool/libsubcmd-in.o
+  AR       /work/cz/tools/objtool/libsubcmd.a
+  LD       /work/cz/tools/objtool/objtool-in.o
+  LINK     /work/cz/tools/objtool/objtool
+  CC      kernel/bounds.s
+  UPD     include/generated/timeconst.h
+  UPD     include/generated/bounds.h
+  CC      arch/x86/kernel/asm-offsets.s
+  GEN     scripts/gdb/linux/constants.py
+  UPD     include/generated/asm-offsets.h
+  CALL    scripts/checksyscalls.sh
+  DESCEND  objtool
+  HOSTCC  scripts/conmakehash
+  HOSTCC  scripts/kallsyms
+  HOSTCC  scripts/recordmcount
+  HOSTCC  scripts/sortextable
+  CC      scripts/mod/empty.o
+  HOSTCC  scripts/selinux/genheaders/genheaders
+  HOSTCC  scripts/asn1_compiler
+  HOSTCC  scripts/mod/mk_elfconfig
+  HOSTCC  scripts/selinux/mdp/mdp
+  CC      scripts/mod/devicetable-offsets.s
+  HOSTCC  scripts/sign-file
+  MKELF   scripts/mod/elfconfig.h
+  HOSTCC  scripts/mod/modpost.o
+  HOSTCC  scripts/extract-cert
+  HOSTCC  scripts/insert-sys-cert
+  UPD     scripts/mod/devicetable-offsets.h
+  HOSTCC  scripts/mod/sumversion.o
+  CALL    scripts/checksyscalls.sh
+  HOSTCC  scripts/mod/file2alias.o
+  HOSTLD  scripts/mod/modpost
+  HOSTCC  lib/gen_crc32table
+  CC [M]  net/6lowpan/core.o
+  CC      mm/filemap.o
+  CC      net/802/fc.o
+  CC      net/8021q/vlan_core.o
+  CC [M]  net/9p/mod.o
+  CC [M]  net/appletalk/aarp.o
+  CC      kernel/bpf/core.o
+  CC [M]  lib/842/842_compress.o
+  CC [M]  net/9p/client.o
+  CC      net/802/fddi.o
+  CC [M]  net/6lowpan/iphc.o
+  CC [M]  net/8021q/vlan.o
+  CC [M]  lib/842/842_decompress.o
+  CC [M]  net/appletalk/ddp.o
+  CC [M]  net/802/p8022.o
+  CC      kernel/bpf/syscall.o
+  CC      lib/fonts/fonts.o
+  CC [M]  net/8021q/vlan_dev.o
+  CC      lib/fonts/font_8x8.o
+  CC [M]  net/9p/error.o
+  CC      lib/fonts/font_8x16.o
+  CC [M]  net/802/psnap.o
+  CC [M]  net/6lowpan/nhc.o
+  CC      mm/mempool.o
+  AR      lib/fonts/built-in.a
+  CC [M]  net/9p/util.o
+  CC      lib/lz4/lz4_decompress.o
+  CC [M]  net/appletalk/dev.o
+  CC [M]  net/9p/protocol.o
+  CC [M]  net/802/stp.o
+  CC [M]  net/8021q/vlan_netlink.o
+  CC      mm/oom_kill.o
+  CC [M]  net/appletalk/atalk_proc.o
+  CC [M]  net/6lowpan/ndisc.o
+  CC      kernel/bpf/verifier.o
+  CC [M]  net/9p/trans_fd.o
+  CC [M]  lib/lz4/lz4_compress.o
+  CC [M]  net/802/garp.o
+  CC [M]  net/8021q/vlan_gvrp.o
+  CC [M]  net/appletalk/sysctl_net_atalk.o
+  CC [M]  net/6lowpan/nhc_dest.o
+  CC [M]  net/8021q/vlan_mvrp.o
+  CC      mm/maccess.o
+  CC [M]  net/802/mrp.o
+  CC [M]  net/9p/trans_common.o
+  LD [M]  net/appletalk/appletalk.o
+  CC [M]  net/6lowpan/nhc_fragment.o
+  CC [M]  net/atm/addr.o
+  CC      mm/page_alloc.o
+  CC [M]  net/9p/trans_xen.o
+  CC [M]  net/8021q/vlanproc.o
+  CC [M]  lib/lz4/lz4hc_compress.o
+  AR      net/802/built-in.a
+  CC      kernel/cgroup/cgroup.o
+  CC [M]  net/6lowpan/nhc_hop.o
+  CC [M]  net/9p/trans_virtio.o
+  CC [M]  net/atm/pvc.o
+  AR      net/8021q/built-in.a
+  LD [M]  net/8021q/8021q.o
+  CC [M]  net/ax25/ax25_addr.o
+  CC      kernel/bpf/inode.o
+  AR      lib/lz4/built-in.a
+  CC      lib/lzo/lzo1x_compress.o
+  CC [M]  net/6lowpan/nhc_ipv6.o
+  CC      lib/lzo/lzo1x_decompress_safe.o
+  CC [M]  net/atm/signaling.o
+  CC [M]  net/ax25/ax25_dev.o
+  CC [M]  net/9p/trans_rdma.o
+  CC      kernel/bpf/helpers.o
+  AR      lib/lzo/built-in.a
+  CC      lib/mpi/generic_mpih-lshift.o
+  CC [M]  net/6lowpan/nhc_mobility.o
+  CC [M]  net/atm/svc.o
+  CC      lib/mpi/generic_mpih-mul1.o
+  CC [M]  net/ax25/ax25_iface.o
+  CC      kernel/bpf/tnum.o
+  LD [M]  net/9p/9pnet.o
+  CC      kernel/bpf/hashtab.o
+  LD [M]  net/9p/9pnet_xen.o
+  LD [M]  net/9p/9pnet_virtio.o
+  LD [M]  net/9p/9pnet_rdma.o
+  CC      lib/mpi/generic_mpih-mul2.o
+  CC [M]  net/batman-adv/bat_algo.o
+  CC      mm/page-writeback.o
+  CC [M]  net/6lowpan/nhc_routing.o
+  CC [M]  net/atm/ioctl.o
+  CC      lib/mpi/generic_mpih-mul3.o
+  CC [M]  net/ax25/ax25_in.o
+  CC [M]  net/batman-adv/bat_iv_ogm.o
+  CC      kernel/cgroup/rstat.o
+  CC [M]  net/6lowpan/nhc_udp.o
+  CC      lib/mpi/generic_mpih-rshift.o
+  CC      kernel/bpf/arraymap.o
+  CC      kernel/cgroup/namespace.o
+  CC [M]  net/atm/common.o
+  CC [M]  net/ax25/ax25_ip.o
+  CC      lib/mpi/generic_mpih-sub1.o
+  CC      mm/readahead.o
+  CC      kernel/cgroup/cgroup-v1.o
+  LD [M]  net/6lowpan/6lowpan.o
+  CC      lib/mpi/generic_mpih-add1.o
+  GENKDB  kernel/debug/kdb/gen-kdb_cmds.c
+awk: cmd. line:1: warning: escape sequence `\ ' treated as plain ` '
+  CC      kernel/debug/kdb/kdb_io.o
+  CC [M]  net/batman-adv/bitarray.o
+  CC      kernel/bpf/percpu_freelist.o
+  CC [M]  net/ax25/ax25_out.o
+  CC      lib/mpi/mpicoder.o
+  CC      kernel/bpf/bpf_lru_list.o
+  CC      mm/swap.o
+  CC [M]  net/atm/atm_misc.o
+  CC      kernel/debug/kdb/kdb_main.o
+  CC      kernel/cgroup/freezer.o
+  CC [M]  net/batman-adv/bridge_loop_avoidance.o
+  CC      kernel/bpf/lpm_trie.o
+  CC      lib/mpi/mpi-bit.o
+  CC [M]  net/ax25/ax25_route.o
+  CC [M]  net/atm/raw.o
+  CC      kernel/cgroup/pids.o
+  CC      lib/mpi/mpi-cmp.o
+  CC      mm/truncate.o
+  CC      kernel/cgroup/rdma.o
+  CC [M]  net/ax25/ax25_std_in.o
+  CC      lib/mpi/mpih-cmp.o
+  CC      kernel/bpf/map_in_map.o
+  CC      kernel/debug/kdb/kdb_support.o
+  CC [M]  net/atm/resources.o
+  CC [M]  net/batman-adv/distributed-arp-table.o
+  CC      kernel/bpf/disasm.o
+  CC      lib/mpi/mpih-div.o
+  CC      kernel/cgroup/cpuset.o
+  CC      kernel/bpf/btf.o
+  CC [M]  net/ax25/ax25_std_subr.o
+  CC      mm/vmscan.o
+  CC      kernel/debug/kdb/kdb_bt.o
+  CC      lib/mpi/mpih-mul.o
+  CC [M]  net/atm/atm_sysfs.o
+  CC      kernel/debug/kdb/gen-kdb_cmds.o
+  CC      kernel/debug/kdb/kdb_bp.o
+  CC [M]  net/batman-adv/fragmentation.o
+  CC [M]  net/ax25/ax25_std_timer.o
+  CC      lib/mpi/mpi-pow.o
+  CC      kernel/debug/kdb/kdb_debugger.o
+  AR      kernel/cgroup/built-in.a
+  CC      kernel/bpf/devmap.o
+  CC [M]  net/atm/proc.o
+  CC [M]  lib/raid6/algos.o
+  CC      lib/mpi/mpiutil.o
+  CC      kernel/debug/kdb/kdb_keyboard.o
+  CC [M]  net/ax25/ax25_subr.o
+  CC [M]  net/batman-adv/gateway_client.o
+  CC [M]  lib/raid6/recov.o
+  AR      kernel/debug/kdb/built-in.a
+  CC      kernel/debug/debug_core.o
+  AR      lib/mpi/built-in.a
+  CC [M]  lib/reed_solomon/reed_solomon.o
+  CC      kernel/bpf/cpumap.o
+  CC [M]  net/atm/clip.o
+  HOSTCC  lib/raid6/mktables
+  UNROLL  lib/raid6/int1.c
+  CC [M]  net/ax25/ax25_timer.o
+  UNROLL  lib/raid6/int2.c
+  UNROLL  lib/raid6/int4.c
+  UNROLL  lib/raid6/int8.c
+  UNROLL  lib/raid6/int16.c
+  UNROLL  lib/raid6/int32.c
+  CC [M]  lib/raid6/recov_ssse3.o
+  CC [M]  net/batman-adv/gateway_common.o
+  CC      kernel/debug/gdbstub.o
+  CC      mm/shmem.o
+  CC      lib/xz/xz_dec_syms.o
+  CC [M]  lib/raid6/recov_avx2.o
+  CC      kernel/bpf/xskmap.o
+  CC      lib/xz/xz_dec_stream.o
+  CC [M]  net/ax25/ax25_uid.o
+mm/shmem.c: In function 'shmem_show_options':
+mm/shmem.c:3485:33: warning: format '%lu' expects argument of type 'long unsigned int', but argument 3 has type 'int' [-Wformat=]
+   seq_printf(seq, ",nr_inodes=%lu", sbinfo->max_inodes);
+                               ~~^   ~~~~~~~~~~~~~~~~~~
+                               %u
+  CC [M]  net/atm/br2684.o
+  CC [M]  net/batman-adv/hard-interface.o
+  CC [M]  lib/raid6/mmx.o
+  AR      kernel/debug/built-in.a
+  CC      lib/xz/xz_dec_lzma2.o
+  CC [M]  lib/raid6/sse1.o
+  CC [M]  fs/9p/vfs_super.o
+  CC [M]  lib/raid6/sse2.o
+  CC      kernel/bpf/offload.o
+  CC [M]  net/ax25/af_ax25.o
+  CC      lib/xz/xz_dec_bcj.o
+  CC [M]  net/atm/lec.o
+  CC [M]  lib/raid6/avx2.o
+  CC [M]  fs/9p/vfs_inode.o
+  CC [M]  net/batman-adv/hash.o
+  CC [M]  lib/xz/xz_dec_test.o
+  CC      kernel/bpf/sockmap.o
+  CC      mm/util.o
+  CC [M]  lib/raid6/avx512.o
+  AR      lib/xz/built-in.a
+  CC [M]  net/batman-adv/main.o
+  CC [M]  net/bluetooth/bnep/core.o
+  CC [M]  fs/9p/vfs_inode_dotl.o
+  CC [M]  net/ax25/ax25_ds_in.o
+  CC [M]  lib/raid6/recov_avx512.o
+  CC      mm/mmzone.o
+  CC [M]  net/atm/mpc.o
+  TABLE   lib/raid6/tables.c
+  CC [M]  net/batman-adv/multicast.o
+  CC [M]  lib/raid6/int1.o
+  CC      mm/vmstat.o
+  CC [M]  fs/9p/vfs_addr.o
+  CC [M]  net/bluetooth/bnep/sock.o
+  CC [M]  net/ax25/ax25_ds_subr.o
+  CC [M]  lib/raid6/int2.o
+  CC      kernel/bpf/stackmap.o
+  CC [M]  net/atm/mpoa_caches.o
+  CC [M]  fs/9p/vfs_file.o
+  CC [M]  net/ax25/ax25_ds_timer.o
+  CC [M]  net/bluetooth/bnep/netdev.o
+  CC [M]  lib/raid6/int4.o
+  CC [M]  net/batman-adv/netlink.o
+  CC      mm/backing-dev.o
+  CC      kernel/bpf/cgroup.o
+  CC [M]  lib/raid6/int8.o
+  CC [M]  fs/9p/vfs_dir.o
+  CC [M]  net/ax25/sysctl_net_ax25.o
+  CC [M]  net/atm/mpoa_proc.o
+  LD [M]  net/bluetooth/bnep/bnep.o
+  CC [M]  net/bluetooth/cmtp/core.o
+  CC [M]  net/batman-adv/network-coding.o
+  CC [M]  lib/raid6/int16.o
+  CC      mm/mm_init.o
+  CC [M]  fs/9p/vfs_dentry.o
+  LD [M]  net/ax25/ax25.o
+  AR      kernel/bpf/built-in.a
+  CC      kernel/dma/mapping.o
+  CC [M]  net/atm/pppoatm.o
+  CC      kernel/events/core.o
+  CC [M]  lib/raid6/int32.o
+  CC      mm/mmu_context.o
+  CC [M]  net/bluetooth/cmtp/sock.o
+  CC [M]  fs/9p/v9fs.o
+  CC [M]  net/batman-adv/originator.o
+  CC      kernel/dma/direct.o
+  CC [M]  lib/raid6/tables.o
+  CC      mm/percpu.o
+  LD [M]  net/atm/atm.o
+  LD [M]  net/atm/mpoa.o
+  CC      lib/zlib_deflate/deflate.o
+  CC [M]  fs/9p/fid.o
+  CC [M]  net/bluetooth/cmtp/capi.o
+  CC      kernel/dma/virt.o
+  LD [M]  lib/raid6/raid6_pq.o
+  CC      lib/zlib_inflate/inffast.o
+  CC      lib/zlib_inflate/inflate.o
+  CC      lib/zlib_deflate/deftree.o
+  CC      kernel/dma/swiotlb.o
+  CC [M]  fs/9p/xattr.o
+  CC [M]  net/batman-adv/routing.o
+  CC      lib/zlib_inflate/infutil.o
+  LD [M]  net/bluetooth/cmtp/cmtp.o
+  CC      lib/zlib_deflate/deflate_syms.o
+  CC [M]  fs/9p/cache.o
+  CC [M]  net/bluetooth/hidp/core.o
+  CC      mm/slab_common.o
+  CC      lib/zlib_inflate/inftrees.o
+  AR      lib/zlib_deflate/built-in.a
+  CC [M]  fs/adfs/dir.o
+  CC      lib/zlib_inflate/inflate_syms.o
+  AR      kernel/dma/built-in.a
+  CC [M]  fs/9p/acl.o
+  CC [M]  net/batman-adv/send.o
+  CC      kernel/irq/irqdesc.o
+  AR      lib/zlib_inflate/built-in.a
+  CC [M]  fs/adfs/dir_f.o
+  CC      lib/zstd/huf_decompress.o
+  LD [M]  fs/9p/9p.o
+  CC      kernel/irq/handle.o
+  CC [M]  net/bluetooth/hidp/sock.o
+  CC [M]  fs/affs/super.o
+  CC [M]  fs/adfs/dir_fplus.o
+  CC [M]  net/batman-adv/soft-interface.o
+  CC      mm/compaction.o
+  CC      kernel/irq/manage.o
+  CC [M]  fs/adfs/file.o
+  CC      lib/zstd/decompress.o
+  CC      kernel/events/ring_buffer.o
+  LD [M]  net/bluetooth/hidp/hidp.o
+  CC [M]  fs/affs/namei.o
+  CC [M]  net/bluetooth/rfcomm/core.o
+  CC [M]  fs/adfs/inode.o
+  CC [M]  net/batman-adv/sysfs.o
+  CC      kernel/irq/spurious.o
+  CC [M]  fs/adfs/map.o
+  CC [M]  fs/affs/inode.o
+  CC      kernel/events/callchain.o
+  CC      mm/vmacache.o
+  CC      kernel/irq/resend.o
+  CC [M]  fs/adfs/super.o
+  CC [M]  net/batman-adv/tp_meter.o
+  CC [M]  fs/affs/file.o
+  CC      kernel/events/hw_breakpoint.o
+  CC      kernel/irq/chip.o
+  CC [M]  lib/zstd/entropy_common.o
+  CC      mm/interval_tree.o
+  CC [M]  net/bluetooth/rfcomm/sock.o
+  CC [M]  lib/zstd/fse_decompress.o
+  LD [M]  fs/adfs/adfs.o
+  CC      kernel/livepatch/core.o
+  CC [M]  lib/zstd/zstd_common.o
+  CC      kernel/events/uprobes.o
+  CC [M]  fs/affs/dir.o
+  CC [M]  lib/zstd/fse_compress.o
+  CC      mm/list_lru.o
+  CC [M]  net/batman-adv/translation-table.o
+  CC      kernel/irq/dummychip.o
+  CC      kernel/irq/devres.o
+  CC [M]  lib/zstd/huf_compress.o
+  CC [M]  net/bluetooth/rfcomm/tty.o
+  CC [M]  fs/affs/amigaffs.o
+  CC      kernel/livepatch/patch.o
+  CC      mm/workingset.o
+  CC      kernel/irq/generic-chip.o
+  CC [M]  lib/zstd/compress.o
+  AR      kernel/events/built-in.a
+  CC      kernel/livepatch/shadow.o
+  CC      kernel/locking/mutex.o
+  CC [M]  fs/affs/bitmap.o
+  CC      kernel/irq/autoprobe.o
+  CC      mm/prfile.o
+  LD [M]  net/bluetooth/rfcomm/rfcomm.o
+  CC [M]  net/bluetooth/af_bluetooth.o
+  CC      kernel/locking/semaphore.o
+  CC      kernel/livepatch/transition.o
+  CC [M]  fs/affs/symlink.o
+  CC      kernel/irq/irqdomain.o
+  CC      mm/debug.o
+  CC [M]  net/batman-adv/tvlv.o
+  LD [M]  fs/affs/affs.o
+  CC      kernel/locking/rwsem.o
+  CC [M]  fs/afs/cache.o
+  CC      mm/gup.o
+  CC      kernel/locking/percpu-rwsem.o
+  CC      kernel/irq/proc.o
+  LD [M]  net/batman-adv/batman-adv.o
+  CC [M]  net/bluetooth/hci_core.o
+  AR      kernel/livepatch/built-in.a
+  GEN     lib/oid_registry_data.c
+  CC      kernel/power/qos.o
+  CC [M]  fs/aufs/module.o
+  CC      kernel/locking/spinlock.o
+  CC [M]  fs/afs/addr_list.o
+  CC      kernel/irq/migration.o
+  CC      kernel/locking/osq_lock.o
+  CC      kernel/irq/cpuhotplug.o
+  CC      kernel/power/main.o
+  CC      kernel/locking/qspinlock.o
+  CC      mm/highmem.o
+  CC [M]  fs/aufs/sbinfo.o
+  CC      kernel/irq/pm.o
+  CC [M]  fs/afs/callback.o
+  CC      kernel/locking/rtmutex.o
+  CC      mm/memory.o
+  CC      kernel/power/console.o
+  CC      kernel/irq/msi.o
+  CC      kernel/locking/rwsem-xadd.o
+  CC [M]  fs/aufs/super.o
+  CC      kernel/power/process.o
+  CC [M]  net/bluetooth/hci_conn.o
+  CC [M]  fs/afs/cell.o
+  CC      kernel/irq/affinity.o
+  CC      kernel/locking/qrwlock.o
+  AR      kernel/locking/built-in.a
+  CC      kernel/irq/matrix.o
+  CC      kernel/power/suspend.o
+  CC      kernel/printk/printk.o
+  CC [M]  fs/aufs/branch.o
+  CC [M]  fs/afs/cmservice.o
+  CC [M]  net/bluetooth/hci_event.o
+  CC      kernel/power/hibernate.o
+  AR      kernel/irq/built-in.a
+  CC [M]  fs/autofs/init.o
+  CC      mm/mincore.o
+  CC [M]  fs/autofs/inode.o
+  CC [M]  fs/afs/dir.o
+  CC      kernel/printk/printk_safe.o
+  AR      lib/zstd/built-in.a
+  LD [M]  lib/zstd/zstd_compress.o
+  CC      lib/lockref.o
+  CC      kernel/power/snapshot.o
+  CC [M]  fs/aufs/xino.o
+  AR      kernel/printk/built-in.a
+  CC [M]  fs/autofs/root.o
+  CC      lib/bcd.o
+  CC      net/bpf/test_run.o
+  CC      lib/div64.o
+  CC      mm/mlock.o
+  CC      lib/sort.o
+  CC      lib/parser.o
+  CC [M]  fs/autofs/symlink.o
+  AR      net/bpf/built-in.a
+  CC      lib/debug_locks.o
+  CC [M]  net/bluetooth/mgmt.o
+  CC [M]  fs/afs/dir_edit.o
+  CC      lib/random32.o
+  CC [M]  fs/autofs/waitq.o
+  CC      kernel/power/swap.o
+  CC      mm/mmap.o
+  CC      lib/bust_spinlocks.o
+  CC [M]  fs/befs/datastream.o
+  CC [M]  fs/aufs/sysaufs.o
+  CC [M]  fs/autofs/expire.o
+  CC [M]  fs/afs/dynroot.o
+  CC      lib/kasprintf.o
+  CC [M]  fs/befs/btree.o
+  CC      kernel/power/user.o
+  CC      lib/bitmap.o
+  CC [M]  fs/autofs/dev-ioctl.o
+  CC [M]  fs/aufs/opts.o
+  CC [M]  fs/befs/super.o
+  CC      lib/scatterlist.o
+  CC      kernel/power/wakelock.o
+  CC      mm/mprotect.o
+  CC [M]  fs/afs/file.o
+  LD [M]  fs/autofs/autofs4.o
+  CC [M]  fs/befs/inode.o
+  CC [M]  fs/bfs/inode.o
+  CC [M]  fs/befs/debug.o
+  CC      kernel/power/poweroff.o
+  CC      lib/gcd.o
+  CC [M]  fs/bfs/file.o
+  CC      lib/lcm.o
+  AR      kernel/power/built-in.a
+  CC [M]  fs/aufs/wkq.o
+  CC [M]  fs/befs/io.o
+  CC      kernel/rcu/update.o
+  CC      lib/list_sort.o
+  CC      mm/mremap.o
+  CC [M]  fs/afs/flock.o
+  CC      lib/uuid.o
+  CC [M]  net/bluetooth/hci_sock.o
+  CC [M]  fs/bfs/dir.o
+  CC [M]  fs/befs/linuxvfs.o
+  CC      lib/flex_array.o
+  CC      kernel/rcu/sync.o
+  CC      lib/iov_iter.o
+  CC [M]  fs/aufs/vfsub.o
+  LD [M]  fs/bfs/bfs.o
+  AR      net/bpfilter/built-in.a
+  CC      mm/msync.o
+  CC [M]  net/bpfilter/bpfilter_kern.o
+  CC [M]  fs/afs/fsclient.o
+  LD [M]  fs/befs/befs.o
+  CC      kernel/rcu/srcutree.o
+  CC [M]  fs/btrfs/super.o
+  HOSTCC  net/bpfilter/main.o
+  HOSTLD  net/bpfilter/bpfilter_umh
+  CC [M]  net/bluetooth/hci_sysfs.o
+  CC      mm/page_vma_mapped.o
+  AS [M]  net/bpfilter/bpfilter_umh_blob.o
+  LD [M]  net/bpfilter/bpfilter.o
+  CC      lib/clz_ctz.o
+  CC      kernel/rcu/tree.o
+  CC [M]  fs/aufs/dcsub.o
+  CC [M]  fs/aufs/cpup.o
+  CC      mm/pagewalk.o
+  CC [M]  net/bluetooth/l2cap_core.o
+  CC      lib/bsearch.o
+  CC      lib/find_bit.o
+  CC [M]  fs/afs/inode.o
+  CC      lib/llist.o
+  CC [M]  fs/aufs/whout.o
+  CC      lib/memweight.o
+  CC      mm/pgtable-generic.o
+  CC      lib/kfifo.o
+fs/aufs/cpup.o: warning: objtool: au_cp_regular()+0x260: sibling call from callable instruction with modified stack frame
+  CC [M]  fs/cachefiles/bind.o
+  CC      mm/rmap.o
+  CC [M]  fs/afs/main.o
+  CC      lib/percpu-refcount.o
+  CC      kernel/rcu/rcu_segcblist.o
+  CC [M]  fs/cachefiles/daemon.o
+  CC [M]  fs/aufs/wbr_policy.o
+  CC      lib/percpu_ida.o
+  CC [M]  kernel/rcu/rcuperf.o
+  CC [M]  fs/btrfs/ctree.o
+  CC [M]  fs/cachefiles/interface.o
+  CC      lib/rhashtable.o
+  CC      mm/vmalloc.o
+  AR      kernel/rcu/built-in.a
+  CC      kernel/sched/core.o
+  CC [M]  fs/afs/misc.o
+  CC [M]  fs/aufs/dinfo.o
+  CC [M]  fs/cachefiles/key.o
+  CC [M]  net/bluetooth/l2cap_sock.o
+  CC      lib/reciprocal_div.o
+  CC      lib/once.o
+  CC [M]  fs/cachefiles/main.o
+  CC      lib/refcount.o
+  CC [M]  fs/afs/mntpt.o
+  CC      lib/usercopy.o
+  CC      mm/process_vm_access.o
+  CC [M]  fs/aufs/dentry.o
+  CC      lib/errseq.o
+  CC [M]  fs/cachefiles/namei.o
+  CC      lib/bucket_locks.o
+  CC [M]  net/bluetooth/smp.o
+  CC [M]  fs/afs/rotate.o
+  CC      mm/init-mm.o
+  CC      lib/string_helpers.o
+  CC [M]  fs/btrfs/extent-tree.o
+  CC      mm/nobootmem.o
+  CC [M]  fs/cachefiles/rdwr.o
+  CC [M]  fs/aufs/dynop.o
+  CC      lib/hexdump.o
+  CC      mm/fadvise.o
+  CC [M]  fs/afs/rxrpc.o
+  CC      lib/kstrtox.o
+  CC      kernel/sched/loadavg.o
+  CC [M]  fs/cachefiles/security.o
+  CC      mm/madvise.o
+  CC      lib/iomap.o
+  CC [M]  fs/aufs/finfo.o
+  CC [M]  net/bluetooth/lib.o
+  CC [M]  fs/cachefiles/xattr.o
+  CC [M]  fs/afs/security.o
+  CC      lib/pci_iomap.o
+  CC      kernel/sched/clock.o
+  CC [M]  net/bluetooth/ecdh_helper.o
+  CC [M]  fs/aufs/file.o
+  LD [M]  fs/cachefiles/cachefiles.o
+  CC      mm/memblock.o
+  CC      lib/iomap_copy.o
+  CC [M]  fs/ceph/super.o
+  CC      lib/devres.o
+  CC [M]  net/bluetooth/hci_request.o
+  CC      kernel/sched/cputime.o
+  CC [M]  fs/afs/server.o
+  CC      lib/check_signature.o
+  CC      mm/page_io.o
+  CC [M]  fs/ceph/inode.o
+  CC [M]  fs/aufs/f_op.o
+  CC      lib/logic_pio.o
+  CC      kernel/sched/idle.o
+  CC      lib/hweight.o
+  CC      mm/swap_state.o
+  CC [M]  fs/afs/server_list.o
+  CC      lib/btree.o
+  CC [M]  net/bluetooth/mgmt_util.o
+  CC [M]  fs/btrfs/print-tree.o
+  CC [M]  fs/aufs/dir.o
+  CC      kernel/sched/fair.o
+  CC      lib/interval_tree.o
+  CC [M]  fs/afs/super.o
+  CC      mm/swapfile.o
+  CC [M]  fs/ceph/dir.o
+  CC      lib/assoc_array.o
+  CC [M]  net/bluetooth/sco.o
+  CC [M]  fs/btrfs/root-tree.o
+  CC      lib/bitrev.o
+  CC [M]  fs/aufs/vdir.o
+  CC [M]  fs/afs/netdevices.o
+  CC      lib/rational.o
+  CC      lib/crc-ccitt.o
+  CC [M]  fs/ceph/file.o
+  CC [M]  fs/btrfs/dir-item.o
+  CC [M]  net/bluetooth/a2mp.o
+  CC      lib/crc16.o
+  CC [M]  fs/afs/vlclient.o
+  CC      lib/crc-t10dif.o
+  CC      mm/swap_slots.o
+  CC [M]  fs/aufs/iinfo.o
+  CC [M]  fs/btrfs/file-item.o
+  CC      lib/xxhash.o
+  CC [M]  net/bluetooth/amp.o
+  CC      mm/frontswap.o
+  CC [M]  fs/ceph/locks.o
+  CC      lib/genalloc.o
+  CC [M]  fs/afs/volume.o
+  CC [M]  fs/aufs/inode.o
+  CC      lib/textsearch.o
+  CC      mm/zswap.o
+  CC [M]  fs/btrfs/inode-item.o
+  CC [M]  fs/ceph/addr.o
+  CC      lib/percpu_counter.o
+  CC [M]  net/bluetooth/leds.o
+  CC [M]  fs/afs/write.o
+  CC      kernel/sched/rt.o
+  CC      lib/iommu-helper.o
+  CC [M]  fs/btrfs/inode-map.o
+  CC      lib/error-inject.o
+  CC [M]  fs/aufs/i_op.o
+  CC      mm/dmapool.o
+  CC [M]  net/bluetooth/hci_debugfs.o
+  CC      lib/syscall.o
+  CC      mm/hugetlb.o
+  CC [M]  fs/afs/xattr.o
+  CC [M]  fs/ceph/ioctl.o
+  CC      kernel/sched/deadline.o
+  CC [M]  fs/btrfs/disk-io.o
+  CC      lib/dynamic_debug.o
+  CC [M]  net/bluetooth/6lowpan.o
+  CC [M]  fs/aufs/i_op_add.o
+  CC [M]  fs/afs/proc.o
+  CC [M]  fs/ceph/export.o
+  CC      lib/nlattr.o
+  CC [M]  fs/ceph/caps.o
+  LD [M]  fs/afs/kafs.o
+  CC      kernel/sched/wait.o
+  CC [M]  fs/cifs/trace.o
+  CC [M]  fs/aufs/i_op_del.o
+  LD [M]  net/bluetooth/bluetooth.o
+  LD [M]  net/bluetooth/bluetooth_6lowpan.o
+  CC      lib/cpu_rmap.o
+  AR      net/bridge/netfilter/built-in.a
+  CC [M]  net/bridge/netfilter/nft_reject_bridge.o
+  CC      mm/mempolicy.o
+  CC [M]  fs/btrfs/transaction.o
+  CC      lib/dynamic_queue_limits.o
+  CC      lib/glob.o
+  CC      kernel/sched/wait_bit.o
+  CC [M]  fs/cifs/cifsfs.o
+  CC      lib/digsig.o
+  CC [M]  fs/aufs/i_op_ren.o
+  CC [M]  net/bridge/netfilter/nf_log_bridge.o
+  CC      lib/jedec_ddr_data.o
+  CC      kernel/sched/swait.o
+  CC [M]  fs/btrfs/inode.o
+  CC      lib/strncpy_from_user.o
+  CC [M]  fs/ceph/snap.o
+  CC      mm/sparse.o
+  CC [M]  net/bridge/netfilter/ebtables.o
+  CC      lib/strnlen_user.o
+  CC [M]  fs/cifs/cifssmb.o
+  CC [M]  fs/aufs/mvdown.o
+  CC      lib/net_utils.o
+  CC      kernel/sched/completion.o
+  CC      mm/sparse-vmemmap.o
+  CC      lib/sg_pool.o
+  CC [M]  fs/ceph/xattr.o
+  CC      mm/mmu_notifier.o
+  CC      lib/irq_poll.o
+  CC [M]  fs/aufs/ioctl.o
+  CC      kernel/sched/cpupri.o
+  CC [M]  net/bridge/netfilter/ebtable_broute.o
+  CC      mm/ksm.o
+  CC      lib/asn1_decoder.o
+  CC [M]  fs/ceph/quota.o
+  CC [M]  fs/aufs/procfs.o
+  CC      lib/oid_registry.o
+  CC      kernel/sched/cpudeadline.o
+  CC [M]  net/bridge/netfilter/ebtable_filter.o
+  CC      lib/ucs2_string.o
+  CC [M]  fs/ceph/mds_client.o
+  CC      lib/sbitmap.o
+  CC [M]  net/bridge/netfilter/ebtable_nat.o
+  CC [M]  fs/cifs/cifs_debug.o
+  CC [M]  fs/aufs/plink.o
+  CC      kernel/sched/topology.o
+  CC      mm/page_poison.o
+  CC      lib/argv_split.o
+  CC [M]  fs/btrfs/file.o
+  CC      mm/slub.o
+  CC      lib/bug.o
+  CC [M]  net/bridge/netfilter/ebt_802_3.o
+  CC [M]  fs/cifs/connect.o
+  CC [M]  fs/aufs/dbgaufs.o
+  CC      lib/chacha20.o
+  CC [M]  net/bridge/netfilter/ebt_among.o
+  CC      lib/clz_tab.o
+  CC      kernel/sched/stop_task.o
+  CC      lib/cmdline.o
+  CC [M]  fs/ceph/mdsmap.o
+  CC      lib/cpumask.o
+  CC      lib/ctype.o
+  CC [M]  fs/aufs/loop.o
+  CC      lib/dec_and_lock.o
+  CC [M]  net/bridge/netfilter/ebt_arp.o
+  CC      kernel/sched/autogroup.o
+  CC [M]  fs/btrfs/tree-defrag.o
+  CC      lib/decompress.o
+  CC [M]  fs/ceph/strings.o
+  CC      lib/decompress_bunzip2.o
+  CC [M]  fs/ceph/ceph_frag.o
+  CC [M]  fs/aufs/export.o
+  CC [M]  fs/ceph/debugfs.o
+  CC      lib/decompress_inflate.o
+  CC [M]  fs/btrfs/extent_map.o
+  CC [M]  net/bridge/netfilter/ebt_ip.o
+  CC      kernel/sched/stats.o
+  CC      mm/memory_hotplug.o
+  CC [M]  fs/cifs/dir.o
+  CC      lib/decompress_unlz4.o
+  CC [M]  fs/ceph/cache.o
+  CC      lib/decompress_unlzma.o
+  CC [M]  fs/btrfs/sysfs.o
+  CC [M]  net/bridge/netfilter/ebt_ip6.o
+  CC [M]  fs/aufs/xattr.o
+  CC      kernel/sched/debug.o
+  CC      lib/decompress_unlzo.o
+  CC      mm/memtest.o
+  CC [M]  fs/ceph/acl.o
+  CC [M]  fs/cifs/file.o
+  CC [M]  net/bridge/netfilter/ebt_limit.o
+  CC      lib/decompress_unxz.o
+  CC      mm/migrate.o
+  CC [M]  fs/btrfs/struct-funcs.o
+  CC [M]  fs/aufs/posix_acl.o
+  CC      lib/dump_stack.o
+  LD [M]  fs/ceph/ceph.o
+  CC      kernel/time/time.o
+  CC      kernel/sched/cpuacct.o
+  CC [M]  net/bridge/netfilter/ebt_mark_m.o
+  CC      lib/earlycpio.o
+  CC [M]  fs/btrfs/xattr.o
+  CC      lib/extable.o
+  CC [M]  fs/aufs/dirren.o
+  CC      lib/flex_proportions.o
+  CC [M]  net/bridge/netfilter/ebt_pkttype.o
+  CC      kernel/time/timer.o
+  CC      kernel/sched/cpufreq.o
+  CC      lib/idr.o
+  CC [M]  fs/btrfs/ordered-data.o
+  CC      lib/int_sqrt.o
+  CC      lib/ioremap.o
+  CC [M]  net/bridge/netfilter/ebt_stp.o
+  CC      mm/huge_memory.o
+  CC      kernel/sched/cpufreq_schedutil.o
+  CC [M]  fs/aufs/hfsplus.o
+  CC      lib/irq_regs.o
+  CC [M]  fs/cifs/inode.o
+  CC      lib/is_single_threaded.o
+  CC [M]  fs/btrfs/extent_io.o
+  CC [M]  net/bridge/netfilter/ebt_vlan.o
+  CC      kernel/time/hrtimer.o
+  CC      lib/klist.o
+  CC      kernel/sched/membarrier.o
+  CC [M]  fs/aufs/sysfs.o
+  CC      lib/kobject.o
+  CC [M]  net/bridge/netfilter/ebt_arpreply.o
+  CC      kernel/time/timekeeping.o
+  CC      kernel/sched/isolation.o
+  CC      lib/kobject_uevent.o
+  LD [M]  fs/aufs/aufs.o
+  CC      mm/khugepaged.o
+  CC [M]  net/bridge/netfilter/ebt_mark.o
+  CC [M]  net/caif/caif_dev.o
+  CC [M]  fs/cifs/link.o
+  AR      kernel/sched/built-in.a
+  CC [M]  net/bridge/br.o
+  CC      kernel/time/ntp.o
+  CC      lib/nmi_backtrace.o
+  CC [M]  net/bridge/netfilter/ebt_dnat.o
+  CC [M]  net/caif/cfcnfg.o
+  CC [M]  fs/btrfs/volumes.o
+  CC      lib/nodemask.o
+  CC [M]  fs/cifs/misc.o
+  CC      kernel/time/clocksource.o
+  CC [M]  fs/coda/psdev.o
+  CC      lib/plist.o
+  CC [M]  net/bridge/netfilter/ebt_redirect.o
+  CC      mm/page_counter.o
+  CC      lib/radix-tree.o
+  CC [M]  net/caif/cfmuxl.o
+  CC      kernel/time/jiffies.o
+  CC      mm/memcontrol.o
+  CC [M]  fs/coda/cache.o
+  CC      kernel/time/timer_list.o
+  CC [M]  net/caif/cfctrl.o
+  CC [M]  net/bridge/netfilter/ebt_snat.o
+  CC [M]  fs/cifs/netmisc.o
+  CC      lib/ratelimit.o
+  CC [M]  fs/coda/cnode.o
+  CC      kernel/time/timeconv.o
+  CC [M]  net/caif/cffrml.o
+  CC      lib/rbtree.o
+  CC [M]  net/bridge/netfilter/ebt_log.o
+  CC      kernel/time/timecounter.o
+  CC      kernel/time/alarmtimer.o
+  CC [M]  fs/coda/inode.o
+  CC [M]  fs/cifs/smbencrypt.o
+  CC      lib/seq_buf.o
+  CC [M]  net/caif/cfveil.o
+  CC      lib/sha1.o
+  CC [M]  net/caif/cfdbgl.o
+  CC [M]  fs/coda/dir.o
+  CC [M]  fs/btrfs/async-thread.o
+  CC [M]  net/bridge/netfilter/ebt_nflog.o
+  CC      lib/show_mem.o
+  CC [M]  net/caif/cfserl.o
+  CC      kernel/time/posix-timers.o
+  CC [M]  fs/cifs/transport.o
+  CC      lib/siphash.o
+  CC [M]  net/caif/cfdgml.o
+  CC [M]  fs/coda/file.o
+  CC [M]  net/caif/cfrfml.o
+  CC [M]  net/bridge/br_device.o
+  CC      mm/vmpressure.o
+  CC [M]  fs/btrfs/ioctl.o
+  CC      lib/string.o
+  CC [M]  net/caif/cfvidl.o
+  CC [M]  fs/coda/upcall.o
+  CC      lib/timerqueue.o
+  CC      kernel/time/posix-cpu-timers.o
+  CC [M]  net/caif/cfutill.o
+  CC      mm/swap_cgroup.o
+  CC [M]  fs/cifs/asn1.o
+  CC      lib/vsprintf.o
+  CC [M]  net/bridge/br_fdb.o
+  CC [M]  net/caif/cfsrvl.o
+  CC      mm/hugetlb_cgroup.o
+  CC [M]  fs/coda/coda_linux.o
+  CC      kernel/time/posix-clock.o
+  CC [M]  net/caif/cfpkt_skbuff.o
+  CC [M]  fs/cifs/cifs_unicode.o
+  CC [M]  fs/coda/symlink.o
+  CC      mm/memory-failure.o
+  CC      kernel/time/itimer.o
+  CC [M]  net/bridge/br_forward.o
+  CC      lib/win_minmax.o
+  CC [M]  net/caif/chnl_net.o
+  CC [M]  fs/coda/pioctl.o
+  CC [M]  lib/crc-itu-t.o
+  CC [M]  fs/cifs/nterr.o
+  CC [M]  fs/btrfs/locking.o
+  CC      kernel/time/clockevents.o
+  CC [M]  fs/coda/sysctl.o
+  CC [M]  lib/crc4.o
+  CC [M]  fs/cifs/cifsencrypt.o
+  LD [M]  fs/coda/coda.o
+  CC [M]  net/caif/caif_socket.o
+  CC [M]  net/can/af_can.o
+  CC      mm/cleancache.o
+  CC [M]  lib/crc7.o
+  CC [M]  net/bridge/br_if.o
+  CC      kernel/time/tick-common.o
+  CC [M]  lib/libcrc32c.o
+  CC [M]  fs/btrfs/orphan.o
+  CC      mm/page_isolation.o
+  CC [M]  lib/crc8.o
+  CC      kernel/time/tick-broadcast.o
+  CC [M]  lib/bch.o
+  CC [M]  fs/cifs/readdir.o
+  CC [M]  net/can/proc.o
+  CC [M]  net/bridge/br_input.o
+  CC [M]  net/caif/caif_usb.o
+  CC [M]  fs/btrfs/export.o
+  CC      mm/zpool.o
+  CC      kernel/time/tick-broadcast-hrtimer.o
+  LD [M]  net/caif/caif.o
+  CC [M]  net/can/raw.o
+  CC [M]  net/ceph/ceph_common.o
+  CC      kernel/time/tick-oneshot.o
+  CC [M]  lib/ts_kmp.o
+  CC      mm/zbud.o
+  CC [M]  fs/btrfs/tree-log.o
+  CC [M]  net/bridge/br_ioctl.o
+  CC [M]  fs/cifs/ioctl.o
+  CC [M]  lib/ts_bm.o
+  CC      kernel/time/tick-sched.o
+  CC      mm/zsmalloc.o
+  CC [M]  lib/ts_fsm.o
+  CC [M]  net/ceph/messenger.o
+  CC [M]  net/can/bcm.o
+  CC [M]  net/bridge/br_stp.o
+  CC [M]  lib/notifier-error-inject.o
+  CC      kernel/time/timekeeping_debug.o
+  CC [M]  fs/cifs/sess.o
+  CC [M]  lib/pm-notifier-error-inject.o
+  AR      kernel/time/built-in.a
+  CC      mm/early_ioremap.o
+  CC      kernel/trace/trace_clock.o
+  CC [M]  net/bridge/br_stp_bpdu.o
+  CC [M]  net/can/gw.o
+  CC [M]  lib/memory-notifier-error-inject.o
+  CC      kernel/trace/ftrace.o
+  CC      mm/cma.o
+  CC [M]  fs/btrfs/free-space-cache.o
+  CC [M]  lib/lru_cache.o
+  CC [M]  fs/cifs/export.o
+  CC [M]  net/ceph/msgpool.o
+  CC [M]  net/bridge/br_stp_if.o
+  CC      mm/balloon_compaction.o
+  CC [M]  lib/cordic.o
+  LD [M]  net/can/can.o
+  LD [M]  net/can/can-raw.o
+  LD [M]  net/can/can-bcm.o
+  LD [M]  net/can/can-gw.o
+  CC      net/core/sock.o
+  CC [M]  fs/cifs/smb1ops.o
+  CC [M]  lib/parman.o
+  CC [M]  net/ceph/buffer.o
+  CC      mm/userfaultfd.o
+  GEN     lib/crc32table.h
+  CC      lib/crc32.o
+  CC [M]  net/bridge/br_stp_timer.o
+  CC [M]  fs/btrfs/zlib.o
+  CC [M]  net/ceph/pagelist.o
+  AR      lib/lib.a
+  EXPORTS lib/lib-ksyms.o
+  AR      lib/built-in.a
+  CC      kernel/fork.o
+  CC      mm/page_idle.o
+  CC [M]  fs/cifs/winucase.o
+  CC      kernel/trace/ring_buffer.o
+  CC [M]  fs/cifs/smb2ops.o
+  CC [M]  fs/btrfs/lzo.o
+  CC [M]  net/bridge/br_netlink.o
+  CC [M]  net/ceph/mon_client.o
+  CC      mm/frame_vector.o
+  CC [M]  fs/btrfs/zstd.o
+  CC      net/core/request_sock.o
+  CC      mm/usercopy.o
+  CC [M]  net/ceph/cls_lock_client.o
+  CC [M]  net/bridge/br_netlink_tunnel.o
+  CC [M]  fs/btrfs/compression.o
+  CC      net/core/skbuff.o
+  CC      mm/hmm.o
+  CC      fs/configfs/inode.o
+  CC      kernel/trace/trace.o
+  CC [M]  net/ceph/osd_client.o
+  CC      fs/configfs/file.o
+  CC [M]  net/bridge/br_arp_nd_proxy.o
+  CC [M]  fs/cifs/smb2maperror.o
+  CC      mm/memfd.o
+  CC [M]  fs/btrfs/delayed-ref.o
+  CC      fs/configfs/dir.o
+  CC [M]  net/bridge/br_sysfs_if.o
+  CC [M]  fs/cifs/smb2transport.o
+  CC [M]  mm/hwpoison-inject.o
+  CC      fs/configfs/symlink.o
+  CC [M]  fs/btrfs/relocation.o
+  CC [M]  mm/z3fold.o
+  CC [M]  net/bridge/br_sysfs_br.o
+  CC      fs/configfs/mount.o
+  CC [M]  fs/cifs/smb2misc.o
+  CC      net/core/datagram.o
+  CC      fs/configfs/item.o
+  CC      kernel/trace/trace_output.o
+  CC [M]  net/ceph/osdmap.o
+  AR      mm/built-in.a
+  CC      net/dcb/dcbnl.o
+  AR      fs/configfs/built-in.a
+  CC      kernel/exec_domain.o
+  CC [M]  net/bridge/br_nf_core.o
+  CC [M]  fs/cifs/smb2pdu.o
+  CC [M]  fs/btrfs/delayed-inode.o
+  CC      kernel/trace/trace_seq.o
+  CC      net/core/stream.o
+  CC [M]  net/bridge/br_multicast.o
+  CC [M]  net/ceph/crush/crush.o
+  CC      kernel/trace/trace_stat.o
+  CC      net/dcb/dcbevent.o
+  CC [M]  net/dccp/ccid.o
+  CC      net/core/scm.o
+  CC [M]  net/ceph/crush/mapper.o
+  CC      kernel/trace/trace_printk.o
+  AR      net/dcb/built-in.a
+  CC [M]  fs/cramfs/inode.o
+  CC [M]  fs/btrfs/scrub.o
+  CC [M]  net/ceph/crush/hash.o
+  CC [M]  net/dccp/feat.o
+  CC [M]  net/ceph/striper.o
+  CC      net/core/gen_stats.o
+  CC      kernel/trace/tracing_map.o
+  CC [M]  net/bridge/br_mdb.o
+  CC [M]  net/ceph/debugfs.o
+  CC [M]  fs/cifs/smb2inode.o
+  CC [M]  fs/cramfs/uncompress.o
+  LD [M]  fs/cramfs/cramfs.o
+  CC      kernel/panic.o
+  CC      net/core/gen_estimator.o
+  CC      kernel/trace/trace_sched_switch.o
+  CC [M]  net/ceph/auth.o
+  CC [M]  net/dccp/input.o
+  CC [M]  fs/cifs/smb2file.o
+  CC [M]  net/bridge/br_vlan.o
+  AR      net/decnet/netfilter/built-in.a
+  CC [M]  net/decnet/netfilter/dn_rtmsg.o
+  CC [M]  fs/btrfs/reada.o
+  CC      net/core/net_namespace.o
+  CC      kernel/trace/trace_functions.o
+  CC [M]  net/ceph/auth_none.o
+  CC [M]  net/dccp/minisocks.o
+  CC [M]  net/decnet/af_decnet.o
+  CC [M]  fs/cifs/xattr.o
+  CC [M]  net/ceph/crypto.o
+  CC      kernel/trace/trace_sched_wakeup.o
+  CC [M]  fs/btrfs/backref.o
+  CC [M]  net/bridge/br_vlan_tunnel.o
+  CC      net/core/secure_seq.o
+  CC [M]  net/ceph/armor.o
+  CC [M]  net/dccp/options.o
+  CC [M]  net/ceph/auth_x.o
+  CC      kernel/trace/trace_hwlat.o
+  CC [M]  fs/cifs/cifsacl.o
+  CC      net/core/flow_dissector.o
+  CC [M]  net/bridge/br_switchdev.o
+  CC [M]  net/decnet/dn_nsp_in.o
+  CC      kernel/trace/trace_nop.o
+  CC [M]  fs/btrfs/ulist.o
+  CC [M]  net/ceph/ceph_fs.o
+  CC [M]  net/dccp/output.o
+  CC [M]  net/ceph/ceph_strings.o
+  CC [M]  net/bridge/br_netfilter_hooks.o
+  CC      kernel/trace/trace_stack.o
+  CC [M]  fs/cifs/cifs_spnego.o
+  CC [M]  net/decnet/dn_nsp_out.o
+  CC [M]  net/ceph/ceph_hash.o
+  CC [M]  fs/btrfs/qgroup.o
+  CC      net/core/sysctl_net_core.o
+  CC [M]  net/ceph/pagevec.o
+  CC [M]  net/dccp/proto.o
+  CC      kernel/trace/trace_mmiotrace.o
+  CC [M]  fs/cifs/dns_resolve.o
+  CC [M]  net/decnet/dn_route.o
+  CC [M]  net/bridge/br_netfilter_ipv6.o
+  CC [M]  net/ceph/snapshot.o
+  CC      net/core/dev.o
+  CC      kernel/trace/trace_functions_graph.o
+  CC [M]  fs/cifs/cifs_dfs_ref.o
+  CC [M]  net/ceph/string_table.o
+  CC [M]  net/dccp/timer.o
+  CC [M]  fs/btrfs/send.o
+  AR      net/bridge/built-in.a
+  LD [M]  net/bridge/bridge.o
+  LD [M]  net/bridge/br_netfilter.o
+  LD [M]  net/ceph/libceph.o
+  CC      kernel/trace/blktrace.o
+  CC      fs/crypto/crypto.o
+  CC      net/dns_resolver/dns_key.o
+  CC [M]  net/decnet/dn_dev.o
+  CC      net/dns_resolver/dns_query.o
+  CC [M]  fs/cifs/fscache.o
+  CC [M]  net/dccp/qpolicy.o
+  CC      fs/crypto/fname.o
+  AR      net/dns_resolver/built-in.a
+  CC      net/core/ethtool.o
+  CC      fs/crypto/hooks.o
+  CC      kernel/trace/trace_events.o
+  CC [M]  net/decnet/dn_neigh.o
+  CC [M]  net/dccp/ccids/ccid2.o
+  CC [M]  fs/cifs/cache.o
+  CC      fs/crypto/keyinfo.o
+  CC [M]  net/decnet/dn_timer.o
+  CC [M]  fs/btrfs/dev-replace.o
+  CC      fs/crypto/policy.o
+  LD [M]  fs/cifs/cifs.o
+  CC      net/core/dev_addr_lists.o
+  CC      kernel/cpu.o
+  CC [M]  net/dccp/ackvec.o
+  CC      kernel/trace/trace_export.o
+  CC      fs/crypto/bio.o
+  CC [M]  net/decnet/sysctl_net_decnet.o
+  CC [M]  fs/btrfs/raid56.o
+  CC      kernel/trace/trace_syscalls.o
+  CC      net/core/dst.o
+  AR      fs/crypto/built-in.a
+  CC      fs/debugfs/inode.o
+  CC [M]  net/dccp/sysctl.o
+  CC [M]  fs/btrfs/uuid-tree.o
+  AR      net/decnet/built-in.a
+  LD [M]  net/decnet/decnet.o
+  CC      kernel/exit.o
+  CC [M]  net/dsa/dsa.o
+  CC      kernel/trace/trace_event_perf.o
+  CC      fs/debugfs/file.o
+  CC      net/core/netevent.o
+  CC [M]  net/dccp/ipv4.o
+  CC      net/ethernet/eth.o
+  CC [M]  net/dsa/dsa2.o
+  CC      net/core/neighbour.o
+  CC      kernel/trace/trace_events_filter.o
+  CC [M]  fs/btrfs/props.o
+  AR      fs/debugfs/built-in.a
+  CC      fs/devpts/inode.o
+  CC [M]  net/dccp/ipv6.o
+  AR      net/ethernet/built-in.a
+  CC [M]  net/dsa/master.o
+  CC [M]  fs/btrfs/free-space-tree.o
+  CC [M]  net/dsa/port.o
+  CC [M]  fs/btrfs/tree-checker.o
+  AR      fs/devpts/built-in.a
+  CC [M]  fs/dlm/ast.o
+  CC      kernel/trace/trace_events_trigger.o
+  CC [M]  net/dsa/slave.o
+  CC [M]  fs/dlm/config.o
+  CC [M]  net/dccp/diag.o
+  CC [M]  fs/btrfs/acl.o
+  CC [M]  net/dsa/switch.o
+  CC      fs/ecryptfs/dentry.o
+  CC      kernel/trace/trace_events_hist.o
+  CC      net/core/rtnetlink.o
+  LD [M]  net/dccp/dccp.o
+  LD [M]  net/dccp/dccp_ipv4.o
+  LD [M]  net/dccp/dccp_ipv6.o
+  LD [M]  net/dccp/dccp_diag.o
+  LD [M]  fs/btrfs/btrfs.o
+  CC [M]  fs/dlm/dir.o
+  CC      fs/ecryptfs/file.o
+  CC [M]  net/hsr/hsr_main.o
+  CC      kernel/softirq.o
+  CC [M]  net/dsa/legacy.o
+  CC      net/core/utils.o
+  CC [M]  fs/dlm/lock.o
+  CC      fs/ecryptfs/inode.o
+  CC [M]  net/hsr/hsr_framereg.o
+  CC [M]  net/dsa/tag_brcm.o
+  CC      net/core/link_watch.o
+  CC      fs/efivarfs/inode.o
+  CC      fs/ecryptfs/main.o
+net/core/rtnetlink.c: In function 'rtnl_newlink':
+net/core/rtnetlink.c:3106:1: warning: the frame size of 1280 bytes is larger than 1024 bytes [-Wframe-larger-than=]
+ }
+ ^
+  CC [M]  net/hsr/hsr_device.o
+  CC      fs/efivarfs/file.o
+  CC      kernel/trace/bpf_trace.o
+  CC      net/core/filter.o
+  CC [M]  net/dsa/tag_dsa.o
+  CC [M]  fs/dlm/lockspace.o
+  CC      fs/efivarfs/super.o
+  CC      fs/ecryptfs/super.o
+  CC [M]  net/hsr/hsr_netlink.o
+  AR      fs/efivarfs/built-in.a
+  CC      kernel/resource.o
+  AR      net/ieee802154/6lowpan/built-in.a
+  CC [M]  net/dsa/tag_edsa.o
+  CC [M]  net/ieee802154/6lowpan/core.o
+  CC [M]  fs/dlm/main.o
+  CC      fs/ecryptfs/mmap.o
+  CC      kernel/trace/trace_kprobe.o
+  CC [M]  net/hsr/hsr_slave.o
+  CC [M]  fs/dlm/member.o
+  CC      fs/ecryptfs/read_write.o
+  CC [M]  net/dsa/tag_ksz.o
+  CC      kernel/sysctl.o
+  CC [M]  net/ieee802154/6lowpan/rx.o
+  CC [M]  net/hsr/hsr_forward.o
+  CC [M]  fs/dlm/memory.o
+  CC      fs/ecryptfs/crypto.o
+  CC      kernel/trace/power-traces.o
+  LD [M]  net/hsr/hsr.o
+  CC [M]  net/dsa/tag_lan9303.o
+  CC [M]  fs/dlm/midcomms.o
+  CC [M]  net/ieee802154/6lowpan/reassembly.o
+  CC [M]  net/ife/ife.o
+  CC [M]  fs/dlm/netlink.o
+  CC      net/core/sock_diag.o
+  CC      kernel/sysctl_binary.o
+  CC      fs/ecryptfs/keystore.o
+  CC [M]  net/dsa/tag_mtk.o
+  CC      net/ipv4/bpfilter/sockopt.o
+  CC      kernel/trace/rpm-traces.o
+  CC [M]  net/ieee802154/6lowpan/tx.o
+  CC [M]  fs/dlm/lowcomms.o
+  AR      net/ipv4/bpfilter/built-in.a
+  AR      net/ipv4/netfilter/built-in.a
+  CC      kernel/capability.o
+  CC [M]  net/ipv4/netfilter/nf_conntrack_l3proto_ipv4.o
+  CC      net/core/dev_ioctl.o
+  CC [M]  net/dsa/tag_qca.o
+  CC      kernel/trace/trace_kdb.o
+  CC      fs/ecryptfs/kthread.o
+  LD [M]  net/ieee802154/6lowpan/ieee802154_6lowpan.o
+  CC [M]  net/ieee802154/netlink.o
+  CC [M]  net/ipv6/ila/ila_common.o
+  CC      net/core/tso.o
+  CC      kernel/trace/trace_probe.o
+  CC [M]  net/ipv4/netfilter/nf_conntrack_proto_icmp.o
+  CC [M]  fs/dlm/plock.o
+  CC      fs/ecryptfs/debug.o
+  CC [M]  net/ieee802154/nl-mac.o
+  CC [M]  net/dsa/tag_trailer.o
+  CC      net/core/sock_reuseport.o
+  CC [M]  net/ipv6/ila/ila_lwt.o
+  CC      fs/ecryptfs/messaging.o
+  CC [M]  fs/dlm/rcom.o
+  CC      kernel/trace/trace_uprobe.o
+  CC [M]  net/ipv4/netfilter/nf_nat_l3proto_ipv4.o
+  LD [M]  net/dsa/dsa_core.o
+  CC      net/ipv4/route.o
+  CC [M]  fs/dlm/recover.o
+  CC [M]  net/ieee802154/nl-phy.o
+  CC      fs/ecryptfs/miscdev.o
+  CC      net/core/fib_notifier.o
+  CC [M]  net/ipv6/ila/ila_xlat.o
+  CC [M]  net/ipv4/netfilter/nf_nat_proto_icmp.o
+  AR      kernel/trace/built-in.a
+  CC      kernel/ptrace.o
+  CC [M]  fs/dlm/recoverd.o
+  AR      fs/ecryptfs/built-in.a
+  AR      net/ipv6/netfilter/built-in.a
+  CC [M]  net/ieee802154/nl_policy.o
+  CC [M]  net/ipv6/netfilter/ip6_tables.o
+  CC      net/core/xdp.o
+  CC [M]  fs/dlm/requestqueue.o
+  CC [M]  net/ieee802154/core.o
+  CC [M]  net/ipv4/netfilter/nf_nat_masquerade_ipv4.o
+  LD [M]  net/ipv6/ila/ila.o
+  CC      net/ipv6/af_inet6.o
+  CC      net/core/net-sysfs.o
+  CC      kernel/user.o
+  CC [M]  fs/dlm/user.o
+  CC      net/ipv4/inetpeer.o
+  CC      kernel/signal.o
+  CC [M]  net/ieee802154/header_ops.o
+  CC [M]  net/ipv4/netfilter/nf_defrag_ipv4.o
+  CC [M]  net/ipv6/netfilter/ip6table_filter.o
+  CC [M]  fs/dlm/util.o
+  CC      net/core/page_pool.o
+  CC [M]  net/kcm/kcmsock.o
+  CC [M]  net/ieee802154/sysfs.o
+  LD [M]  fs/dlm/dlm.o
+  CC      kernel/sys.o
+  CC [M]  fs/efs/super.o
+  CC [M]  net/ipv4/netfilter/nf_socket_ipv4.o
+  CC [M]  net/ipv6/netfilter/ip6table_mangle.o
+  CC      net/core/net-procfs.o
+  CC [M]  fs/efs/inode.o
+  CC [M]  net/ieee802154/nl802154.o
+  CC [M]  net/ipv6/netfilter/ip6table_raw.o
+  CC      net/core/netpoll.o
+  CC [M]  net/ipv4/netfilter/nf_tproxy_ipv4.o
+  CC [M]  fs/efs/namei.o
+  CC [M]  net/kcm/kcmproc.o
+  CC      net/ipv6/anycast.o
+  CC [M]  fs/efs/dir.o
+  CC [M]  net/ipv6/netfilter/ip6table_security.o
+  CC      kernel/umh.o
+  CC [M]  net/ieee802154/trace.o
+  CC [M]  net/ipv4/netfilter/nf_log_arp.o
+  CC [M]  fs/efs/file.o
+  LD [M]  net/kcm/kcm.o
+  CC      net/ipv4/protocol.o
+  CC      net/core/fib_rules.o
+  AR      fs/exofs/built-in.a
+  CC [M]  fs/exofs/ore.o
+  CC [M]  fs/efs/symlink.o
+  CC [M]  net/ipv6/netfilter/ip6table_nat.o
+  CC      kernel/workqueue.o
+  CC [M]  net/ipv4/netfilter/nf_log_ipv4.o
+  CC      net/ipv4/ip_input.o
+  LD [M]  fs/efs/efs.o
+  CC [M]  net/key/af_key.o
+  CC [M]  net/ieee802154/socket.o
+  CC      net/core/net-traces.o
+  CC [M]  net/ipv6/netfilter/nf_conntrack_l3proto_ipv6.o
+  CC [M]  fs/exofs/ore_raid.o
+  CC [M]  net/ipv4/netfilter/nf_reject_ipv4.o
+  CC      net/ipv6/ip6_output.o
+  AR      net/ieee802154/built-in.a
+  LD [M]  net/ieee802154/ieee802154.o
+  LD [M]  net/ieee802154/ieee802154_socket.o
+  CC      kernel/pid.o
+  CC [M]  net/ipv6/netfilter/nf_conntrack_proto_icmpv6.o
+  CC [M]  fs/exofs/inode.o
+  CC [M]  net/ipv4/netfilter/nf_nat_h323.o
+  CC [M]  net/l2tp/l2tp_core.o
+  CC      net/core/timestamping.o
+  CC      kernel/task_work.o
+  CC [M]  net/ipv6/netfilter/nf_nat_l3proto_ipv6.o
+  CC      net/core/ptp_classifier.o
+  CC [M]  net/ipv4/netfilter/nf_nat_pptp.o
+  CC      kernel/extable.o
+  CC      net/core/netprio_cgroup.o
+  CC [M]  fs/exofs/file.o
+  CC      fs/exportfs/expfs.o
+  CC [M]  net/ipv6/netfilter/nf_nat_proto_icmpv6.o
+  CC      net/l3mdev/l3mdev.o
+  CC [M]  net/l2tp/l2tp_ppp.o
+  CC      kernel/params.o
+  AR      fs/exportfs/built-in.a
+  CC      net/ipv4/ip_fragment.o
+  CC      net/core/netclassid_cgroup.o
+  ASN.1   net/ipv4/netfilter/nf_nat_snmp_basic.asn1.c
+  CC [M]  fs/exofs/namei.o
+  CC [M]  net/ipv4/netfilter/nf_nat_proto_gre.o
+  AR      net/l3mdev/built-in.a
+  CC [M]  net/lapb/lapb_in.o
+  CC [M]  net/ipv6/netfilter/nf_nat_masquerade_ipv6.o
+  CC      kernel/kthread.o
+  CC      net/core/lwtunnel.o
+  CC [M]  net/l2tp/l2tp_ip.o
+  CC [M]  net/ipv4/netfilter/nft_chain_route_ipv4.o
+  CC      net/ipv4/ip_forward.o
+  CC [M]  fs/exofs/dir.o
+  CC [M]  net/lapb/lapb_out.o
+  CC [M]  net/ipv6/netfilter/nf_defrag_ipv6_hooks.o
+  CC      kernel/sys_ni.o
+  CC      net/core/lwt_bpf.o
+  CC      kernel/nsproxy.o
+  CC [M]  net/ipv4/netfilter/nft_chain_nat_ipv4.o
+  CC      net/ipv4/ip_options.o
+  CC [M]  net/l2tp/l2tp_netlink.o
+  CC [M]  net/lapb/lapb_subr.o
+  CC [M]  net/ipv6/netfilter/nf_conntrack_reasm.o
+  CC [M]  fs/exofs/super.o
+  CC      kernel/notifier.o
+  CC      net/core/dst_cache.o
+  CC [M]  net/ipv4/netfilter/nft_reject_ipv4.o
+  CC [M]  net/lapb/lapb_timer.o
+  CC      net/ipv4/ip_output.o
+  CC [M]  net/l2tp/l2tp_eth.o
+  CC      kernel/ksysfs.o
+  CC [M]  net/ipv6/netfilter/nf_socket_ipv6.o
+  CC      net/core/gro_cells.o
+  CC [M]  net/ipv4/netfilter/nft_fib_ipv4.o
+  CC [M]  fs/exofs/sys.o
+  CC [M]  net/lapb/lapb_iface.o
+  CC      kernel/cred.o
+  CC [M]  net/ipv6/netfilter/nf_tproxy_ipv6.o
+  CC [M]  net/l2tp/l2tp_debugfs.o
+  CC [M]  net/core/pktgen.o
+  CC [M]  net/ipv4/netfilter/nft_masq_ipv4.o
+  LD [M]  fs/exofs/libore.o
+  CC      kernel/reboot.o
+  LD [M]  fs/exofs/exofs.o
+  CC      fs/ext4/balloc.o
+  LD [M]  net/lapb/lapb.o
+  CC      net/ipv6/ip6_input.o
+  CC      net/ipv4/ip_sockglue.o
+  CC [M]  net/ipv6/netfilter/nf_log_ipv6.o
+  CC [M]  net/l2tp/l2tp_ip6.o
+  CC      kernel/async.o
+  CC [M]  net/ipv4/netfilter/nft_redir_ipv4.o
+  CC      kernel/range.o
+  CC [M]  net/core/drop_monitor.o
+  CC      fs/ext4/bitmap.o
+  CC      kernel/smpboot.o
+  CC      net/ipv4/inet_hashtables.o
+  CC [M]  net/ipv6/netfilter/nf_reject_ipv6.o
+  CC [M]  net/ipv4/netfilter/nft_dup_ipv4.o
+  CC      net/ipv6/addrconf.o
+  CC      fs/ext4/block_validity.o
+  CC      kernel/ucount.o
+  CC [M]  fs/f2fs/dir.o
+  CC [M]  net/core/devlink.o
+  CC      kernel/kmod.o
+  CC [M]  net/ipv6/netfilter/nf_dup_ipv6.o
+  CC [M]  net/ipv4/netfilter/nf_flow_table_ipv4.o
+  CC      fs/ext4/dir.o
+  CC [M]  net/llc/llc_core.o
+  CC      kernel/groups.o
+  CC [M]  net/ipv4/netfilter/ip_tables.o
+  CC [M]  fs/f2fs/file.o
+  CC [M]  net/ipv6/netfilter/nft_chain_route_ipv6.o
+  CC      fs/ext4/ext4_jbd2.o
+  CC [M]  net/llc/llc_input.o
+  CC      kernel/kcmp.o
+  CC [M]  net/core/failover.o
+  CC [M]  net/ipv6/netfilter/nft_chain_nat_ipv6.o
+  CC [M]  net/llc/llc_output.o
+  CC      fs/ext4/extents.o
+  CC      kernel/freezer.o
+  CC [M]  net/ipv4/netfilter/iptable_filter.o
+  CC      net/ipv6/addrlabel.o
+  AR      net/core/built-in.a
+  CC [M]  net/llc/llc_if.o
+  CC [M]  net/ipv6/netfilter/nft_reject_ipv6.o
+  CC [M]  net/mac80211/main.o
+  CC      kernel/profile.o
+  CC [M]  fs/f2fs/inode.o
+  CC [M]  net/ipv4/netfilter/iptable_mangle.o
+  CC [M]  net/ipv6/netfilter/nft_masq_ipv6.o
+  CC      fs/ext4/extents_status.o
+  CC [M]  net/llc/llc_c_ev.o
+  CC      kernel/stacktrace.o
+  CC [M]  net/ipv4/netfilter/iptable_nat.o
+  CC      kernel/futex.o
+  CC [M]  fs/f2fs/namei.o
+  CC [M]  net/ipv6/netfilter/nft_redir_ipv6.o
+  CC [M]  net/mac80211/status.o
+  CC [M]  net/llc/llc_c_ac.o
+  CC      fs/ext4/file.o
+  CC      net/ipv4/inet_timewait_sock.o
+  CC [M]  net/ipv4/netfilter/iptable_raw.o
+  CC [M]  net/ipv6/netfilter/nft_dup_ipv6.o
+  CC [M]  fs/f2fs/hash.o
+  CC      fs/ext4/fsmap.o
+  CC      kernel/futex_compat.o
+  CC [M]  net/ipv4/netfilter/iptable_security.o
+  CC      net/ipv4/inet_connection_sock.o
+  CC [M]  net/mac80211/driver-ops.o
+  CC [M]  net/llc/llc_conn.o
+  CC [M]  net/ipv6/netfilter/nft_fib_ipv6.o
+  CC [M]  fs/f2fs/super.o
+  CC      kernel/dma.o
+  CC [M]  net/ipv4/netfilter/ipt_ah.o
+  CC      fs/ext4/fsync.o
+  CC      kernel/smp.o
+  CC [M]  net/ipv6/netfilter/nf_flow_table_ipv6.o
+  CC [M]  net/llc/llc_c_st.o
+  CC      net/ipv4/tcp.o
+  CC [M]  net/mac80211/sta_info.o
+  CC      kernel/uid16.o
+  CC [M]  net/ipv4/netfilter/ipt_rpfilter.o
+  CC [M]  net/ipv6/netfilter/ip6t_ah.o
+  CC      fs/ext4/hash.o
+  CC [M]  net/llc/llc_pdu.o
+  CC      kernel/module.o
+  CC [M]  net/ipv4/netfilter/ipt_CLUSTERIP.o
+  CC      fs/ext4/ialloc.o
+  CC [M]  net/ipv6/netfilter/ip6t_eui64.o
+  CC [M]  net/llc/llc_sap.o
+  CC [M]  net/ipv6/netfilter/ip6t_frag.o
+  CC [M]  net/llc/llc_s_ac.o
+  CC [M]  net/ipv4/netfilter/ipt_ECN.o
+  CC [M]  fs/f2fs/inline.o
+  CC [M]  net/mac80211/wep.o
+  CC      net/ipv4/tcp_input.o
+  CC      fs/ext4/indirect.o
+  CC [M]  net/llc/llc_s_ev.o
+  CC [M]  net/ipv6/netfilter/ip6t_ipv6header.o
+  CC [M]  net/ipv4/netfilter/ipt_MASQUERADE.o
+  CC      kernel/module_signing.o
+  CC [M]  net/mac80211/aead_api.o
+  CC      kernel/kallsyms.o
+  CC [M]  fs/f2fs/checkpoint.o
+  CC [M]  net/llc/llc_s_st.o
+  CC      fs/ext4/inline.o
+  CC [M]  net/mac80211/wpa.o
+  CC [M]  net/ipv6/netfilter/ip6t_mh.o
+  CC [M]  net/ipv4/netfilter/ipt_REJECT.o
+  CC      kernel/acct.o
+  CC [M]  net/llc/af_llc.o
+  CC [M]  net/ipv6/netfilter/ip6t_hbh.o
+  CC [M]  net/ipv4/netfilter/ipt_SYNPROXY.o
+  CC [M]  fs/f2fs/gc.o
+  CC      fs/ext4/inode.o
+  CC      kernel/crash_core.o
+  CC [M]  net/mac80211/scan.o
+  CC [M]  net/llc/llc_station.o
+  CC      net/ipv4/tcp_output.o
+  CC [M]  net/ipv6/netfilter/ip6t_rpfilter.o
+  CC      kernel/kexec_core.o
+  CC [M]  net/ipv4/netfilter/arp_tables.o
+  CC [M]  net/llc/llc_proc.o
+  CC [M]  net/ipv6/netfilter/ip6t_rt.o
+  CC [M]  fs/f2fs/data.o
+  CC      kernel/kexec.o
+  CC [M]  net/mac80211/offchannel.o
+  CC [M]  net/llc/sysctl_net_llc.o
+  CC [M]  net/ipv4/netfilter/arpt_mangle.o
+  CC      kernel/kexec_file.o
+  CC [M]  net/ipv6/netfilter/ip6t_srh.o
+  LD [M]  net/llc/llc.o
+  LD [M]  net/llc/llc2.o
+  CC      net/ipv6/route.o
+  CC      fs/fat/cache.o
+  CC [M]  net/ipv4/netfilter/arptable_filter.o
+  CC [M]  net/mac80211/ht.o
+  CC      kernel/compat.o
+  CC [M]  net/ipv6/netfilter/ip6t_MASQUERADE.o
+  CC      fs/ext4/ioctl.o
+  CC      fs/fat/dir.o
+  CC [M]  net/ipv4/netfilter/nf_dup_ipv4.o
+  CC [M]  fs/f2fs/node.o
+  CC      kernel/utsname.o
+  CC [M]  net/ipv6/netfilter/ip6t_NPT.o
+  CC [M]  net/mac80211/agg-tx.o
+  CC      kernel/user_namespace.o
+  LD [M]  net/ipv4/netfilter/nf_conntrack_ipv4.o
+  LD [M]  net/ipv4/netfilter/nf_nat_ipv4.o
+  CC [M]  net/ipv4/netfilter/nf_nat_snmp_basic.asn1.o
+  CC      fs/fat/fatent.o
+  CC      fs/ext4/mballoc.o
+  CC [M]  net/ipv4/netfilter/nf_nat_snmp_basic_main.o
+  CC [M]  net/ipv6/netfilter/ip6t_REJECT.o
+  CC      kernel/pid_namespace.o
+  CC      fs/fat/file.o
+  LD [M]  net/ipv4/netfilter/nf_nat_snmp_basic.o
+  CC      net/ipv4/tcp_timer.o
+  CC      net/ipv6/ip6_fib.o
+  CC [M]  net/mac80211/agg-rx.o
+  CC [M]  net/ipv6/netfilter/ip6t_SYNPROXY.o
+  CC      kernel/stop_machine.o
+  CC      fs/fat/inode.o
+  CC [M]  fs/f2fs/segment.o
+  CC      kernel/audit.o
+  CC      net/ipv4/tcp_ipv4.o
+  LD [M]  net/ipv6/netfilter/nf_conntrack_ipv6.o
+  LD [M]  net/ipv6/netfilter/nf_nat_ipv6.o
+  LD [M]  net/ipv6/netfilter/nf_defrag_ipv6.o
+  CC      net/ipv6/ipv6_sockglue.o
+  CC [M]  net/mac80211/vht.o
+  CC      fs/ext4/migrate.o
+  CC      fs/fat/misc.o
+  CC [M]  net/mac802154/main.o
+  CC      fs/fat/nfs.o
+  CC      fs/ext4/mmp.o
+  CC      kernel/auditfilter.o
+  CC [M]  net/mac80211/ibss.o
+  CC      net/ipv6/ndisc.o
+  CC [M]  net/mac802154/rx.o
+  CC      fs/fat/namei_vfat.o
+  CC      net/ipv4/tcp_minisocks.o
+  CC      fs/ext4/move_extent.o
+  CC [M]  net/mac802154/tx.o
+  CC [M]  fs/f2fs/recovery.o
+  CC [M]  fs/fat/namei_msdos.o
+  CC      kernel/auditsc.o
+  CC      fs/ext4/namei.o
+  CC      net/ipv6/udp.o
+  CC      net/ipv4/tcp_cong.o
+  CC [M]  net/mac802154/mac_cmd.o
+  CC [M]  net/mac80211/iface.o
+  AR      fs/fat/built-in.a
+  LD [M]  fs/fat/msdos.o
+  CC [M]  fs/freevxfs/vxfs_bmap.o
+  CC [M]  fs/f2fs/shrinker.o
+  CC [M]  net/mac802154/mib.o
+  CC [M]  fs/freevxfs/vxfs_fshead.o
+  CC      kernel/audit_watch.o
+  CC [M]  fs/f2fs/extent_cache.o
+  CC      net/ipv4/tcp_metrics.o
+  CC [M]  fs/freevxfs/vxfs_immed.o
+  CC [M]  net/mac802154/iface.o
+  CC [M]  net/mac80211/rate.o
+  CC      net/ipv6/udplite.o
+  CC      kernel/audit_fsnotify.o
+  CC [M]  fs/freevxfs/vxfs_inode.o
+  CC      fs/ext4/page-io.o
+  CC [M]  fs/f2fs/sysfs.o
+  CC      net/ipv4/tcp_fastopen.o
+  CC [M]  fs/freevxfs/vxfs_lookup.o
+  CC      kernel/audit_tree.o
+  CC [M]  net/mac802154/llsec.o
+  CC      net/ipv6/raw.o
+  CC      fs/ext4/readpage.o
+  CC [M]  fs/freevxfs/vxfs_olt.o
+  CC [M]  fs/f2fs/debug.o
+  CC [M]  net/mac80211/michael.o
+  CC      net/ipv4/tcp_rate.o
+  CC [M]  fs/freevxfs/vxfs_subr.o
+  CC      fs/ext4/resize.o
+  CC      kernel/kprobes.o
+  CC [M]  fs/f2fs/xattr.o
+  CC [M]  fs/freevxfs/vxfs_super.o
+  CC [M]  net/mac802154/util.o
+  CC [M]  net/mac80211/tkip.o
+  CC      net/ipv6/icmp.o
+  CC      net/ipv4/tcp_recovery.o
+  LD [M]  fs/freevxfs/freevxfs.o
+  AR      net/mpls/built-in.a
+  CC [M]  net/mpls/mpls_gso.o
+  CC [M]  net/mac802154/cfg.o
+  CC [M]  fs/f2fs/acl.o
+  CC      fs/ext4/super.o
+  CC      kernel/hung_task.o
+  CC      net/ipv4/tcp_ulp.o
+  CC [M]  net/mac80211/aes_cmac.o
+  CC [M]  net/mpls/af_mpls.o
+  CC      net/ipv6/mcast.o
+  LD [M]  fs/f2fs/f2fs.o
+  CC      net/ncsi/ncsi-cmd.o
+  CC [M]  net/mac802154/trace.o
+  CC      kernel/watchdog.o
+  CC      net/ipv4/tcp_offload.o
+  CC [M]  net/mac80211/aes_gmac.o
+  CC      kernel/watchdog_hld.o
+  CC      net/ncsi/ncsi-rsp.o
+  LD [M]  net/mac802154/mac802154.o
+  CC      fs/ext4/symlink.o
+  CC [M]  net/mac80211/fils_aead.o
+  CC      kernel/seccomp.o
+  CC [M]  net/mpls/mpls_iptunnel.o
+  CC      net/ipv4/datagram.o
+  CC      net/ipv6/reassembly.o
+  CC [M]  fs/fscache/cache.o
+  CC      net/ncsi/ncsi-aen.o
+  CC      net/ipv4/raw.o
+  LD [M]  net/mpls/mpls_router.o
+  CC [M]  net/mac80211/cfg.o
+  CC [M]  net/netfilter/ipset/ip_set_core.o
+  CC [M]  fs/fscache/cookie.o
+  CC      kernel/relay.o
+  CC      net/ncsi/ncsi-manage.o
+  CC      net/ipv6/tcp_ipv6.o
+  CC      kernel/utsname_sysctl.o
+  CC [M]  fs/fscache/fsdef.o
+  CC      net/ipv4/udp.o
+  CC      kernel/delayacct.o
+  CC [M]  fs/fscache/main.o
+  CC      net/ncsi/ncsi-netlink.o
+  CC [M]  net/netfilter/ipset/ip_set_getport.o
+  CC      kernel/taskstats.o
+  CC      net/ipv6/ping.o
+  CC [M]  net/mac80211/ethtool.o
+  AR      net/ncsi/built-in.a
+  CC      kernel/tsacct.o
+  CC [M]  net/netfilter/ipset/pfxlen.o
+  CC      net/netlabel/netlabel_user.o
+  CC [M]  fs/fscache/netfs.o
+  CC      fs/ext4/sysfs.o
+  CC      net/ipv6/exthdrs.o
+  CC      kernel/tracepoint.o
+  CC [M]  fs/fscache/object.o
+  CC [M]  net/netfilter/ipset/ip_set_bitmap_ip.o
+  CC      net/netlabel/netlabel_kapi.o
+  CC      net/ipv4/udplite.o
+  CC      fs/ext4/xattr.o
+  CC [M]  net/mac80211/rx.o
+  CC      kernel/elfcore.o
+  CC      kernel/irq_work.o
+  CC [M]  fs/fscache/operation.o
+  CC      net/ipv4/udp_offload.o
+  CC      net/ipv6/datagram.o
+  CC      net/netlabel/netlabel_domainhash.o
+  CC      kernel/user-return-notifier.o
+  CC [M]  net/netfilter/ipset/ip_set_bitmap_ipmac.o
+  CC      kernel/padata.o
+  CC [M]  fs/fscache/page.o
+  CC      fs/ext4/xattr_trusted.o
+  CC      net/ipv4/arp.o
+  CC      net/netlabel/netlabel_addrlist.o
+  CC      kernel/crash_dump.o
+  CC      net/ipv6/ip6_flowlabel.o
+  CC [M]  net/netfilter/ipset/ip_set_bitmap_port.o
+  CC      fs/ext4/xattr_user.o
+  CC      kernel/jump_label.o
+  CC [M]  net/mac80211/spectmgmt.o
+  CC [M]  fs/fscache/proc.o
+  CC      fs/ext4/acl.o
+  CC      net/netlabel/netlabel_mgmt.o
+  CC      kernel/iomem.o
+  CC [M]  fs/fscache/stats.o
+  CC      net/ipv6/inet6_connection_sock.o
+  CC      net/ipv4/icmp.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_ip.o
+  CC      fs/ext4/xattr_security.o
+  CC      kernel/memremap.o
+  CC [M]  net/mac80211/tx.o
+  LD [M]  fs/fscache/fscache.o
+  CC [M]  net/netfilter/ipvs/ip_vs_conn.o
+  CC      net/netlabel/netlabel_unlabeled.o
+  CC      net/ipv6/udp_offload.o
+  AR      fs/ext4/built-in.a
+  CC      fs/fuse/dev.o
+  CC      kernel/rseq.o
+  CC      net/ipv4/devinet.o
+  CC      net/ipv6/seg6.o
+  CC      net/netlabel/netlabel_cipso_v4.o
+  CC [M]  kernel/torture.o
+  CC [M]  net/netfilter/ipvs/ip_vs_core.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_ipmac.o
+  CC      fs/fuse/dir.o
+  AR      kernel/built-in.a
+  CC      net/ipv6/fib6_notifier.o
+  CC      net/netlink/af_netlink.o
+  CC      net/netlabel/netlabel_calipso.o
+  CC      net/ipv4/af_inet.o
+  CC [M]  net/mac80211/key.o
+  CC      net/ipv6/sysctl_net_ipv6.o
+  CC [M]  net/netfilter/ipvs/ip_vs_ctl.o
+  CC      fs/fuse/file.o
+  AR      net/netlabel/built-in.a
+  CC [M]  net/netfilter/ipset/ip_set_hash_ipmark.o
+  CC [M]  net/netrom/af_netrom.o
+  CC      net/ipv6/ip6mr.o
+  CC      net/ipv4/igmp.o
+  CC      net/netlink/genetlink.o
+  CC [M]  net/mac80211/util.o
+  CC [M]  net/netrom/nr_dev.o
+  CC      fs/fuse/inode.o
+  CC [M]  net/netfilter/ipvs/ip_vs_sched.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_ipport.o
+  CC [M]  net/netlink/diag.o
+  CC [M]  net/netrom/nr_in.o
+  CC      net/ipv6/xfrm6_policy.o
+  CC      net/ipv4/fib_frontend.o
+  CC      fs/fuse/control.o
+  CC [M]  net/netfilter/ipvs/ip_vs_xmit.o
+  AR      net/netlink/built-in.a
+  LD [M]  net/netlink/netlink_diag.o
+  CC [M]  net/netrom/nr_loopback.o
+  CC [M]  net/nfc/hci/core.o
+  CC      fs/fuse/xattr.o
+  CC [M]  net/mac80211/wme.o
+  CC      net/ipv6/xfrm6_state.o
+  CC [M]  net/netrom/nr_out.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_ipportip.o
+  CC [M]  net/nfc/hci/hcp.o
+  CC      fs/fuse/acl.o
+  CC      net/ipv4/fib_semantics.o
+  CC [M]  net/netfilter/ipvs/ip_vs_app.o
+  CC      net/ipv6/xfrm6_input.o
+  CC [M]  net/mac80211/chan.o
+  CC [M]  net/nfc/hci/command.o
+  CC [M]  fs/fuse/cuse.o
+  CC [M]  net/netrom/nr_route.o
+  CC [M]  net/netfilter/ipvs/ip_vs_sync.o
+  CC [M]  net/nfc/hci/llc.o
+  CC      net/ipv6/xfrm6_output.o
+  AR      fs/fuse/built-in.a
+  CC [M]  fs/gfs2/acl.o
+  CC      net/ipv4/fib_trie.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_ipportnet.o
+  CC [M]  net/nfc/hci/llc_nop.o
+  CC [M]  net/netrom/nr_subr.o
+  CC [M]  fs/gfs2/bmap.o
+  CC      net/ipv6/xfrm6_protocol.o
+  CC [M]  net/mac80211/trace.o
+  CC [M]  net/nfc/hci/llc_shdlc.o
+  CC [M]  net/netfilter/ipvs/ip_vs_est.o
+  CC [M]  net/netrom/nr_timer.o
+  LD [M]  net/nfc/hci/hci.o
+  CC [M]  net/nfc/nci/core.o
+  CC      net/ipv4/fib_notifier.o
+  CC      net/ipv6/netfilter.o
+  CC [M]  net/netfilter/ipvs/ip_vs_proto.o
+  CC [M]  fs/gfs2/dir.o
+  CC [M]  net/netrom/sysctl_net_netrom.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_mac.o
+  CC      net/ipv4/inet_fragment.o
+  CC      net/ipv6/fib6_rules.o
+  LD [M]  net/netrom/netrom.o
+  CC [M]  net/nsh/nsh.o
+  CC [M]  net/netfilter/ipvs/ip_vs_pe.o
+  CC [M]  net/nfc/nci/data.o
+  CC [M]  fs/gfs2/xattr.o
+  CC      net/ipv4/ping.o
+  CC [M]  net/openvswitch/actions.o
+  CC      net/ipv6/proc.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_net.o
+  CC [M]  net/netfilter/ipvs/ip_vs_proto_tcp.o
+  CC [M]  net/nfc/nci/lib.o
+  CC [M]  fs/gfs2/glock.o
+  CC [M]  net/nfc/nci/ntf.o
+  CC      net/ipv6/syncookies.o
+  CC      net/ipv4/ip_tunnel_core.o
+  CC [M]  net/netfilter/ipvs/ip_vs_proto_udp.o
+  CC [M]  net/openvswitch/datapath.o
+  CC      net/ipv6/calipso.o
+  CC [M]  net/nfc/nci/rsp.o
+  CC      net/ipv4/gre_offload.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_netport.o
+  CC [M]  net/netfilter/ipvs/ip_vs_proto_ah_esp.o
+  CC [M]  fs/gfs2/glops.o
+  CC [M]  net/nfc/nci/hci.o
+  CC [M]  net/mac80211/mlme.o
+  CC [M]  net/openvswitch/dp_notify.o
+  CC      net/ipv4/metrics.o
+  CC [M]  net/netfilter/ipvs/ip_vs_proto_sctp.o
+  CC      net/ipv6/seg6_iptunnel.o
+  CC [M]  fs/gfs2/log.o
+  CC [M]  net/nfc/nci/spi.o
+  CC [M]  net/openvswitch/flow.o
+  CC      net/ipv4/netlink.o
+  CC [M]  net/netfilter/ipvs/ip_vs_nfct.o
+  CC      net/ipv6/seg6_local.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_netiface.o
+  CC [M]  net/nfc/nci/uart.o
+  CC [M]  fs/gfs2/lops.o
+  CC      net/ipv4/sysctl_net_ipv4.o
+  CC [M]  net/netfilter/ipvs/ip_vs_rr.o
+  LD [M]  net/nfc/nci/nci.o
+  CC [M]  net/openvswitch/flow_netlink.o
+  LD [M]  net/nfc/nci/nci_spi.o
+  LD [M]  net/nfc/nci/nci_uart.o
+  CC [M]  net/nfc/core.o
+  CC [M]  fs/gfs2/main.o
+  CC      net/ipv6/seg6_hmac.o
+  CC [M]  net/mac80211/tdls.o
+  CC [M]  fs/gfs2/meta_io.o
+  CC      net/ipv4/proc.o
+  CC [M]  net/netfilter/ipvs/ip_vs_wrr.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_netnet.o
+  CC [M]  net/nfc/netlink.o
+  CC      net/ipv6/addrconf_core.o
+  CC [M]  fs/gfs2/aops.o
+  CC      net/ipv4/fib_rules.o
+  CC [M]  net/netfilter/ipvs/ip_vs_lc.o
+  CC [M]  net/openvswitch/flow_table.o
+  CC [M]  net/mac80211/ocb.o
+  CC      net/ipv6/exthdrs_core.o
+  CC [M]  fs/gfs2/dentry.o
+  CC      net/ipv4/ipmr.o
+  CC [M]  net/netfilter/ipvs/ip_vs_wlc.o
+  CC [M]  net/nfc/af_nfc.o
+  CC [M]  fs/gfs2/export.o
+  CC      net/ipv6/ip6_checksum.o
+  CC [M]  net/openvswitch/meter.o
+  CC [M]  net/netfilter/ipset/ip_set_hash_netportnet.o
+  CC [M]  net/mac80211/led.o
+  CC [M]  net/nfc/rawsock.o
+  CC [M]  net/netfilter/ipvs/ip_vs_fo.o
+  CC [M]  fs/gfs2/file.o
+  CC      net/ipv6/ip6_icmp.o
+  CC [M]  net/nfc/llcp_core.o
+  CC [M]  net/netfilter/ipvs/ip_vs_ovf.o
+  CC [M]  net/openvswitch/vport.o
+  CC [M]  net/mac80211/debugfs.o
+  CC [M]  fs/gfs2/ops_fstype.o
+  CC      net/ipv4/ipmr_base.o
+  CC      net/ipv6/output_core.o
+  CC [M]  net/netfilter/ipvs/ip_vs_lblc.o
+  CC [M]  net/openvswitch/vport-internal_dev.o
+  CC [M]  net/netfilter/ipset/ip_set_list_set.o
+  CC      net/ipv4/syncookies.o
+  CC [M]  net/mac80211/debugfs_sta.o
+  CC [M]  fs/gfs2/inode.o
+  CC [M]  net/nfc/llcp_commands.o
+  CC      net/ipv6/protocol.o
+  CC [M]  net/netfilter/ipvs/ip_vs_lblcr.o
+  CC [M]  net/openvswitch/vport-netdev.o
+  CC      net/ipv4/netfilter.o
+  LD [M]  net/netfilter/ipset/ip_set.o
+  CC      net/netfilter/core.o
+  CC      net/ipv6/ip6_offload.o
+  CC [M]  fs/gfs2/quota.o
+  CC [M]  net/nfc/llcp_sock.o
+  CC [M]  net/mac80211/debugfs_netdev.o
+  CC [M]  net/openvswitch/conntrack.o
+  CC [M]  net/netfilter/ipvs/ip_vs_dh.o
+  CC      net/ipv4/tcp_cubic.o
+  CC      net/ipv6/tcpv6_offload.o
+  CC      net/netfilter/nf_log.o
+  CC [M]  net/nfc/digital_core.o
+  CC [M]  fs/gfs2/recovery.o
+  CC [M]  net/netfilter/ipvs/ip_vs_sh.o
+  CC      net/ipv4/cipso_ipv4.o
+  CC      net/ipv6/exthdrs_offload.o
+  CC [M]  net/nfc/digital_technology.o
+  CC [M]  net/mac80211/debugfs_key.o
+  CC      net/netfilter/nf_queue.o
+  CC [M]  fs/gfs2/rgrp.o
+  CC [M]  net/openvswitch/vport-vxlan.o
+  CC [M]  net/netfilter/ipvs/ip_vs_mh.o
+  CC      net/ipv6/inet6_hashtables.o
+  CC [M]  net/nfc/digital_dep.o
+  CC      net/netfilter/nf_sockopt.o
+  CC [M]  net/mac80211/mesh.o
+  CC [M]  net/openvswitch/vport-geneve.o
+  CC      net/ipv4/xfrm4_policy.o
+  LD [M]  net/nfc/nfc.o
+  LD [M]  net/nfc/nfc_digital.o
+  CC [M]  fs/gfs2/super.o
+  CC [M]  net/netfilter/ipvs/ip_vs_sed.o
+  CC      net/packet/af_packet.o
+  CC      net/ipv6/mcast_snoop.o
+  CC [M]  net/mac80211/mesh_pathtbl.o
+  CC [M]  net/openvswitch/vport-gre.o
+  CC      net/ipv4/xfrm4_state.o
+  CC [M]  net/netfilter/ipvs/ip_vs_nq.o
+  CC [M]  net/mac80211/mesh_plink.o
+  CC [M]  net/ipv6/ah6.o
+  CC [M]  fs/gfs2/sys.o
+  LD [M]  net/openvswitch/openvswitch.o
+  CC      net/ipv4/xfrm4_input.o
+  CC [M]  net/phonet/pn_dev.o
+  CC [M]  net/mac80211/mesh_hwmp.o
+  CC [M]  net/netfilter/ipvs/ip_vs_ftp.o
+  CC [M]  fs/gfs2/trans.o
+  CC [M]  net/ipv6/esp6.o
+  CC      net/ipv4/xfrm4_output.o
+  CC      net/netfilter/utils.o
+  CC [M]  net/packet/diag.o
+  CC [M]  net/phonet/pn_netlink.o
+  CC [M]  fs/gfs2/util.o
+  CC [M]  net/mac80211/mesh_sync.o
+  CC [M]  net/netfilter/ipvs/ip_vs_pe_sip.o
+  CC [M]  fs/gfs2/lock_dlm.o
+  CC [M]  net/netfilter/nfnetlink.o
+  CC      net/ipv4/xfrm4_protocol.o
+  CC [M]  net/phonet/socket.o
+  AR      net/packet/built-in.a
+  LD [M]  net/packet/af_packet_diag.o
+  CC [M]  net/ipv6/esp6_offload.o
+  CC [M]  net/ipv6/ipcomp6.o
+  LD [M]  net/netfilter/ipvs/ip_vs.o
+  CC [M]  fs/hfs/bitmap.o
+  CC [M]  net/mac80211/mesh_ps.o
+  LD [M]  fs/gfs2/gfs2.o
+  CC [M]  net/ipv4/ip_tunnel.o
+  CC [M]  fs/hfsplus/super.o
+  CC [M]  net/netfilter/nfnetlink_acct.o
+  CC [M]  net/ipv6/xfrm6_tunnel.o
+  CC [M]  net/phonet/datagram.o
+  CC [M]  fs/hfs/bfind.o
+  CC [M]  net/psample/psample.o
+  CC [M]  fs/hfsplus/options.o
+  CC [M]  fs/hfs/bnode.o
+  CC [M]  net/mac80211/pm.o
+  CC [M]  net/netfilter/nfnetlink_queue.o
+  CC [M]  net/phonet/sysctl.o
+  CC [M]  net/ipv6/tunnel6.o
+  CC [M]  fs/hpfs/alloc.o
+  CC [M]  net/ipv4/ipip.o
+  CC [M]  fs/hfsplus/inode.o
+  CC [M]  fs/hfs/brec.o
+  CC [M]  net/phonet/af_phonet.o
+  CC [M]  net/ipv6/xfrm6_mode_transport.o
+  CC [M]  net/mac80211/rc80211_minstrel.o
+  CC [M]  fs/hfsplus/ioctl.o
+  CC [M]  fs/hpfs/anode.o
+  CC [M]  fs/hfs/btree.o
+  CC [M]  net/netfilter/nfnetlink_log.o
+  CC [M]  net/ipv4/fou.o
+  CC [M]  fs/hfsplus/extents.o
+  CC [M]  fs/hfs/catalog.o
+  CC [M]  net/phonet/pep.o
+  CC [M]  net/ipv6/xfrm6_mode_tunnel.o
+  CC [M]  fs/hpfs/buffer.o
+  CC [M]  net/mac80211/rc80211_minstrel_debugfs.o
+  CC [M]  fs/hfs/dir.o
+  CC [M]  fs/hfsplus/catalog.o
+  CC [M]  net/netfilter/nf_conntrack_core.o
+  CC [M]  fs/hpfs/dentry.o
+  CC [M]  net/ipv4/gre_demux.o
+  CC [M]  net/ipv6/xfrm6_mode_ro.o
+  CC [M]  fs/hfs/extent.o
+  CC [M]  net/phonet/pep-gprs.o
+  CC [M]  fs/hfsplus/dir.o
+  CC [M]  net/mac80211/rc80211_minstrel_ht.o
+  CC [M]  fs/hpfs/dir.o
+  CC [M]  fs/hfs/inode.o
+  CC [M]  net/ipv6/xfrm6_mode_beet.o
+  CC [M]  net/ipv4/ip_gre.o
+  CC [M]  fs/hfsplus/btree.o
+  CC [M]  fs/hpfs/dnode.o
+  LD [M]  net/phonet/phonet.o
+  LD [M]  net/phonet/pn_pep.o
+  CC [M]  net/rds/af_rds.o
+  CC [M]  fs/hfs/attr.o
+  CC [M]  net/netfilter/nf_conntrack_standalone.o
+  CC [M]  fs/hfsplus/bnode.o
+  CC [M]  net/ipv6/mip6.o
+  CC [M]  fs/hfs/mdb.o
+  CC [M]  net/mac80211/rc80211_minstrel_ht_debugfs.o
+  CC [M]  fs/hpfs/ea.o
+  CC [M]  net/rds/bind.o
+  CC [M]  net/ipv4/udp_tunnel.o
+  CC [M]  fs/hfs/part_tbl.o
+  CC [M]  net/netfilter/nf_conntrack_expect.o
+  CC [M]  fs/hfsplus/brec.o
+  CC [M]  net/ipv6/ip6_vti.o
+  CC [M]  fs/hpfs/file.o
+  CC [M]  fs/hfs/string.o
+  LD [M]  net/mac80211/mac80211.o
+  CC      fs/hugetlbfs/inode.o
+  CC [M]  fs/hfsplus/bfind.o
+  CC [M]  net/ipv4/ip_vti.o
+  CC [M]  net/rds/cong.o
+  CC [M]  fs/hfs/super.o
+  CC [M]  fs/hpfs/inode.o
+  CC [M]  net/netfilter/nf_conntrack_helper.o
+  CC [M]  fs/hfsplus/tables.o
+  CC [M]  net/ipv6/sit.o
+  CC [M]  fs/hpfs/map.o
+  CC [M]  fs/hfs/sysdep.o
+  AR      fs/hugetlbfs/built-in.a
+  CC [M]  fs/isofs/namei.o
+  CC [M]  fs/hfsplus/unicode.o
+  CC [M]  net/ipv4/ah4.o
+  CC [M]  net/rds/connection.o
+  CC [M]  fs/hfs/trans.o
+  CC [M]  net/netfilter/nf_conntrack_proto.o
+  CC [M]  fs/isofs/inode.o
+  CC [M]  fs/hpfs/name.o
+  CC [M]  fs/hfsplus/wrapper.o
+  LD [M]  fs/hfs/hfs.o
+  CC [M]  net/ipv6/ip6_tunnel.o
+  CC [M]  fs/hpfs/namei.o
+  CC [M]  net/ipv4/esp4.o
+  CC [M]  net/rds/info.o
+  CC [M]  fs/hfsplus/bitmap.o
+  CC      net/rfkill/core.o
+  CC [M]  fs/isofs/dir.o
+  CC [M]  net/netfilter/nf_conntrack_l3proto_generic.o
+  CC [M]  fs/hfsplus/part_tbl.o
+  CC [M]  fs/hpfs/super.o
+  CC [M]  fs/isofs/util.o
+  CC      net/rfkill/input.o
+  CC [M]  net/rds/message.o
+  CC [M]  net/netfilter/nf_conntrack_proto_generic.o
+  CC [M]  net/ipv4/esp4_offload.o
+  CC [M]  fs/isofs/rock.o
+  CC [M]  fs/hfsplus/attributes.o
+  CC [M]  net/ipv6/ip6_gre.o
+  CC [M]  net/rfkill/rfkill-gpio.o
+  LD [M]  fs/hpfs/hpfs.o
+  CC [M]  net/rose/af_rose.o
+  CC [M]  fs/hfsplus/xattr.o
+  CC [M]  fs/isofs/export.o
+  AR      net/rfkill/built-in.a
+  CC [M]  net/rds/recv.o
+  CC [M]  net/netfilter/nf_conntrack_proto_tcp.o
+  CC [M]  net/rds/send.o
+  CC [M]  net/ipv4/ipcomp.o
+  CC [M]  fs/isofs/joliet.o
+  CC [M]  fs/hfsplus/xattr_user.o
+  CC [M]  fs/isofs/compress.o
+  CC [M]  net/rose/rose_dev.o
+  CC [M]  net/ipv4/xfrm4_tunnel.o
+  CC [M]  net/ipv6/fou6.o
+  CC [M]  fs/hfsplus/xattr_security.o
+  CC      fs/jbd2/transaction.o
+  CC [M]  net/netfilter/nf_conntrack_proto_udp.o
+  CC [M]  net/rds/stats.o
+  LD [M]  fs/isofs/isofs.o
+  CC [M]  fs/jffs2/compr.o
+  CC [M]  fs/hfsplus/xattr_trusted.o
+  CC [M]  net/rose/rose_in.o
+  CC [M]  net/ipv6/ip6_udp_tunnel.o
+  CC [M]  net/ipv4/xfrm4_mode_beet.o
+  CC [M]  fs/jffs2/dir.o
+  CC [M]  fs/hfsplus/posix_acl.o
+  CC [M]  net/netfilter/nf_conntrack_extend.o
+  CC [M]  net/rds/sysctl.o
+  CC      fs/jbd2/commit.o
+  CC [M]  net/rose/rose_link.o
+  CC [M]  fs/jffs2/file.o
+  LD [M]  fs/hfsplus/hfsplus.o
+  AR      net/ipv6/built-in.a
+  CC [M]  net/rxrpc/af_rxrpc.o
+  CC [M]  net/ipv4/tunnel4.o
+  CC      net/sched/sch_generic.o
+  CC [M]  net/netfilter/nf_conntrack_acct.o
+  CC [M]  net/rds/threads.o
+  CC [M]  fs/jffs2/ioctl.o
+  CC [M]  net/rose/rose_loopback.o
+  CC      fs/jbd2/recovery.o
+  CC [M]  fs/jffs2/nodelist.o
+  CC [M]  net/ipv4/xfrm4_mode_transport.o
+  CC [M]  net/netfilter/nf_conntrack_seqadj.o
+  CC [M]  net/rds/transport.o
+  CC [M]  fs/jffs2/malloc.o
+  CC [M]  net/rose/rose_out.o
+  CC      fs/jbd2/checkpoint.o
+  CC      net/sched/sch_mq.o
+  CC [M]  net/ipv4/xfrm4_mode_tunnel.o
+  CC [M]  fs/jffs2/read.o
+  CC [M]  net/netfilter/nf_conntrack_timeout.o
+  CC [M]  net/rds/loop.o
+  CC [M]  net/rose/rose_route.o
+  CC      fs/jbd2/revoke.o
+  CC      net/sched/sch_api.o
+  CC [M]  fs/jffs2/nodemgmt.o
+  CC [M]  net/rxrpc/call_accept.o
+  CC [M]  net/ipv4/inet_diag.o
+  CC      fs/jbd2/journal.o
+  CC [M]  net/netfilter/nf_conntrack_timestamp.o
+  CC [M]  fs/jffs2/readinode.o
+  CC [M]  net/rds/page.o
+  CC [M]  net/rose/rose_subr.o
+  CC [M]  net/rxrpc/call_event.o
+  CC [M]  net/netfilter/nf_conntrack_ecache.o
+  CC [M]  net/rds/rdma.o
+  CC [M]  fs/jffs2/write.o
+  CC      net/sched/sch_blackhole.o
+  CC [M]  net/ipv4/tcp_diag.o
+  CC [M]  net/rose/rose_timer.o
+  CC [M]  fs/jffs2/scan.o
+  CC      net/sched/cls_api.o
+  CC [M]  net/rxrpc/call_object.o
+  CC [M]  net/netfilter/nf_conntrack_labels.o
+  AR      fs/jbd2/built-in.a
+  CC [M]  net/sctp/sm_statetable.o
+  CC [M]  net/ipv4/udp_diag.o
+  CC [M]  net/rds/rdma_transport.o
+  CC [M]  net/rose/sysctl_net_rose.o
+  CC [M]  fs/jffs2/gc.o
+  CC [M]  net/netfilter/nf_conntrack_proto_dccp.o
+  LD [M]  net/rose/rose.o
+  CC [M]  net/sctp/sm_statefuns.o
+  CC [M]  net/smc/af_smc.o
+  CC [M]  net/ipv4/raw_diag.o
+  CC [M]  net/rds/ib.o
+  CC [M]  net/rxrpc/conn_client.o
+  CC      net/sched/act_api.o
+  CC [M]  fs/jffs2/symlink.o
+  CC [M]  net/netfilter/nf_conntrack_proto_sctp.o
+  CC [M]  fs/jffs2/build.o
+  CC [M]  net/ipv4/tcp_bbr.o
+  CC [M]  net/rds/ib_cm.o
+  CC [M]  net/rxrpc/conn_event.o
+  CC [M]  fs/jffs2/erase.o
+  CC [M]  net/smc/smc_pnet.o
+  CC      net/sched/sch_fifo.o
+  CC [M]  net/ipv4/tcp_bic.o
+  CC [M]  net/netfilter/nf_conntrack_proto_gre.o
+  CC [M]  fs/jffs2/background.o
+  CC [M]  net/rds/ib_recv.o
+  CC      net/sched/ematch.o
+  CC [M]  net/rxrpc/conn_object.o
+  CC [M]  net/smc/smc_ib.o
+  CC [M]  fs/jffs2/fs.o
+  CC [M]  net/sctp/sm_sideeffect.o
+  CC [M]  net/ipv4/tcp_cdg.o
+  CC [M]  net/netfilter/nf_conntrack_netlink.o
+  CC [M]  net/sched/act_police.o
+  CC [M]  fs/jffs2/writev.o
+  CC [M]  net/rds/ib_ring.o
+  CC [M]  net/rxrpc/conn_service.o
+  CC [M]  net/smc/smc_clc.o
+  CC [M]  net/ipv4/tcp_dctcp.o
+  CC [M]  fs/jffs2/super.o
+  CC [M]  net/sctp/protocol.o
+  CC [M]  net/sched/act_gact.o
+  CC [M]  fs/jffs2/debug.o
+  CC [M]  net/rds/ib_send.o
+  CC [M]  net/rxrpc/input.o
+  CC [M]  net/ipv4/tcp_westwood.o
+  CC [M]  net/sched/act_mirred.o
+  CC [M]  net/smc/smc_core.o
+  CC [M]  net/netfilter/nfnetlink_cttimeout.o
+  CC [M]  fs/jffs2/wbuf.o
+  CC [M]  net/sctp/endpointola.o
+  CC [M]  net/ipv4/tcp_highspeed.o
+  CC [M]  net/sched/act_sample.o
+  CC [M]  net/rds/ib_stats.o
+  CC [M]  net/rxrpc/insecure.o
+  CC [M]  net/netfilter/nfnetlink_cthelper.o
+  CC [M]  fs/jffs2/xattr.o
+  CC [M]  net/smc/smc_wr.o
+  CC [M]  net/sctp/associola.o
+  CC [M]  net/ipv4/tcp_hybla.o
+  CC [M]  net/sched/act_ipt.o
+  CC [M]  net/rds/ib_sysctl.o
+fs/jffs2/xattr.c: In function 'jffs2_build_xattr_subsystem':
+fs/jffs2/xattr.c:887:1: warning: the frame size of 1120 bytes is larger than 1024 bytes [-Wframe-larger-than=]
+ }
+ ^
+  CC [M]  net/rxrpc/key.o
+  CC [M]  fs/jffs2/xattr_trusted.o
+  CC [M]  net/netfilter/nf_conntrack_amanda.o
+  CC [M]  net/ipv4/tcp_htcp.o
+  CC [M]  fs/jffs2/xattr_user.o
+  CC [M]  net/smc/smc_llc.o
+  CC [M]  net/sched/act_nat.o
+  CC [M]  net/sctp/transport.o
+  CC [M]  net/rds/ib_rdma.o
+  CC [M]  fs/jffs2/security.o
+  CC [M]  net/netfilter/nf_conntrack_ftp.o
+  CC [M]  net/rxrpc/local_event.o
+  CC [M]  net/ipv4/tcp_vegas.o
+  CC [M]  fs/jffs2/acl.o
+  CC [M]  net/sched/act_pedit.o
+  CC [M]  net/smc/smc_cdc.o
+  CC [M]  net/sctp/chunk.o
+  CC [M]  net/rds/ib_fmr.o
+  CC [M]  fs/jffs2/compr_rtime.o
+  CC [M]  net/netfilter/nf_conntrack_h323_main.o
+  CC [M]  net/rxrpc/local_object.o
+  CC [M]  net/ipv4/tcp_nv.o
+  CC [M]  fs/jffs2/compr_zlib.o
+  CC [M]  net/sched/act_simple.o
+  CC [M]  net/sctp/sm_make_chunk.o
+  CC [M]  net/smc/smc_tx.o
+  CC [M]  fs/jffs2/compr_lzo.o
+  CC [M]  net/rds/ib_frmr.o
+  LD [M]  fs/jffs2/jffs2.o
+  CC [M]  net/ipv4/tcp_veno.o
+  CC [M]  net/sched/act_skbedit.o
+  CC [M]  net/rxrpc/misc.o
+  CC [M]  fs/jfs/super.o
+  CC [M]  net/smc/smc_rx.o
+  CC [M]  net/netfilter/nf_conntrack_h323_asn1.o
+  CC [M]  net/rds/tcp.o
+  CC [M]  net/sched/act_csum.o
+  CC [M]  net/ipv4/tcp_scalable.o
+  CC [M]  net/rxrpc/net_ns.o
+  CC [M]  fs/jfs/file.o
+  CC [M]  net/netfilter/nf_conntrack_irc.o
+  CC [M]  net/sctp/ulpevent.o
+  CC [M]  fs/jfs/inode.o
+  CC [M]  net/smc/smc_close.o
+  CC [M]  net/rds/tcp_connect.o
+  CC [M]  net/ipv4/tcp_lp.o
+  CC [M]  net/rxrpc/output.o
+  CC [M]  net/netfilter/nf_conntrack_broadcast.o
+  CC [M]  net/sched/act_vlan.o
+  CC [M]  fs/jfs/namei.o
+  CC [M]  net/sctp/inqueue.o
+  CC [M]  net/smc/smc_ism.o
+  CC [M]  net/ipv4/tcp_yeah.o
+  CC [M]  net/rds/tcp_listen.o
+  CC [M]  net/netfilter/nf_conntrack_netbios_ns.o
+  CC [M]  net/sched/act_bpf.o
+  CC [M]  net/rxrpc/peer_event.o
+  CC [M]  fs/jfs/jfs_mount.o
+  CC [M]  net/sctp/outqueue.o
+  CC [M]  fs/jfs/jfs_umount.o
+  CC [M]  net/smc/smc_diag.o
+  CC [M]  net/ipv4/tcp_illinois.o
+  CC [M]  net/netfilter/nf_conntrack_snmp.o
+  CC [M]  net/sched/act_connmark.o
+  CC [M]  net/rds/tcp_recv.o
+  CC [M]  net/rxrpc/peer_object.o
+  CC [M]  fs/jfs/jfs_xtree.o
+  LD [M]  net/smc/smc.o
+  AR      net/ipv4/built-in.a
+  LD [M]  net/ipv4/gre.o
+  CC [M]  net/sctp/ulpqueue.o
+  CC [M]  net/netfilter/nf_conntrack_pptp.o
+  CC      fs/kernfs/mount.o
+  CC      net/strparser/strparser.o
+  CC [M]  net/rds/tcp_send.o
+  CC [M]  net/sched/act_skbmod.o
+  CC [M]  net/rxrpc/recvmsg.o
+  CC      fs/kernfs/inode.o
+  CC [M]  fs/jfs/jfs_imap.o
+  CC [M]  net/netfilter/nf_conntrack_sane.o
+  AR      net/strparser/built-in.a
+  CC [M]  net/sched/act_tunnel_key.o
+  CC [M]  net/rds/tcp_stats.o
+  CC [M]  net/sctp/tsnmap.o
+  CC [M]  net/sunrpc/auth_gss/auth_gss.o
+  CC      fs/kernfs/dir.o
+  CC [M]  net/rxrpc/security.o
+  CC [M]  fs/jfs/jfs_debug.o
+  CC [M]  net/netfilter/nf_conntrack_sip.o
+  LD [M]  net/rds/rds.o
+  LD [M]  net/rds/rds_rdma.o
+  CC [M]  net/sched/sch_cbq.o
+  LD [M]  net/rds/rds_tcp.o
+  CC [M]  net/sctp/bind_addr.o
+  CC [M]  fs/lockd/clntlock.o
+  CC [M]  fs/jfs/jfs_dmap.o
+  CC      fs/kernfs/file.o
+  CC [M]  net/rxrpc/sendmsg.o
+  CC [M]  net/sunrpc/auth_gss/gss_generic_token.o
+  CC      fs/kernfs/symlink.o
+  CC [M]  net/sctp/socket.o
+  CC [M]  fs/lockd/clntproc.o
+  CC [M]  net/sched/sch_htb.o
+  CC [M]  net/sunrpc/auth_gss/gss_mech_switch.o
+  CC [M]  fs/jfs/jfs_unicode.o
+  CC [M]  net/netfilter/nf_conntrack_tftp.o
+  AR      fs/kernfs/built-in.a
+  CC [M]  fs/minix/bitmap.o
+  CC [M]  fs/jfs/jfs_dtree.o
+  CC [M]  net/rxrpc/skbuff.o
+  CC [M]  fs/minix/itree_v1.o
+  CC [M]  net/netfilter/nf_log_common.o
+  CC [M]  net/sunrpc/auth_gss/svcauth_gss.o
+  CC [M]  fs/lockd/clntxdr.o
+  CC [M]  net/sched/sch_hfsc.o
+  CC [M]  fs/minix/itree_v2.o
+  CC [M]  net/rxrpc/utils.o
+  CC [M]  net/netfilter/nf_log_netdev.o
+  CC [M]  fs/lockd/host.o
+  CC [M]  fs/minix/namei.o
+  CC [M]  fs/jfs/jfs_inode.o
+  CC [M]  net/sunrpc/auth_gss/gss_rpc_upcall.o
+  CC [M]  net/rxrpc/proc.o
+  CC [M]  fs/jfs/jfs_discard.o
+  CC [M]  net/sched/sch_red.o
+  CC [M]  fs/minix/inode.o
+  CC [M]  net/netfilter/nf_nat_core.o
+  CC [M]  net/sctp/primitive.o
+  CC [M]  fs/jfs/jfs_extent.o
+  CC [M]  fs/lockd/svc.o
+  CC [M]  fs/minix/file.o
+  CC [M]  net/sunrpc/auth_gss/gss_rpc_xdr.o
+  CC [M]  net/rxrpc/rxkad.o
+  CC [M]  fs/jfs/symlink.o
+  CC [M]  net/sched/sch_gred.o
+  CC [M]  net/sctp/output.o
+  CC [M]  fs/minix/dir.o
+  CC [M]  fs/jfs/jfs_metapage.o
+  CC [M]  net/netfilter/nf_nat_proto_unknown.o
+  CC [M]  fs/lockd/svclock.o
+  CC [M]  net/sunrpc/auth_gss/gss_krb5_mech.o
+  LD [M]  fs/minix/minix.o
+  CC [M]  fs/nfs/blocklayout/blocklayout.o
+  CC [M]  net/sched/sch_ingress.o
+  CC [M]  fs/jfs/jfs_logmgr.o
+  CC [M]  net/rxrpc/sysctl.o
+  CC [M]  net/sctp/input.o
+  CC [M]  net/netfilter/nf_nat_proto_common.o
+  CC [M]  net/sunrpc/auth_gss/gss_krb5_seal.o
+  CC [M]  fs/lockd/svcshare.o
+  CC [M]  net/sched/sch_dsmark.o
+  LD [M]  net/rxrpc/rxrpc.o
+  CC [M]  net/sunrpc/auth_gss/gss_krb5_unseal.o
+  CC [M]  net/sunrpc/xprtrdma/transport.o
+  CC [M]  fs/jfs/jfs_txnmgr.o
+  CC [M]  net/netfilter/nf_nat_proto_udp.o
+  CC [M]  fs/nfs/blocklayout/dev.o
+  CC [M]  fs/lockd/svcproc.o
+  CC [M]  net/sunrpc/auth_gss/gss_krb5_seqnum.o
+  CC [M]  net/sctp/debug.o
+  CC [M]  net/sched/sch_sfb.o
+  CC [M]  net/netfilter/nf_nat_proto_tcp.o
+  CC [M]  net/sunrpc/auth_gss/gss_krb5_wrap.o
+  CC [M]  fs/jfs/jfs_uniupr.o
+  CC [M]  net/sunrpc/xprtrdma/rpc_rdma.o
+  CC [M]  fs/nfs/blocklayout/extent_tree.o
+  CC [M]  fs/lockd/svcsubs.o
+  CC [M]  net/sctp/stream.o
+  CC [M]  fs/jfs/resize.o
+  CC [M]  net/sched/sch_sfq.o
+  CC [M]  net/netfilter/nf_nat_helper.o
+  CC [M]  net/sunrpc/auth_gss/gss_krb5_crypto.o
+  CC [M]  fs/jfs/xattr.o
+  CC [M]  fs/lockd/mon.o
+  CC [M]  fs/nfs/blocklayout/rpc_pipefs.o
+  CC [M]  net/sctp/auth.o
+  CC [M]  net/netfilter/nf_nat_proto_dccp.o
+  CC [M]  net/sunrpc/xprtrdma/verbs.o
+  CC [M]  net/sunrpc/auth_gss/gss_krb5_keys.o
+  CC [M]  fs/jfs/ioctl.o
+  CC [M]  net/sched/sch_tbf.o
+  CC [M]  fs/lockd/xdr.o
+  LD [M]  fs/nfs/blocklayout/blocklayoutdriver.o
+  CC [M]  fs/jfs/acl.o
+  LD [M]  net/sunrpc/auth_gss/auth_rpcgss.o
+  LD [M]  net/sunrpc/auth_gss/rpcsec_gss_krb5.o
+  CC [M]  fs/nfs/filelayout/filelayout.o
+  CC [M]  net/sunrpc/clnt.o
+  CC [M]  net/netfilter/nf_nat_proto_sctp.o
+  CC [M]  net/sctp/offload.o
+  CC [M]  net/sched/sch_teql.o
+  LD [M]  fs/jfs/jfs.o
+  CC      net/switchdev/switchdev.o
+  CC [M]  fs/lockd/clnt4xdr.o
+  CC [M]  net/sunrpc/xprtrdma/fmr_ops.o
+  CC [M]  net/netfilter/nf_nat_redirect.o
+  CC [M]  net/sched/sch_prio.o
+  CC [M]  net/sctp/stream_sched.o
+  CC [M]  fs/nfs/filelayout/filelayoutdev.o
+  AR      net/switchdev/built-in.a
+  CC [M]  net/tipc/addr.o
+  CC [M]  fs/lockd/xdr4.o
+  CC [M]  net/sunrpc/xprt.o
+  CC [M]  net/netfilter/nf_nat_amanda.o
+  CC [M]  net/sunrpc/xprtrdma/frwr_ops.o
+  CC [M]  net/sched/sch_multiq.o
+  CC [M]  net/sctp/stream_sched_prio.o
+  CC [M]  net/tipc/bcast.o
+  LD [M]  fs/nfs/filelayout/nfs_layout_nfsv41_files.o
+  CC [M]  fs/nfs/flexfilelayout/flexfilelayout.o
+  CC [M]  net/netfilter/nf_nat_ftp.o
+  CC [M]  fs/lockd/svc4proc.o
+  CC [M]  net/sched/sch_atm.o
+  CC [M]  net/sctp/stream_sched_rr.o
+  CC [M]  net/sunrpc/xprtrdma/svc_rdma.o
+  CC [M]  net/tls/tls_main.o
+  CC [M]  net/tipc/bearer.o
+  CC [M]  net/netfilter/nf_nat_irc.o
+  CC [M]  fs/lockd/procfs.o
+  CC [M]  net/sctp/stream_interleave.o
+  CC [M]  net/sunrpc/xprtrdma/svc_rdma_backchannel.o
+  CC [M]  net/sched/sch_netem.o
+  LD [M]  fs/lockd/lockd.o
+  AR      fs/nfs/built-in.a
+  CC [M]  fs/nfs/flexfilelayout/flexfilelayoutdev.o
+  CC [M]  net/sunrpc/socklib.o
+  CC [M]  net/tls/tls_sw.o
+  CC [M]  net/netfilter/nf_nat_sip.o
+  CC [M]  net/tipc/core.o
+  CC [M]  net/sunrpc/xprtrdma/svc_rdma_transport.o
+  CC [M]  net/sched/sch_drr.o
+  CC      net/unix/af_unix.o
+  CC [M]  net/sctp/proc.o
+  CC [M]  net/tipc/link.o
+  LD [M]  fs/nfs/flexfilelayout/nfs_layout_flexfiles.o
+  CC [M]  fs/nfs/client.o
+  CC [M]  net/netfilter/nf_nat_tftp.o
+  CC [M]  net/tls/tls_device.o
+  CC [M]  net/sched/sch_plug.o
+  CC [M]  net/sctp/sysctl.o
+  CC [M]  net/netfilter/nf_synproxy_core.o
+  CC [M]  net/sunrpc/xprtrdma/svc_rdma_sendto.o
+  CC [M]  net/tls/tls_device_fallback.o
+  CC [M]  fs/nfs/dir.o
+  CC [M]  net/sched/sch_mqprio.o
+  CC      net/unix/garbage.o
+  CC [M]  net/tipc/discover.o
+  CC [M]  net/sctp/ipv6.o
+  CC [M]  net/netfilter/nf_conncount.o
+  CC [M]  net/tipc/msg.o
+  CC [M]  net/sunrpc/xprtrdma/svc_rdma_recvfrom.o
+  CC [M]  net/sched/sch_choke.o
+  CC      net/unix/sysctl_net_unix.o
+  LD [M]  net/tls/tls.o
+  AR      fs/nfs_common/built-in.a
+  CC [M]  fs/nfs_common/nfsacl.o
+  CC [M]  net/sctp/diag.o
+  CC [M]  net/netfilter/nf_dup_netdev.o
+  CC [M]  fs/nfs_common/grace.o
+  CC [M]  net/unix/diag.o
+  CC [M]  fs/nfs/file.o
+  CC [M]  net/tipc/name_distr.o
+  CC [M]  net/sched/sch_qfq.o
+  CC [M]  net/sunrpc/xprtrdma/svc_rdma_rw.o
+  LD [M]  fs/nfs_common/nfs_acl.o
+  CC [M]  net/netfilter/nf_tables_core.o
+  LD [M]  net/sctp/sctp.o
+  CC [M]  fs/nfsd/trace.o
+  LD [M]  net/sctp/sctp_diag.o
+  CC [M]  fs/nfs/getroot.o
+  AR      net/unix/built-in.a
+  LD [M]  net/unix/unix_diag.o
+  CC [M]  net/vmw_vsock/af_vsock.o
+  CC [M]  net/tipc/subscr.o
+  CC [M]  net/netfilter/nf_tables_api.o
+  CC [M]  fs/nfs/inode.o
+  CC [M]  net/sched/sch_codel.o
+  CC [M]  fs/nfsd/nfssvc.o
+  CC [M]  net/sunrpc/xprtrdma/module.o
+  CC [M]  net/sunrpc/xprtrdma/backchannel.o
+  CC [M]  net/tipc/monitor.o
+  CC [M]  net/vmw_vsock/af_vsock_tap.o
+  CC [M]  net/sched/sch_fq_codel.o
+  CC [M]  fs/nfsd/nfsctl.o
+  CC [M]  net/tipc/name_table.o
+  CC [M]  fs/nilfs2/inode.o
+  CC [M]  net/vmw_vsock/vsock_addr.o
+  CC [M]  fs/nfs/super.o
+  CC [M]  net/sched/sch_fq.o
+  CC [M]  fs/nfsd/nfsproc.o
+  CC [M]  fs/nilfs2/file.o
+  CC [M]  net/tipc/net.o
+  CC [M]  net/vmw_vsock/diag.o
+  LD [M]  net/sunrpc/xprtrdma/rpcrdma.o
+  CC [M]  fs/nilfs2/dir.o
+  CC [M]  net/sunrpc/xprtsock.o
+  CC [M]  fs/nfsd/nfsfh.o
+  CC [M]  net/sched/sch_hhf.o
+  CC [M]  net/tipc/netlink.o
+  CC [M]  net/vmw_vsock/vmci_transport.o
+  CC [M]  fs/nfs/io.o
+  CC [M]  net/netfilter/nft_chain_filter.o
+  CC [M]  fs/nfsd/vfs.o
+  CC [M]  fs/nilfs2/super.o
+  CC [M]  net/tipc/netlink_compat.o
+  CC [M]  net/sched/sch_pie.o
+  CC [M]  fs/nfs/direct.o
+  CC [M]  net/netfilter/nf_tables_trace.o
+  CC [M]  net/vmw_vsock/vmci_transport_notify.o
+  CC [M]  net/sunrpc/sched.o
+  CC [M]  fs/nilfs2/namei.o
+  CC [M]  net/sched/sch_cbs.o
+  CC [M]  fs/nfsd/export.o
+  CC [M]  net/netfilter/nft_immediate.o
+  CC [M]  net/tipc/node.o
+  CC [M]  net/vmw_vsock/vmci_transport_notify_qstate.o
+  CC [M]  fs/nilfs2/page.o
+  CC [M]  fs/nfs/pagelist.o
+  CC [M]  net/netfilter/nft_cmp.o
+  CC [M]  net/sched/cls_u32.o
+  CC [M]  net/vmw_vsock/virtio_transport.o
+  CC [M]  fs/nfsd/auth.o
+  CC [M]  fs/nilfs2/mdt.o
+  CC [M]  net/netfilter/nft_range.o
+  CC [M]  fs/nfsd/lockd.o
+  CC [M]  net/tipc/socket.o
+  CC [M]  fs/nfs/read.o
+  CC [M]  net/sched/cls_route.o
+  CC [M]  net/vmw_vsock/virtio_transport_common.o
+  CC [M]  fs/nilfs2/btnode.o
+  CC [M]  net/netfilter/nft_bitwise.o
+  CC [M]  fs/nfsd/nfscache.o
+  CC [M]  net/sunrpc/auth.o
+  CC [M]  fs/nilfs2/bmap.o
+  CC [M]  net/netfilter/nft_byteorder.o
+  CC [M]  net/sched/cls_fw.o
+  CC [M]  fs/nfs/symlink.o
+  CC [M]  net/vmw_vsock/hyperv_transport.o
+  CC [M]  fs/nfsd/nfsxdr.o
+  CC [M]  net/sunrpc/auth_null.o
+  CC [M]  fs/nilfs2/btree.o
+  CC [M]  net/netfilter/nft_payload.o
+  CC [M]  net/tipc/eth_media.o
+  CC [M]  net/sched/cls_rsvp.o
+  CC [M]  fs/nfs/unlink.o
+  CC [M]  fs/nfsd/stats.o
+  CC [M]  net/sunrpc/auth_unix.o
+  LD [M]  net/vmw_vsock/vsock.o
+  LD [M]  net/vmw_vsock/vsock_diag.o
+  LD [M]  net/vmw_vsock/vmw_vsock_vmci_transport.o
+  LD [M]  net/vmw_vsock/vmw_vsock_virtio_transport.o
+  LD [M]  net/vmw_vsock/vmw_vsock_virtio_transport_common.o
+  LD [M]  net/vmw_vsock/hv_sock.o
+  CC [M]  net/wimax/id-table.o
+  CC [M]  net/tipc/topsrv.o
+  CC [M]  net/netfilter/nft_lookup.o
+  CC [M]  fs/nfsd/nfs2acl.o
+  CC [M]  fs/nilfs2/direct.o
+  CC [M]  net/sched/cls_tcindex.o
+  CC [M]  net/sunrpc/auth_generic.o
+  CC [M]  net/wimax/op-msg.o
+  CC [M]  fs/nfs/write.o
+  CC [M]  net/netfilter/nft_dynset.o
+  CC [M]  fs/nfsd/nfs3proc.o
+  CC [M]  net/tipc/group.o
+  CC [M]  fs/nilfs2/dat.o
+  CC [M]  net/wimax/op-reset.o
+  CC [M]  net/sunrpc/svc.o
+  CC [M]  net/sched/cls_rsvp6.o
+  CC [M]  net/netfilter/nft_meta.o
+  CC [M]  fs/nfsd/nfs3xdr.o
+  CC [M]  fs/nilfs2/recovery.o
+  CC [M]  net/wimax/op-rfkill.o
+  CC [M]  net/tipc/udp_media.o
+  CC [M]  net/netfilter/nft_rt.o
+  CC [M]  fs/nfs/namespace.o
+  CC [M]  net/sched/cls_basic.o
+  CC [M]  fs/nilfs2/the_nilfs.o
+  CC [M]  fs/nfsd/nfs3acl.o
+  CC [M]  net/wimax/op-state-get.o
+  CC [M]  net/sunrpc/svcsock.o
+  CC [M]  net/tipc/ib_media.o
+  CC [M]  fs/nfsd/nfs4proc.o
+  CC [M]  net/netfilter/nft_exthdr.o
+  CC [M]  fs/nilfs2/segbuf.o
+  CC [M]  net/sched/cls_flow.o
+  CC [M]  net/wimax/stack.o
+  CC [M]  fs/nfs/mount_clnt.o
+  CC [M]  net/tipc/sysctl.o
+  CC [M]  fs/nilfs2/segment.o
+  CC [M]  net/sunrpc/svcauth.o
+  CC [M]  net/wimax/debugfs.o
+  CC [M]  net/netfilter/nf_tables_set_core.o
+  CC [M]  fs/nfs/nfstrace.o
+  CC [M]  net/tipc/diag.o
+  CC [M]  net/sched/cls_cgroup.o
+  CC [M]  fs/nfsd/nfs4xdr.o
+  LD [M]  net/wimax/wimax.o
+  CC [M]  net/sunrpc/svcauth_unix.o
+  CC [M]  net/netfilter/nft_set_hash.o
+  GEN     net/wireless/shipped-certs.c
+  CC      net/wireless/wext-core.o
+  LD [M]  net/tipc/tipc.o
+  CC [M]  net/x25/af_x25.o
+  CC [M]  net/sched/cls_bpf.o
+  CC      net/wireless/wext-proc.o
+  CC [M]  net/sunrpc/addr.o
+  CC [M]  fs/nilfs2/cpfile.o
+  CC [M]  net/netfilter/nft_set_bitmap.o
+  CC [M]  fs/nfs/export.o
+  CC [M]  net/sched/cls_flower.o
+  CC [M]  net/x25/x25_dev.o
+  CC      net/wireless/wext-spy.o
+  CC [M]  fs/nfsd/nfs4state.o
+  CC [M]  net/sunrpc/rpcb_clnt.o
+  CC [M]  fs/nilfs2/sufile.o
+  CC [M]  net/netfilter/nft_set_rbtree.o
+  CC      net/wireless/wext-priv.o
+  CC [M]  fs/nfs/sysctl.o
+  CC [M]  net/x25/x25_facilities.o
+  CC [M]  net/netfilter/nft_compat.o
+  CC [M]  net/sunrpc/timer.o
+  CC [M]  fs/nilfs2/ifile.o
+  CC [M]  net/sched/cls_matchall.o
+  CC [M]  net/wireless/core.o
+  CC [M]  fs/nfs/fscache.o
+  CC [M]  net/x25/x25_in.o
+  CC [M]  fs/nilfs2/alloc.o
+  CC [M]  net/sunrpc/xdr.o
+  CC [M]  net/sched/em_cmp.o
+  CC [M]  net/netfilter/nft_connlimit.o
+  CC [M]  net/x25/x25_link.o
+  CC [M]  fs/nfs/fscache-index.o
+  CC [M]  fs/nilfs2/gcinode.o
+  CC [M]  net/wireless/sysfs.o
+  CC [M]  net/sched/em_nbyte.o
+  CC [M]  net/sunrpc/sunrpc_syms.o
+  CC [M]  net/netfilter/nft_numgen.o
+  CC [M]  fs/nfsd/nfs4idmap.o
+  CC [M]  fs/nilfs2/ioctl.o
+  CC [M]  net/x25/x25_out.o
+  CC [M]  fs/nfs/nfs2super.o
+  CC [M]  net/sched/em_u32.o
+  CC [M]  net/netfilter/nft_ct.o
+  CC [M]  net/wireless/radiotap.o
+  CC [M]  net/sunrpc/cache.o
+  CC [M]  fs/nfsd/nfs4acl.o
+  CC [M]  net/x25/x25_route.o
+  CC [M]  fs/nilfs2/sysfs.o
+  CC [M]  net/sched/em_meta.o
+  CC [M]  fs/nfs/proc.o
+  CC [M]  net/wireless/util.o
+  CC [M]  net/x25/x25_subr.o
+  CC [M]  fs/nfsd/nfs4callback.o
+  LD [M]  fs/nilfs2/nilfs2.o
+  CC [M]  net/netfilter/nft_flow_offload.o
+  CC      fs/nls/nls_base.o
+  CC [M]  net/sunrpc/rpc_pipe.o
+  CC [M]  net/sched/em_text.o
+  CC      fs/nls/nls_cp437.o
+  CC [M]  fs/nfs/nfs2xdr.o
+  CC [M]  net/x25/x25_timer.o
+  CC [M]  fs/nls/nls_cp737.o
+  CC [M]  net/netfilter/nft_limit.o
+  CC [M]  fs/nfsd/nfs4recover.o
+  CC [M]  fs/nls/nls_cp775.o
+  CC [M]  net/sched/em_canid.o
+  CC [M]  net/wireless/reg.o
+  CC [M]  net/sunrpc/svc_xprt.o
+  CC [M]  fs/nls/nls_cp850.o
+  CC [M]  net/x25/x25_proc.o
+  CC [M]  fs/nfs/nfs3super.o
+  CC [M]  net/netfilter/nft_nat.o
+  CC [M]  fs/nls/nls_cp852.o
+  CC [M]  net/sched/em_ipset.o
+  CC [M]  fs/nls/nls_cp855.o
+  CC [M]  net/x25/x25_forward.o
+  CC [M]  fs/nfsd/nfs4layouts.o
+  CC [M]  fs/nls/nls_cp857.o
+  CC [M]  fs/nfs/nfs3client.o
+  CC [M]  net/netfilter/nft_objref.o
+  CC [M]  net/sched/em_ipt.o
+  CC [M]  fs/nls/nls_cp860.o
+  CC [M]  net/sunrpc/xprtmultipath.o
+  CC [M]  net/x25/sysctl_net_x25.o
+  CC [M]  fs/nls/nls_cp861.o
+  CC [M]  net/netfilter/nft_queue.o
+  CC [M]  net/wireless/scan.o
+  CC [M]  fs/nfs/nfs3proc.o
+  CC [M]  fs/nls/nls_cp862.o
+  AR      net/sched/built-in.a
+  CC [M]  fs/nfsd/blocklayout.o
+  CC      fs/notify/dnotify/dnotify.o
+  LD [M]  net/x25/x25.o
+  CC [M]  fs/nls/nls_cp863.o
+  CC      net/xdp/xsk.o
+  CC [M]  net/sunrpc/debugfs.o
+  CC [M]  fs/nls/nls_cp864.o
+  CC [M]  net/netfilter/nft_quota.o
+  AR      fs/notify/dnotify/built-in.a
+  CC      fs/notify/fanotify/fanotify.o
+  CC [M]  fs/nfsd/blocklayoutxdr.o
+  CC [M]  fs/nls/nls_cp865.o
+  CC [M]  fs/nfs/nfs3xdr.o
+  CC [M]  fs/nls/nls_cp866.o
+  CC      fs/notify/fanotify/fanotify_user.o
+  CC [M]  net/sunrpc/backchannel_rqst.o
+  CC [M]  net/netfilter/nft_reject.o
+  CC      net/xdp/xdp_umem.o
+  CC [M]  fs/nls/nls_cp869.o
+  CC [M]  fs/nfsd/flexfilelayout.o
+  CC [M]  net/wireless/nl80211.o
+  CC [M]  fs/nls/nls_cp874.o
+  CC [M]  net/netfilter/nft_reject_inet.o
+  AR      fs/notify/fanotify/built-in.a
+  CC      fs/notify/inotify/inotify_fsnotify.o
+  CC [M]  net/sunrpc/stats.o
+  CC [M]  fs/nls/nls_cp932.o
+  CC [M]  fs/nfs/nfs3acl.o
+  CC      net/xdp/xsk_queue.o
+  CC [M]  fs/nfsd/flexfilelayoutxdr.o
+  CC      fs/notify/inotify/inotify_user.o
+  CC [M]  fs/nls/nls_euc-jp.o
+  CC [M]  net/netfilter/nft_counter.o
+  CC [M]  fs/nls/nls_cp936.o
+  LD [M]  fs/nfsd/nfsd.o
+  CC [M]  fs/ntfs/aops.o
+  AR      net/xdp/built-in.a
+  CC [M]  net/wireless/mlme.o
+  CC [M]  net/sunrpc/sysctl.o
+  CC [M]  fs/nfs/nfs4proc.o
+  AR      fs/notify/inotify/built-in.a
+  CC      fs/notify/fsnotify.o
+  CC [M]  fs/nls/nls_cp949.o
+  CC [M]  net/netfilter/nft_log.o
+  LD [M]  net/sunrpc/sunrpc.o
+  CC [M]  fs/nls/nls_cp950.o
+  CC [M]  fs/ntfs/attrib.o
+  CC      net/xfrm/xfrm_policy.o
+  CC      fs/notify/notification.o
+  CC [M]  fs/nls/nls_cp1250.o
+  CC [M]  net/netfilter/nft_masq.o
+  CC      fs/notify/group.o
+  CC [M]  net/wireless/ibss.o
+  CC [M]  fs/nls/nls_cp1251.o
+  CC [M]  fs/ntfs/collate.o
+  CC [M]  fs/nls/nls_ascii.o
+  CC      fs/notify/mark.o
+  CC [M]  fs/ntfs/compress.o
+  CC [M]  fs/nls/nls_iso8859-1.o
+  CC [M]  net/netfilter/nft_redir.o
+  CC [M]  fs/nls/nls_iso8859-2.o
+  CC [M]  net/wireless/sme.o
+  CC      fs/notify/fdinfo.o
+  CC [M]  fs/nls/nls_iso8859-3.o
+  CC [M]  fs/ntfs/debug.o
+  CC [M]  net/netfilter/nft_hash.o
+  CC [M]  fs/nls/nls_iso8859-4.o
+  CC      net/xfrm/xfrm_state.o
+  AR      fs/notify/built-in.a
+  CC      net/socket.o
+  CC [M]  fs/nls/nls_iso8859-5.o
+  CC [M]  fs/ntfs/dir.o
+  CC [M]  fs/nls/nls_iso8859-6.o
+  CC [M]  net/netfilter/nft_fib.o
+  CC [M]  fs/nls/nls_iso8859-7.o
+  CC [M]  net/wireless/chan.o
+  CC [M]  fs/ntfs/file.o
+  CC [M]  fs/nls/nls_cp1255.o
+  CC [M]  fs/nfs/nfs4xdr.o
+  CC [M]  net/netfilter/nft_fib_inet.o
+  CC [M]  fs/nls/nls_iso8859-9.o
+  CC [M]  fs/ntfs/index.o
+  CC      net/xfrm/xfrm_hash.o
+  CC [M]  fs/nls/nls_iso8859-13.o
+  CC [M]  net/netfilter/nft_fib_netdev.o
+  CC [M]  fs/nfs/nfs4state.o
+  CC [M]  fs/ocfs2/cluster/heartbeat.o
+  CC [M]  fs/nls/nls_iso8859-14.o
+  CC [M]  fs/ntfs/inode.o
+  CC      net/xfrm/xfrm_input.o
+  CC [M]  fs/nls/nls_iso8859-15.o
+  CC [M]  net/wireless/ethtool.o
+  CC [M]  net/netfilter/nf_osf.o
+  CC [M]  fs/nls/nls_koi8-r.o
+  CC [M]  fs/nls/nls_koi8-u.o
+  CC [M]  fs/ntfs/mft.o
+  CC      net/xfrm/xfrm_output.o
+  CC [M]  fs/nls/nls_koi8-ru.o
+  CC [M]  net/wireless/mesh.o
+  CC [M]  net/netfilter/nft_socket.o
+  CC [M]  fs/nls/nls_utf8.o
+  CC      net/compat.o
+  CC [M]  fs/ocfs2/cluster/masklog.o
+  CC [M]  fs/ntfs/mst.o
+  CC [M]  fs/nls/mac-celtic.o
+  CC [M]  fs/ocfs2/cluster/sys.o
+  CC [M]  fs/ntfs/namei.o
+  CC      net/xfrm/xfrm_sysctl.o
+  CC [M]  fs/nls/mac-centeuro.o
+  CC [M]  fs/nfs/nfs4renewd.o
+  CC [M]  net/netfilter/nft_dup_netdev.o
+  CC [M]  fs/ocfs2/cluster/nodemanager.o
+  CC [M]  net/wireless/ap.o
+  CC [M]  fs/nls/mac-croatian.o
+  CC [M]  fs/ntfs/runlist.o
+  CC      net/sysctl_net.o
+  CC [M]  fs/nls/mac-cyrillic.o
+  CC      net/xfrm/xfrm_replay.o
+  CC [M]  net/netfilter/nft_fwd_netdev.o
+  CC [M]  fs/nls/mac-gaelic.o
+  CC [M]  fs/nfs/nfs4super.o
+  CC [M]  fs/ocfs2/cluster/quorum.o
+  CC [M]  net/wireless/trace.o
+  CC [M]  fs/ntfs/super.o
+  CC [M]  fs/nls/mac-greek.o
+  CC [M]  fs/ocfs2/dlm/dlmdomain.o
+  CC [M]  fs/nls/mac-iceland.o
+  CC [M]  fs/ocfs2/cluster/tcp.o
+  CC [M]  net/netfilter/nf_flow_table_core.o
+  CC      net/xfrm/xfrm_device.o
+  CC [M]  fs/nls/mac-inuit.o
+  CC [M]  fs/nfs/nfs4file.o
+  CC [M]  fs/nls/mac-romanian.o
+  CC [M]  fs/ntfs/sysctl.o
+  CC [M]  fs/ntfs/unistr.o
+  CC [M]  fs/nls/mac-roman.o
+  CC      net/xfrm/xfrm_proc.o
+  CC [M]  fs/nls/mac-turkish.o
+  CC [M]  net/netfilter/nf_flow_table_ip.o
+  CC [M]  fs/nfs/delegation.o
+  CC [M]  fs/ntfs/upcase.o
+  CC [M]  fs/ocfs2/dlm/dlmdebug.o
+  CC [M]  fs/ocfs2/cluster/netdebug.o
+  AR      fs/nls/built-in.a
+  CC [M]  net/wireless/ocb.o
+  LD [M]  fs/ntfs/ntfs.o
+  CC [M]  fs/ocfs2/dlmfs/userdlm.o
+  CC [M]  net/xfrm/xfrm_algo.o
+  CC [M]  net/netfilter/nf_flow_table_inet.o
+  LD [M]  fs/ocfs2/cluster/ocfs2_nodemanager.o
+  CC [M]  fs/nfs/nfs4idmap.o
+  CC [M]  fs/ocfs2/dlm/dlmthread.o
+  CC [M]  net/wireless/debugfs.o
+  CC [M]  fs/ocfs2/dlmfs/dlmfs.o
+  CC [M]  net/xfrm/xfrm_user.o
+  CC [M]  net/netfilter/x_tables.o
+  CC [M]  fs/ocfs2/alloc.o
+  LD [M]  fs/ocfs2/dlmfs/ocfs2_dlmfs.o
+  CC [M]  fs/omfs/bitmap.o
+  CC [M]  fs/ocfs2/aops.o
+  CC [M]  fs/nfs/callback.o
+  CC [M]  fs/ocfs2/dlm/dlmrecovery.o
+  CC [M]  fs/omfs/dir.o
+  CC [M]  net/xfrm/xfrm_ipcomp.o
+  CC [M]  fs/omfs/file.o
+  CC [M]  net/netfilter/xt_tcpudp.o
+  CC [M]  fs/nfs/callback_xdr.o
+  CC [M]  fs/omfs/inode.o
+  AR      net/xfrm/built-in.a
+  CC [M]  net/wireless/wext-compat.o
+  CC [M]  fs/ocfs2/blockcheck.o
+  CC [M]  net/netfilter/xt_mark.o
+  CC [M]  fs/ocfs2/dlm/dlmmaster.o
+  CC [M]  fs/nfs/callback_proc.o
+  LD [M]  fs/omfs/omfs.o
+  CC [M]  net/wireless/wext-sme.o
+  CC [M]  net/netfilter/xt_connmark.o
+  CC [M]  fs/ocfs2/buffer_head_io.o
+  CC [M]  net/wireless/shipped-certs.o
+  CC [M]  fs/orangefs/acl.o
+  CC [M]  fs/ocfs2/dcache.o
+  CC [M]  net/wireless/lib80211.o
+  CC [M]  net/netfilter/xt_set.o
+  CC [M]  fs/nfs/nfs4namespace.o
+  CC [M]  net/wireless/lib80211_crypt_wep.o
+  CC [M]  fs/ocfs2/dlm/dlmast.o
+  CC [M]  fs/orangefs/file.o
+  CC [M]  net/netfilter/xt_nat.o
+  CC [M]  fs/nfs/nfs4getroot.o
+  CC [M]  fs/ocfs2/dir.o
+  CC [M]  net/netfilter/xt_AUDIT.o
+  CC [M]  net/wireless/lib80211_crypt_ccmp.o
+  CC [M]  fs/ocfs2/dlm/dlmconvert.o
+  CC [M]  fs/orangefs/orangefs-cache.o
+  CC [M]  fs/ocfs2/dlm/dlmlock.o
+  CC [M]  fs/ocfs2/dlmglue.o
+  CC [M]  fs/nfs/nfs4client.o
+  CC [M]  net/netfilter/xt_CHECKSUM.o
+  CC [M]  fs/orangefs/orangefs-utils.o
+  CC [M]  net/wireless/lib80211_crypt_tkip.o
+  CC [M]  fs/ocfs2/dlm/dlmunlock.o
+  CC [M]  fs/ocfs2/export.o
+  CC [M]  fs/orangefs/xattr.o
+  CC [M]  net/netfilter/xt_CLASSIFY.o
+  CC [M]  fs/nfs/nfs4session.o
+  AR      net/wireless/built-in.a
+  LD [M]  net/wireless/cfg80211.o
+  CC [M]  fs/overlayfs/super.o
+  LD [M]  fs/ocfs2/dlm/ocfs2_dlm.o
+  CC [M]  fs/ocfs2/extent_map.o
+  CC [M]  fs/orangefs/dcache.o
+  CC [M]  net/netfilter/xt_CONNSECMARK.o
+  CC [M]  fs/nfs/dns_resolve.o
+  CC      fs/proc/task_mmu.o
+  CC [M]  fs/overlayfs/namei.o
+  CC [M]  fs/overlayfs/util.o
+  CC [M]  fs/orangefs/inode.o
+  CC [M]  net/netfilter/xt_CT.o
+  CC [M]  fs/nfs/nfs4trace.o
+  CC      fs/pstore/inode.o
+  CC [M]  fs/ocfs2/file.o
+  CC [M]  fs/overlayfs/inode.o
+  CC      fs/proc/inode.o
+  CC [M]  fs/orangefs/orangefs-sysfs.o
+  CC [M]  net/netfilter/xt_DSCP.o
+  CC      fs/pstore/platform.o
+  CC      fs/proc/root.o
+  CC [M]  fs/overlayfs/dir.o
+  CC [M]  fs/nfs/nfs4sysctl.o
+  CC [M]  fs/orangefs/orangefs-mod.o
+  CC [M]  fs/pstore/ram.o
+  CC      fs/proc/base.o
+  CC [M]  net/netfilter/xt_HL.o
+  CC [M]  fs/overlayfs/readdir.o
+  CC [M]  fs/pstore/ram_core.o
+  CC [M]  fs/orangefs/super.o
+  CC [M]  fs/nfs/pnfs.o
+  CC [M]  fs/ocfs2/heartbeat.o
+  CC [M]  net/netfilter/xt_HMARK.o
+  CC [M]  fs/qnx4/inode.o
+  AR      fs/pstore/built-in.a
+  LD [M]  fs/pstore/ramoops.o
+  CC [M]  fs/qnx6/inode.o
+  CC [M]  fs/orangefs/devorangefs-req.o
+  CC [M]  fs/overlayfs/copy_up.o
+  CC      fs/proc/generic.o
+  CC [M]  fs/qnx4/dir.o
+  CC [M]  fs/ocfs2/inode.o
+  CC [M]  net/netfilter/xt_LED.o
+  CC [M]  fs/qnx6/dir.o
+  CC [M]  fs/overlayfs/export.o
+  CC [M]  fs/orangefs/namei.o
+  CC [M]  fs/qnx4/namei.o
+  CC      fs/proc/array.o
+  CC [M]  fs/qnx4/bitmap.o
+  CC [M]  fs/qnx6/namei.o
+  LD [M]  fs/overlayfs/overlay.o
+  CC [M]  net/netfilter/xt_LOG.o
+  CC      fs/quota/dquot.o
+  CC [M]  fs/orangefs/symlink.o
+  CC [M]  fs/nfs/pnfs_dev.o
+  LD [M]  fs/qnx4/qnx4.o
+  CC [M]  fs/qnx6/super_mmi.o
+  CC      fs/ramfs/inode.o
+  CC      fs/proc/fd.o
+  CC [M]  fs/orangefs/dir.o
+  CC [M]  net/netfilter/xt_NETMAP.o
+  CC [M]  fs/ocfs2/ioctl.o
+  LD [M]  fs/qnx6/qnx6.o
+  CC [M]  fs/reiserfs/bitmap.o
+  CC      fs/ramfs/file-mmu.o
+  CC      fs/proc/proc_tty.o
+  CC [M]  fs/nfs/pnfs_nfs.o
+  CC [M]  fs/orangefs/orangefs-bufmap.o
+  AR      fs/ramfs/built-in.a
+  CC      fs/proc/cmdline.o
+  CC [M]  fs/romfs/storage.o
+  CC      fs/quota/quota.o
+  CC [M]  fs/ocfs2/journal.o
+  CC [M]  net/netfilter/xt_NFLOG.o
+  CC      fs/proc/consoles.o
+  CC [M]  fs/reiserfs/do_balan.o
+  CC [M]  fs/romfs/super.o
+  CC [M]  fs/orangefs/orangefs-debugfs.o
+  CC      fs/proc/cpuinfo.o
+  CC [M]  net/netfilter/xt_NFQUEUE.o
+  CC [M]  fs/nfs/nfs42proc.o
+  CC      fs/quota/kqid.o
+  CC      fs/proc/devices.o
+  LD [M]  fs/romfs/romfs.o
+  CC [M]  fs/ocfs2/localalloc.o
+  CC [M]  fs/reiserfs/namei.o
+  CC      fs/quota/compat.o
+  CC [M]  fs/orangefs/waitqueue.o
+  CC      fs/proc/interrupts.o
+  CC [M]  net/netfilter/xt_RATEEST.o
+  CC      fs/proc/loadavg.o
+  CC      fs/quota/netlink.o
+  LD [M]  fs/nfs/nfs.o
+  LD [M]  fs/nfs/nfsv2.o
+  LD [M]  fs/nfs/nfsv3.o
+  LD [M]  fs/orangefs/orangefs.o
+  CC      fs/squashfs/block.o
+  LD [M]  fs/nfs/nfsv4.o
+  CC [M]  fs/reiserfs/inode.o
+  CC [M]  net/netfilter/xt_REDIRECT.o
+  CC      fs/proc/meminfo.o
+  CC      fs/proc/stat.o
+  CC [M]  fs/ocfs2/locks.o
+  CC [M]  fs/quota/quota_v1.o
+  CC [M]  fs/ocfs2/mmap.o
+  CC      fs/squashfs/cache.o
+  CC [M]  fs/reiserfs/file.o
+  CC      fs/proc/uptime.o
+  CC [M]  fs/quota/quota_v2.o
+  CC      fs/sysfs/file.o
+  CC [M]  net/netfilter/xt_SECMARK.o
+  CC      fs/proc/util.o
+  CC      fs/squashfs/dir.o
+  CC      fs/proc/version.o
+  CC [M]  fs/ocfs2/namei.o
+  CC [M]  fs/quota/quota_tree.o
+  CC      fs/sysfs/dir.o
+  CC [M]  fs/ocfs2/refcounttree.o
+  CC      fs/squashfs/export.o
+  CC [M]  fs/reiserfs/dir.o
+  CC [M]  net/netfilter/xt_TPROXY.o
+  CC      fs/proc/softirqs.o
+  CC      fs/sysfs/symlink.o
+  CC      fs/squashfs/file.o
+  AR      fs/quota/built-in.a
+  CC      fs/proc/namespaces.o
+  CC [M]  fs/sysv/ialloc.o
+  CC [M]  fs/reiserfs/fix_node.o
+  CC      fs/sysfs/mount.o
+  CC [M]  net/netfilter/xt_TCPMSS.o
+  CC      fs/squashfs/fragment.o
+  CC      fs/proc/self.o
+  CC [M]  fs/sysv/balloc.o
+  CC      fs/sysfs/group.o
+  CC      fs/squashfs/id.o
+  CC      fs/proc/thread_self.o
+  CC [M]  fs/sysv/inode.o
+  AR      fs/sysfs/built-in.a
+  CC [M]  fs/ocfs2/reservations.o
+  CC [M]  fs/reiserfs/super.o
+  CC      fs/squashfs/inode.o
+  CC [M]  net/netfilter/xt_TCPOPTSTRIP.o
+  CC [M]  fs/ocfs2/move_extents.o
+  CC      fs/proc/proc_sysctl.o
+  CC [M]  fs/sysv/itree.o
+  CC      fs/squashfs/namei.o
+  CC      fs/squashfs/super.o
+  CC [M]  net/netfilter/xt_TEE.o
+  CC [M]  fs/reiserfs/prints.o
+  CC [M]  fs/ocfs2/resize.o
+  CC [M]  fs/sysv/file.o
+  CC      fs/proc/proc_net.o
+  CC [M]  fs/ocfs2/slot_map.o
+  CC      fs/proc/kcore.o
+  CC      fs/squashfs/symlink.o
+  CC [M]  fs/sysv/dir.o
+  CC [M]  fs/reiserfs/objectid.o
+  CC [M]  net/netfilter/xt_TRACE.o
+  CC      fs/proc/vmcore.o
+  CC      fs/tracefs/inode.o
+  CC      fs/squashfs/decompressor.o
+  CC [M]  fs/sysv/namei.o
+  CC [M]  fs/reiserfs/lbalance.o
+  CC [M]  fs/ubifs/shrinker.o
+  CC [M]  fs/ocfs2/suballoc.o
+  CC      fs/squashfs/file_direct.o
+  AR      fs/tracefs/built-in.a
+  CC [M]  net/netfilter/xt_IDLETIMER.o
+  CC [M]  fs/udf/balloc.o
+  CC      fs/proc/kmsg.o
+  CC [M]  fs/sysv/super.o
+  CC      fs/squashfs/page_actor.o
+  CC [M]  fs/ubifs/journal.o
+  CC [M]  fs/reiserfs/ibalance.o
+  CC      fs/proc/page.o
+  CC [M]  net/netfilter/xt_addrtype.o
+  CC [M]  fs/udf/dir.o
+  LD [M]  fs/sysv/sysv.o
+  CC [M]  fs/ocfs2/super.o
+  CC      fs/squashfs/decompressor_single.o
+  CC [M]  fs/reiserfs/stree.o
+  CC      fs/proc/version_signature.o
+  CC [M]  fs/udf/file.o
+  CC      fs/squashfs/xattr.o
+  CC [M]  fs/ubifs/file.o
+  AR      fs/proc/built-in.a
+  CC [M]  net/netfilter/xt_bpf.o
+  CC [M]  fs/ocfs2/symlink.o
+  CC      fs/squashfs/xattr_id.o
+  CC [M]  fs/udf/ialloc.o
+  CC [M]  fs/ocfs2/sysfile.o
+  CC [M]  fs/ubifs/dir.o
+  CC [M]  fs/reiserfs/hashes.o
+  CC      fs/squashfs/lz4_wrapper.o
+  CC [M]  fs/udf/inode.o
+  CC [M]  net/netfilter/xt_cluster.o
+  CC [M]  fs/ocfs2/uptodate.o
+  CC [M]  fs/ubifs/super.o
+  CC      fs/squashfs/lzo_wrapper.o
+  CC [M]  fs/reiserfs/tail_conversion.o
+  CC [M]  fs/ubifs/sb.o
+  CC      fs/squashfs/xz_wrapper.o
+  CC [M]  net/netfilter/xt_comment.o
+  CC [M]  fs/reiserfs/journal.o
+  CC [M]  fs/udf/lowlevel.o
+  CC      fs/squashfs/zlib_wrapper.o
+  CC [M]  fs/ufs/balloc.o
+  CC [M]  net/netfilter/xt_connbytes.o
+  CC [M]  fs/reiserfs/resize.o
+  CC [M]  fs/ubifs/io.o
+  CC [M]  fs/udf/namei.o
+  CC      fs/squashfs/zstd_wrapper.o
+  CC [M]  fs/reiserfs/item_ops.o
+  AR      fs/squashfs/built-in.a
+  CC [M]  fs/ufs/cylinder.o
+  CC [M]  net/netfilter/xt_connlabel.o
+  CC [M]  fs/xfs/xfs_trace.o
+  CC [M]  fs/ubifs/tnc.o
+  CC [M]  fs/udf/partition.o
+  CC [M]  fs/reiserfs/ioctl.o
+  CC      fs/open.o
+  CC [M]  fs/ufs/dir.o
+  CC [M]  net/netfilter/xt_connlimit.o
+  CC [M]  fs/reiserfs/xattr.o
+  CC [M]  fs/udf/super.o
+  CC [M]  fs/ufs/file.o
+  CC [M]  fs/ufs/ialloc.o
+  CC [M]  fs/reiserfs/lock.o
+  CC [M]  fs/xfs/libxfs/xfs_ag.o
+  CC [M]  net/netfilter/xt_conntrack.o
+  CC [M]  fs/ubifs/master.o
+  CC [M]  fs/ocfs2/quota_local.o
+  CC [M]  fs/udf/truncate.o
+  CC [M]  fs/reiserfs/xattr_user.o
+  CC [M]  fs/ufs/inode.o
+  CC [M]  fs/ubifs/scan.o
+  CC      fs/read_write.o
+  CC [M]  fs/reiserfs/xattr_trusted.o
+  CC [M]  fs/udf/symlink.o
+  CC [M]  net/netfilter/xt_cpu.o
+  CC [M]  fs/reiserfs/xattr_security.o
+  CC [M]  fs/ubifs/replay.o
+  CC [M]  fs/udf/directory.o
+  CC [M]  fs/ufs/namei.o
+  CC [M]  net/netfilter/xt_dccp.o
+  CC [M]  fs/reiserfs/xattr_acl.o
+  CC [M]  fs/ocfs2/quota_global.o
+  CC [M]  fs/udf/misc.o
+  CC [M]  fs/ufs/super.o
+  CC [M]  fs/xfs/libxfs/xfs_alloc.o
+  CC [M]  fs/ubifs/log.o
+  LD [M]  fs/reiserfs/reiserfs.o
+  CC [M]  fs/udf/udftime.o
+  CC      fs/file_table.o
+  CC [M]  net/netfilter/xt_devgroup.o
+  CC [M]  fs/udf/unicode.o
+  CC [M]  fs/ubifs/commit.o
+  CC [M]  fs/xfs/libxfs/xfs_alloc_btree.o
+  CC [M]  fs/ufs/util.o
+  CC [M]  net/netfilter/xt_dscp.o
+  CC [M]  fs/ubifs/gc.o
+  CC [M]  fs/ocfs2/xattr.o
+  LD [M]  fs/udf/udf.o
+  CC [M]  fs/xfs/libxfs/xfs_attr.o
+  LD [M]  fs/ufs/ufs.o
+  CC      fs/super.o
+  CC [M]  fs/ubifs/orphan.o
+  CC [M]  net/netfilter/xt_ecn.o
+  CC [M]  fs/ubifs/budget.o
+  CC      fs/char_dev.o
+  CC [M]  fs/ocfs2/acl.o
+  CC [M]  net/netfilter/xt_esp.o
+  CC      fs/stat.o
+  CC [M]  fs/xfs/libxfs/xfs_attr_leaf.o
+  CC [M]  fs/ubifs/find.o
+  CC [M]  fs/ocfs2/filecheck.o
+  CC [M]  net/netfilter/xt_hashlimit.o
+  CC [M]  fs/ubifs/tnc_commit.o
+  CC [M]  fs/xfs/libxfs/xfs_attr_remote.o
+  CC      fs/exec.o
+  CC [M]  fs/ubifs/compress.o
+  CC [M]  fs/xfs/libxfs/xfs_bit.o
+  CC      fs/pipe.o
+  CC [M]  fs/ubifs/lpt.o
+  CC [M]  net/netfilter/xt_helper.o
+  CC [M]  fs/ocfs2/stackglue.o
+  CC [M]  fs/ocfs2/stack_o2cb.o
+  CC [M]  fs/ubifs/lprops.o
+  CC [M]  fs/xfs/libxfs/xfs_bmap.o
+  CC [M]  net/netfilter/xt_hl.o
+  CC [M]  fs/ocfs2/stack_user.o
+  CC      fs/namei.o
+  CC [M]  fs/xfs/libxfs/xfs_bmap_btree.o
+  CC [M]  fs/ubifs/recovery.o
+  CC [M]  net/netfilter/xt_ipcomp.o
+  LD [M]  fs/ocfs2/ocfs2.o
+  CC [M]  fs/xfs/libxfs/xfs_btree.o
+  LD [M]  fs/ocfs2/ocfs2_stackglue.o
+  LD [M]  fs/ocfs2/ocfs2_stack_o2cb.o
+  LD [M]  fs/ocfs2/ocfs2_stack_user.o
+  CC      fs/fcntl.o
+  CC [M]  net/netfilter/xt_iprange.o
+  CC [M]  fs/xfs/libxfs/xfs_da_btree.o
+  CC [M]  fs/ubifs/ioctl.o
+  CC      fs/ioctl.o
+  CC [M]  net/netfilter/xt_ipvs.o
+  CC [M]  fs/ubifs/lpt_commit.o
+  CC [M]  fs/xfs/libxfs/xfs_da_format.o
+  CC      fs/readdir.o
+  CC [M]  net/netfilter/xt_l2tp.o
+  CC      fs/select.o
+  CC [M]  fs/xfs/libxfs/xfs_defer.o
+  CC [M]  fs/ubifs/tnc_misc.o
+  CC      fs/dcache.o
+  CC [M]  net/netfilter/xt_length.o
+  CC [M]  fs/ubifs/xattr.o
+  CC [M]  fs/xfs/libxfs/xfs_dir2.o
+  CC [M]  fs/ubifs/debug.o
+  CC      fs/inode.o
+  CC [M]  fs/xfs/libxfs/xfs_dir2_block.o
+  CC [M]  net/netfilter/xt_limit.o
+  CC      fs/attr.o
+  CC [M]  fs/xfs/libxfs/xfs_dir2_data.o
+  CC [M]  fs/ubifs/misc.o
+  CC      fs/bad_inode.o
+  CC [M]  net/netfilter/xt_mac.o
+  CC [M]  fs/xfs/libxfs/xfs_dir2_leaf.o
+  CC [M]  net/netfilter/xt_multiport.o
+  CC [M]  fs/ubifs/crypto.o
+  CC      fs/file.o
+  CC [M]  fs/xfs/libxfs/xfs_dir2_node.o
+  CC [M]  net/netfilter/xt_nfacct.o
+  CC      fs/filesystems.o
+  LD [M]  fs/ubifs/ubifs.o
+  CC [M]  fs/xfs/libxfs/xfs_dir2_sf.o
+  CC [M]  net/netfilter/xt_osf.o
+  CC      fs/namespace.o
+  CC      fs/seq_file.o
+  CC [M]  net/netfilter/xt_owner.o
+  CC [M]  fs/xfs/libxfs/xfs_dquot_buf.o
+  CC [M]  net/netfilter/xt_cgroup.o
+  CC      fs/xattr.o
+  CC [M]  fs/xfs/libxfs/xfs_ialloc.o
+  CC [M]  net/netfilter/xt_physdev.o
+  CC [M]  fs/xfs/libxfs/xfs_ialloc_btree.o
+  CC [M]  fs/xfs/libxfs/xfs_iext_tree.o
+  CC [M]  net/netfilter/xt_pkttype.o
+  CC      fs/libfs.o
+  CC [M]  fs/xfs/libxfs/xfs_inode_fork.o
+  CC [M]  net/netfilter/xt_policy.o
+  CC      fs/fs-writeback.o
+  CC [M]  fs/xfs/libxfs/xfs_inode_buf.o
+  CC      fs/pnode.o
+  CC [M]  net/netfilter/xt_quota.o
+  CC [M]  fs/xfs/libxfs/xfs_log_rlimit.o
+  CC [M]  fs/xfs/libxfs/xfs_ag_resv.o
+  CC [M]  fs/xfs/libxfs/xfs_rmap.o
+  CC [M]  net/netfilter/xt_rateest.o
+  CC [M]  fs/xfs/libxfs/xfs_rmap_btree.o
+  CC [M]  net/netfilter/xt_realm.o
+  CC [M]  fs/xfs/libxfs/xfs_refcount.o
+  CC [M]  net/netfilter/xt_recent.o
+  CC      fs/splice.o
+  CC [M]  fs/xfs/libxfs/xfs_refcount_btree.o
+  CC [M]  net/netfilter/xt_sctp.o
+  CC [M]  fs/xfs/libxfs/xfs_sb.o
+  CC [M]  net/netfilter/xt_socket.o
+  CC [M]  fs/xfs/libxfs/xfs_symlink_remote.o
+  CC      fs/sync.o
+  CC [M]  fs/xfs/libxfs/xfs_trans_resv.o
+  CC [M]  net/netfilter/xt_state.o
+  CC [M]  fs/xfs/libxfs/xfs_types.o
+  CC      fs/utimes.o
+  CC [M]  net/netfilter/xt_statistic.o
+  CC [M]  fs/xfs/libxfs/xfs_rtbitmap.o
+  CC [M]  net/netfilter/xt_string.o
+  CC [M]  fs/xfs/xfs_aops.o
+  CC      fs/d_path.o
+  CC [M]  net/netfilter/xt_tcpmss.o
+  CC [M]  fs/xfs/xfs_attr_inactive.o
+  CC      fs/stack.o
+  CC      fs/fs_struct.o
+  CC [M]  fs/xfs/xfs_attr_list.o
+  CC [M]  net/netfilter/xt_time.o
+  CC      fs/statfs.o
+  CC [M]  net/netfilter/xt_u32.o
+  CC [M]  fs/xfs/xfs_bmap_util.o
+  CC      fs/fs_pin.o
+  CC [M]  fs/xfs/xfs_buf.o
+  CC      fs/nsfs.o
+  AR      net/netfilter/built-in.a
+  LD [M]  net/netfilter/nf_conntrack.o
+  LD [M]  net/netfilter/nf_conntrack_h323.o
+  CC      fs/buffer.o
+  LD [M]  net/netfilter/nf_nat.o
+  LD [M]  net/netfilter/nf_tables.o
+  LD [M]  net/netfilter/nf_tables_set.o
+  LD [M]  net/netfilter/nf_flow_table.o
+  CC      fs/block_dev.o
+  AR      net/built-in.a
+  CC      fs/direct-io.o
+  CC [M]  fs/xfs/xfs_dir2_readdir.o
+  CC      fs/mpage.o
+  CC      fs/proc_namespace.o
+  CC [M]  fs/xfs/xfs_discard.o
+  CC [M]  fs/xfs/xfs_error.o
+  CC      fs/eventpoll.o
+  CC      fs/anon_inodes.o
+  CC [M]  fs/xfs/xfs_export.o
+  CC      fs/signalfd.o
+  CC [M]  fs/xfs/xfs_extent_busy.o
+  CC      fs/timerfd.o
+  CC [M]  fs/xfs/xfs_file.o
+  CC      fs/eventfd.o
+  CC [M]  fs/xfs/xfs_filestream.o
+  CC      fs/userfaultfd.o
+  CC [M]  fs/xfs/xfs_fsmap.o
+  CC      fs/aio.o
+  CC      fs/dax.o
+  CC      fs/locks.o
+  CC [M]  fs/xfs/xfs_fsops.o
+  CC [M]  fs/xfs/xfs_globals.o
+  CC      fs/compat.o
+  CC [M]  fs/xfs/xfs_icache.o
+  CC      fs/compat_ioctl.o
+  CC [M]  fs/xfs/xfs_ioctl.o
+  CC [M]  fs/xfs/xfs_iomap.o
+  CC      fs/binfmt_script.o
+  CC [M]  fs/xfs/xfs_iops.o
+  CC [M]  fs/xfs/xfs_inode.o
+  CC      fs/binfmt_elf.o
+  CC [M]  fs/xfs/xfs_itable.o
+  CC      fs/compat_binfmt_elf.o
+  CC      fs/mbcache.o
+  CC [M]  fs/xfs/xfs_message.o
+  CC      fs/posix_acl.o
+  CC      fs/coredump.o
+  CC      fs/drop_caches.o
+  CC      fs/fhandle.o
+  CC [M]  fs/xfs/xfs_mount.o
+  CC      fs/iomap.o
+  CC      fs/dcookies.o
+  CC [M]  fs/binfmt_misc.o
+  CC [M]  fs/xfs/xfs_mru_cache.o
+  CC [M]  fs/xfs/xfs_reflink.o
+  CC [M]  fs/xfs/xfs_stats.o
+  CC [M]  fs/xfs/xfs_super.o
+  CC [M]  fs/xfs/xfs_symlink.o
+  CC [M]  fs/xfs/xfs_sysfs.o
+  CC [M]  fs/xfs/xfs_trans.o
+  CC [M]  fs/xfs/xfs_xattr.o
+  CC [M]  fs/xfs/kmem.o
+  CC [M]  fs/xfs/xfs_log.o
+  CC [M]  fs/xfs/xfs_log_cil.o
+  CC [M]  fs/xfs/xfs_bmap_item.o
+  CC [M]  fs/xfs/xfs_buf_item.o
+  CC [M]  fs/xfs/xfs_extfree_item.o
+  CC [M]  fs/xfs/xfs_icreate_item.o
+  CC [M]  fs/xfs/xfs_inode_item.o
+  CC [M]  fs/xfs/xfs_refcount_item.o
+  CC [M]  fs/xfs/xfs_rmap_item.o
+  CC [M]  fs/xfs/xfs_log_recover.o
+  CC [M]  fs/xfs/xfs_trans_ail.o
+  CC [M]  fs/xfs/xfs_trans_bmap.o
+  CC [M]  fs/xfs/xfs_trans_buf.o
+  CC [M]  fs/xfs/xfs_trans_extfree.o
+  CC [M]  fs/xfs/xfs_trans_inode.o
+  CC [M]  fs/xfs/xfs_trans_refcount.o
+  CC [M]  fs/xfs/xfs_trans_rmap.o
+  CC [M]  fs/xfs/xfs_dquot.o
+  CC [M]  fs/xfs/xfs_dquot_item.o
+  CC [M]  fs/xfs/xfs_trans_dquot.o
+  CC [M]  fs/xfs/xfs_qm_syscalls.o
+  CC [M]  fs/xfs/xfs_qm_bhv.o
+  CC [M]  fs/xfs/xfs_qm.o
+  CC [M]  fs/xfs/xfs_quotaops.o
+  CC [M]  fs/xfs/xfs_rtalloc.o
+  CC [M]  fs/xfs/xfs_acl.o
+  CC [M]  fs/xfs/xfs_sysctl.o
+  CC [M]  fs/xfs/xfs_ioctl32.o
+  CC [M]  fs/xfs/xfs_pnfs.o
+  LD [M]  fs/xfs/xfs.o
+  AR      fs/built-in.a
+BUILD_EXIT=0

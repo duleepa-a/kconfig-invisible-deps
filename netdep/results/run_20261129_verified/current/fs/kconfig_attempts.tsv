@@ -1,0 +1,27 @@
+sym	writer_obj	reader_obj	reader_func	writer_cond	reader_cond	def_cond	separable
+totalcma_pages	mm/cma.o	fs/proc/meminfo.o	meminfo_proc_show	CONFIG_CMA	CONFIG_PROC_FS	obj-y	yes
+init_net	net/ipv4/tcp.o	fs/afs/super.o	afs_mount	CONFIG_INET	CONFIG_AFS_FS	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	fs/dlm/netlink.o	dlm_timeout_warn	CONFIG_INET	CONFIG_DLM	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	fs/lockd/svc.o	lockd	CONFIG_INET	CONFIG_LOCKD	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	fs/nfsd/nfs4recover.o	nfsd4_legacy_tracking_init	CONFIG_INET	CONFIG_NFSD_V4 and CONFIG_NFSD	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	fs/quota/netlink.o	quota_send_warning	CONFIG_INET	CONFIG_QUOTA_NETLINK_INTERFACE	CONFIG_NET	yes
+totalram_pages	mm/memblock.o	fs/ceph/super.o	ceph_mount	CONFIG_HAVE_MEMBLOCK	CONFIG_CEPH_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/ceph/super.o	ceph_show_options	CONFIG_HAVE_MEMBLOCK	CONFIG_CEPH_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/file_table.o	files_maxfiles_init	CONFIG_HAVE_MEMBLOCK	obj-y	obj-y	no
+totalram_pages	mm/memblock.o	fs/fuse/inode.o	set_global_limit	CONFIG_HAVE_MEMBLOCK	CONFIG_FUSE_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/fuse/inode.o	process_init_reply	CONFIG_HAVE_MEMBLOCK	CONFIG_FUSE_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/fuse/inode.o	fuse_init	CONFIG_HAVE_MEMBLOCK	CONFIG_FUSE_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/nfs/write.o	nfs_init_writepagecache	CONFIG_HAVE_MEMBLOCK	CONFIG_NFS_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/nfsd/nfscache.o	nfsd_reply_cache_init	CONFIG_HAVE_MEMBLOCK	CONFIG_NFSD	obj-y	no
+totalram_pages	mm/memblock.o	fs/proc/base.o	proc_oom_score	CONFIG_HAVE_MEMBLOCK	CONFIG_PROC_FS	obj-y	no
+init_net	net/ipv4/udp.o	fs/afs/super.o	afs_mount	CONFIG_INET	CONFIG_AFS_FS	CONFIG_NET	no
+init_net	net/ipv4/udp.o	fs/dlm/netlink.o	dlm_timeout_warn	CONFIG_INET	CONFIG_DLM	CONFIG_NET	no
+init_net	net/ipv4/udp.o	fs/lockd/svc.o	lockd	CONFIG_INET	CONFIG_LOCKD	CONFIG_NET	no
+init_net	net/ipv4/udp.o	fs/nfsd/nfs4recover.o	nfsd4_legacy_tracking_init	CONFIG_INET	CONFIG_NFSD_V4 and CONFIG_NFSD	CONFIG_NET	no
+init_net	net/ipv4/udp.o	fs/quota/netlink.o	quota_send_warning	CONFIG_INET	CONFIG_QUOTA_NETLINK_INTERFACE	CONFIG_NET	yes
+totalram_pages	mm/memblock.o	fs/ntfs/inode.o	ntfs_read_locked_inode	CONFIG_HAVE_MEMBLOCK	CONFIG_NTFS_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/ntfs/inode.o	ntfs_read_inode_mount	CONFIG_HAVE_MEMBLOCK	CONFIG_NTFS_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/ntfs/runlist.o	ntfs_runlists_merge	CONFIG_HAVE_MEMBLOCK	CONFIG_NTFS_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/ntfs/runlist.o	ntfs_mapping_pairs_decompress	CONFIG_HAVE_MEMBLOCK	CONFIG_NTFS_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/ntfs/super.o	ntfs_fill_super	CONFIG_HAVE_MEMBLOCK	CONFIG_NTFS_FS	obj-y	no
+totalram_pages	mm/memblock.o	fs/ntfs/upcase.o	generate_default_upcase	CONFIG_HAVE_MEMBLOCK	CONFIG_NTFS_FS	obj-y	no

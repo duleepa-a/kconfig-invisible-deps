@@ -1,0 +1,22 @@
+{
+  "regular_file_checksums_verified": 102,
+  "candidate_invariants": {
+    "boot": {
+      "rows": 244,
+      "site_pairs": 923,
+      "unique_function_pairs": true
+    },
+    "lazy": {
+      "rows": 488,
+      "site_pairs": 1405,
+      "unique_function_pairs": true
+    },
+    "fs": {
+      "rows": 26,
+      "site_pairs": 85,
+      "unique_function_pairs": true
+    }
+  },
+  "unaudited_rows": 23,
+  "unaudited_symbols": 6
+}

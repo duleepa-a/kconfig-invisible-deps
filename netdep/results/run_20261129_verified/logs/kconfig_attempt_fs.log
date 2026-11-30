@@ -1,0 +1,8 @@
+pairs: 26   distinct symbols: 3
+separable by solver:   3 pairs, 2 symbols
+NOT separable:         23 pairs
+unknown (symbol absent from Kconfig): 0 symbols
+
+symbols still separable:
+   init_net
+   totalcma_pages

@@ -1,0 +1,12 @@
+pairs: 244   distinct symbols: 34
+separable by solver:   142 pairs, 6 symbols
+NOT separable:         102 pairs
+unknown (symbol absent from Kconfig): 0 symbols
+
+symbols still separable:
+   __fib6_flush_trees
+   br_fdb_test_addr_hook
+   br_should_route_hook
+   init_net
+   ipv6_bpf_stub
+   ipv6_stub

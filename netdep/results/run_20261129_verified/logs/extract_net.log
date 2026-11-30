@@ -1,0 +1,13 @@
+97 composite objects excluded
+1870 object files found
+  200/1870 objects processed
+  400/1870 objects processed
+  600/1870 objects processed
+  800/1870 objects processed
+  1000/1870 objects processed
+  1200/1870 objects processed
+  1400/1870 objects processed
+  1600/1870 objects processed
+  1800/1870 objects processed
+done: 39624 global symbols, 242504 reference sites, 0 unclassified instructions, 48465 section-relative relocations unresolvable to an OBJECT symbol (dropped)
+  by access: ADDR=24858, CALL=160662, DATAREF=16302, INDIRECT_CALL_READ=4043, IND_LOAD=203, IND_STORE=70, LOAD=25405, LOAD_GUARD=5324, RMW=1376, STORE=4261

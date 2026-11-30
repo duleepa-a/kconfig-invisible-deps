@@ -1,0 +1,245 @@
+sym	writer_obj	reader_obj	reader_func	writer_cond	reader_cond	def_cond	separable
+ipv6_stub	net/ipv6/af_inet6.o	net/bridge/br_arp_nd_proxy.o	br_do_suppress_nd	CONFIG_IPV6 and CONFIG_NET	CONFIG_BRIDGE	CONFIG_NET	yes
+ipv6_stub	net/ipv6/af_inet6.o	net/core/filter.o	bpf_ipv6_fib_lookup	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	CONFIG_NET	yes
+ipv6_stub	net/ipv6/af_inet6.o	net/ipv4/udp_tunnel.o	setup_udp_tunnel_sock	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET_UDP_TUNNEL and CONFIG_INET	CONFIG_NET	yes
+ipv6_stub	net/ipv6/af_inet6.o	net/tipc/udp_media.o	tipc_udp_xmit.isra.16	CONFIG_IPV6 and CONFIG_NET	CONFIG_TIPC_MEDIA_UDP and CONFIG_TIPC	CONFIG_NET	yes
+ipv6_stub	net/ipv6/af_inet6.o	net/tipc/udp_media.o	tipc_udp_enable	CONFIG_IPV6 and CONFIG_NET	CONFIG_TIPC_MEDIA_UDP and CONFIG_TIPC	CONFIG_NET	yes
+crc32c_csum_stub	net/sctp/offload.o	net/core/dev.o	skb_crc32c_csum_help	CONFIG_IP_SCTP	CONFIG_NET	CONFIG_NET	no
+ipv6_bpf_stub	net/ipv6/af_inet6.o	net/core/filter.o	bpf_bind	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	CONFIG_NET	yes
+pingv6_ops	net/ipv6/ping.o	net/ipv4/af_inet.o	inet_recv_error	CONFIG_IPV6 and CONFIG_NET	CONFIG_INET	CONFIG_INET	no
+pingv6_ops	net/ipv6/ping.o	net/ipv4/ping.o	ping_recvmsg	CONFIG_IPV6 and CONFIG_NET	CONFIG_INET	CONFIG_INET	no
+pingv6_ops	net/ipv6/ping.o	net/ipv4/ping.o	ping_bind	CONFIG_IPV6 and CONFIG_NET	CONFIG_INET	CONFIG_INET	no
+pingv6_ops	net/ipv6/ping.o	net/ipv4/ping.o	ping_err	CONFIG_IPV6 and CONFIG_NET	CONFIG_INET	CONFIG_INET	no
+init_net	net/ipv4/tcp.o	net/appletalk/atalk_proc.o	atalk_proc_init	CONFIG_INET	CONFIG_PROC_FS and CONFIG_ATALK	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/appletalk/atalk_proc.o	atalk_proc_exit	CONFIG_INET	CONFIG_PROC_FS and CONFIG_ATALK	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/atm/proc.o	atm_proc_exit	CONFIG_INET	CONFIG_PROC_FS and CONFIG_ATM	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/atm/proc.o	atm_proc_init	CONFIG_INET	CONFIG_PROC_FS and CONFIG_ATM	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/ax25/af_ax25.o	init_module	CONFIG_INET	CONFIG_AX25	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/ax25/af_ax25.o	cleanup_module	CONFIG_INET	CONFIG_AX25	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/core/drop_monitor.o	send_dm_alert	CONFIG_INET	CONFIG_NET_DROP_MONITOR and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/core/neighbour.o	neigh_table_init	CONFIG_INET	CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/core/neighbour.o	neigh_table_clear	CONFIG_INET	CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/core/netprio_cgroup.o	cgrp_css_online	CONFIG_INET	CONFIG_CGROUP_NET_PRIO and CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/af_decnet.o	dn_bind	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/af_decnet.o	init_module	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_dev.o	dn_dev_seq_start	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_dev.o	dn_nl_dump_ifaddr	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_dev.o	dn_dev_bind_default	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_dev.o	dn_dev_init	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_dev.o	dn_dev_cleanup	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_neigh.o	dn_neigh_init	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_neigh.o	dn_neigh_cleanup	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_route.o	__dn_route_output_key	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_route.o	dn_route_init	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_route.o	dn_route_cleanup	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/hsr/hsr_netlink.o	hsr_nl_ringerror	CONFIG_INET	CONFIG_HSR	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/hsr/hsr_netlink.o	hsr_nl_nodedown	CONFIG_INET	CONFIG_HSR	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/ieee802154/netlink.o	ieee802154_nl_mcast	CONFIG_INET	CONFIG_IEEE802154	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/ipv6/addrconf.o	addrconf_init	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv6/exthdrs.o	ipv6_destopt_rcv	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv6/exthdrs.o	ipv6_parse_hopopts	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv6/route.o	ip6_route_init_special_entries	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/llc/llc_proc.o	llc_proc_exit	CONFIG_INET	CONFIG_PROC_FS and CONFIG_LLC2 and CONFIG_LLC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/llc/llc_proc.o	llc_proc_init	CONFIG_INET	CONFIG_PROC_FS and CONFIG_LLC2 and CONFIG_LLC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/netfilter/x_tables.o	xt_find_table_lock	CONFIG_INET	CONFIG_NETFILTER_XTABLES and CONFIG_NETFILTER	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/netrom/af_netrom.o	init_module	CONFIG_INET	CONFIG_NETROM	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/netrom/af_netrom.o	cleanup_module	CONFIG_INET	CONFIG_NETROM	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	se_io_cb	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_targets_found	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_target_lost	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_tm_activated	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_tm_deactivated	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_device_added	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_device_removed	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_llc_send_sdres	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_se_added	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_se_removed	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_se_transaction	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_se_connectivity	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_dep_link_up_event	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_dep_link_down_event	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/nfc/netlink.o	nfc_genl_fw_download_done	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/phonet/pn_dev.o	phonet_device_exit	CONFIG_INET	CONFIG_PHONET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/phonet/pn_dev.o	phonet_device_init	CONFIG_INET	CONFIG_PHONET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/rose/af_rose.o	init_module	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/rose/af_rose.o	cleanup_module	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/rose/rose_route.o	rose_rt_ioctl	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/rxrpc/input.o	rxrpc_data_ready	CONFIG_INET	CONFIG_AF_RXRPC	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/rxrpc/peer_object.o	rxrpc_init_peer	CONFIG_INET	CONFIG_AF_RXRPC	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/wimax/op-msg.o	wimax_msg_send	CONFIG_INET	CONFIG_WIMAX	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/wimax/stack.o	wimax_gnl_re_state_change_send	CONFIG_INET	CONFIG_WIMAX	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/x25/x25_proc.o	x25_proc_init	CONFIG_INET	CONFIG_X25	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/x25/x25_proc.o	x25_proc_exit	CONFIG_INET	CONFIG_X25	CONFIG_NET	yes
+totalram_pages	mm/memblock.o	net/dccp/proto.o	init_module	CONFIG_HAVE_MEMBLOCK	CONFIG_IP_DCCP	obj-y	no
+totalram_pages	mm/memblock.o	net/decnet/dn_route.o	dn_route_init	CONFIG_HAVE_MEMBLOCK	CONFIG_DECNET	obj-y	no
+totalram_pages	mm/memblock.o	net/netfilter/nf_conntrack_core.o	nf_conntrack_init_start	CONFIG_HAVE_MEMBLOCK	CONFIG_NF_CONNTRACK and CONFIG_NETFILTER	obj-y	no
+totalram_pages	mm/memblock.o	net/netfilter/xt_hashlimit.o	hashlimit_mt_check_common.isra.9	CONFIG_HAVE_MEMBLOCK	CONFIG_NETFILTER_XT_MATCH_HASHLIMIT and CONFIG_NETFILTER	obj-y	no
+totalram_pages	mm/memblock.o	net/sctp/protocol.o	init_module	CONFIG_HAVE_MEMBLOCK	CONFIG_IP_SCTP	obj-y	no
+nf_ipv6_ops	net/ipv6/netfilter.o	net/bridge/br_netfilter_hooks.o	br_nf_dev_queue_xmit	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_BRIDGE_NETFILTER and CONFIG_BRIDGE	CONFIG_NETFILTER	no
+nf_ipv6_ops	net/ipv6/netfilter.o	net/bridge/br_netfilter_ipv6.o	br_nf_pre_routing_finish_ipv6	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_IPV6 and CONFIG_BRIDGE_NETFILTER and CONFIG_BRIDGE	CONFIG_NETFILTER	no
+nf_ipv6_ops	net/ipv6/netfilter.o	net/ipv6/netfilter/nft_fib_ipv6.o	__nft_fib6_eval_type	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_NFT_FIB_IPV6 and CONFIG_NETFILTER and CONFIG_NET	CONFIG_NETFILTER	no
+__fib6_flush_trees	net/ipv6/ip6_fib.o	net/xfrm/xfrm_policy.o	xfrm_policy_insert	CONFIG_IPV6 and CONFIG_NET	CONFIG_XFRM	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/ipv4/ip_tunnel.o	ip_tunnel_init_net	CONFIG_INET	CONFIG_NET_IP_TUNNEL and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv4/sysctl_net_ipv4.o	proc_tcp_early_demux	CONFIG_INET	CONFIG_SYSCTL and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv4/sysctl_net_ipv4.o	proc_udp_early_demux	CONFIG_INET	CONFIG_SYSCTL and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv4/sysctl_net_ipv4.o	ipv4_sysctl_init_net	CONFIG_INET	CONFIG_SYSCTL and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv4/tcp_ipv4.o	tcp_sk_init	CONFIG_INET	CONFIG_INET	CONFIG_NET	no
+ipv6_stub	net/ipv6/af_inet6.o	net/mpls/af_mpls.o	mpls_nh_assign_dev	CONFIG_IPV6 and CONFIG_NET	CONFIG_MPLS_ROUTING and CONFIG_MPLS	CONFIG_NET	yes
+__fib6_flush_trees	net/ipv6/ip6_fib.o	net/ipv6/addrconf.o	__ipv6_ifa_notify	CONFIG_IPV6 and CONFIG_NET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+__fib6_flush_trees	net/ipv6/ip6_fib.o	net/ipv6/addrconf.o	add_addr	CONFIG_IPV6 and CONFIG_NET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+__fib6_flush_trees	net/ipv6/ip6_fib.o	net/ipv6/addrconf.o	addrconf_dad_completed	CONFIG_IPV6 and CONFIG_NET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+nfnl_ct_hook	net/netfilter/nf_conntrack_netlink.o	net/netfilter/nfnetlink_log.o	nfulnl_log_packet	CONFIG_NF_CT_NETLINK and CONFIG_NETFILTER	CONFIG_NETFILTER_NETLINK_LOG and CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nfnl_ct_hook	net/netfilter/nf_conntrack_netlink.o	net/netfilter/nfnetlink_queue.o	nfqnl_recv_verdict	CONFIG_NF_CT_NETLINK and CONFIG_NETFILTER	CONFIG_NETFILTER_NETLINK_QUEUE and CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nfnl_ct_hook	net/netfilter/nf_conntrack_netlink.o	net/netfilter/nfnetlink_queue.o	__nfqnl_enqueue_packet	CONFIG_NF_CT_NETLINK and CONFIG_NETFILTER	CONFIG_NETFILTER_NETLINK_QUEUE and CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nf_nat_sip_hooks	net/netfilter/nf_nat_sip.o	net/netfilter/nf_conntrack_sip.o	set_expected_rtp_rtcp	CONFIG_NF_NAT_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	no
+nf_nat_sip_hooks	net/netfilter/nf_nat_sip.o	net/netfilter/nf_conntrack_sip.o	process_sip_msg	CONFIG_NF_NAT_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	no
+nf_nat_sip_hooks	net/netfilter/nf_nat_sip.o	net/netfilter/nf_conntrack_sip.o	process_register_request	CONFIG_NF_NAT_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	no
+nf_nat_sip_hooks	net/netfilter/nf_nat_sip.o	net/netfilter/nf_conntrack_sip.o	sip_help_tcp	CONFIG_NF_NAT_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	no
+nf_nat_sip_hooks	net/netfilter/nf_nat_sip.o	net/netfilter/nf_conntrack_sip.o	process_sdp	CONFIG_NF_NAT_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SIP and CONFIG_NETFILTER	no
+init_net	net/ipv4/udp.o	net/appletalk/atalk_proc.o	atalk_proc_init	CONFIG_INET	CONFIG_PROC_FS and CONFIG_ATALK	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/appletalk/atalk_proc.o	atalk_proc_exit	CONFIG_INET	CONFIG_PROC_FS and CONFIG_ATALK	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/atm/proc.o	atm_proc_exit	CONFIG_INET	CONFIG_PROC_FS and CONFIG_ATM	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/atm/proc.o	atm_proc_init	CONFIG_INET	CONFIG_PROC_FS and CONFIG_ATM	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/ax25/af_ax25.o	init_module	CONFIG_INET	CONFIG_AX25	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/ax25/af_ax25.o	cleanup_module	CONFIG_INET	CONFIG_AX25	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/core/drop_monitor.o	send_dm_alert	CONFIG_INET	CONFIG_NET_DROP_MONITOR and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/core/neighbour.o	neigh_table_init	CONFIG_INET	CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/core/neighbour.o	neigh_table_clear	CONFIG_INET	CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/core/netprio_cgroup.o	cgrp_css_online	CONFIG_INET	CONFIG_CGROUP_NET_PRIO and CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/af_decnet.o	dn_bind	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/af_decnet.o	init_module	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_dev.o	dn_dev_seq_start	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_dev.o	dn_nl_dump_ifaddr	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_dev.o	dn_dev_bind_default	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_dev.o	dn_dev_init	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_dev.o	dn_dev_cleanup	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_neigh.o	dn_neigh_init	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_neigh.o	dn_neigh_cleanup	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_route.o	__dn_route_output_key	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_route.o	dn_route_init	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_route.o	dn_route_cleanup	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/hsr/hsr_netlink.o	hsr_nl_ringerror	CONFIG_INET	CONFIG_HSR	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/hsr/hsr_netlink.o	hsr_nl_nodedown	CONFIG_INET	CONFIG_HSR	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/ieee802154/netlink.o	ieee802154_nl_mcast	CONFIG_INET	CONFIG_IEEE802154	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/ipv6/addrconf.o	addrconf_init	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv6/exthdrs.o	ipv6_destopt_rcv	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv6/exthdrs.o	ipv6_parse_hopopts	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv6/route.o	ip6_route_init_special_entries	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/llc/llc_proc.o	llc_proc_exit	CONFIG_INET	CONFIG_PROC_FS and CONFIG_LLC2 and CONFIG_LLC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/llc/llc_proc.o	llc_proc_init	CONFIG_INET	CONFIG_PROC_FS and CONFIG_LLC2 and CONFIG_LLC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/netfilter/x_tables.o	xt_find_table_lock	CONFIG_INET	CONFIG_NETFILTER_XTABLES and CONFIG_NETFILTER	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/netrom/af_netrom.o	init_module	CONFIG_INET	CONFIG_NETROM	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/netrom/af_netrom.o	cleanup_module	CONFIG_INET	CONFIG_NETROM	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	se_io_cb	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_targets_found	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_target_lost	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_tm_activated	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_tm_deactivated	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_device_added	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_device_removed	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_llc_send_sdres	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_se_added	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_se_removed	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_se_transaction	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_se_connectivity	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_dep_link_up_event	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_dep_link_down_event	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/nfc/netlink.o	nfc_genl_fw_download_done	CONFIG_INET	CONFIG_NFC	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/phonet/pn_dev.o	phonet_device_exit	CONFIG_INET	CONFIG_PHONET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/phonet/pn_dev.o	phonet_device_init	CONFIG_INET	CONFIG_PHONET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/rose/af_rose.o	init_module	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/rose/af_rose.o	cleanup_module	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/rose/rose_route.o	rose_rt_ioctl	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/rxrpc/input.o	rxrpc_data_ready	CONFIG_INET	CONFIG_AF_RXRPC	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/rxrpc/peer_object.o	rxrpc_init_peer	CONFIG_INET	CONFIG_AF_RXRPC	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/wimax/op-msg.o	wimax_msg_send	CONFIG_INET	CONFIG_WIMAX	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/wimax/stack.o	wimax_gnl_re_state_change_send	CONFIG_INET	CONFIG_WIMAX	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/x25/x25_proc.o	x25_proc_init	CONFIG_INET	CONFIG_X25	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/x25/x25_proc.o	x25_proc_exit	CONFIG_INET	CONFIG_X25	CONFIG_NET	yes
+bpfilter_process_sockopt	net/bpfilter/bpfilter_kern.o	net/ipv4/bpfilter/sockopt.o	bpfilter_mbox_request	CONFIG_BPFILTER_UMH and CONFIG_BPFILTER	CONFIG_BPFILTER and CONFIG_INET	CONFIG_BPFILTER and CONFIG_INET	no
+set_h225_addr_hook	net/ipv4/netfilter/nf_nat_h323.o	net/netfilter/nf_conntrack_h323_main.o	ras_help	CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	no
+set_h225_addr_hook	net/ipv4/netfilter/nf_nat_h323.o	net/netfilter/nf_conntrack_h323_main.o	q931_help	CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	no
+nat_q931_hook	net/ipv4/netfilter/nf_nat_h323.o	net/netfilter/nf_conntrack_h323_main.o	ras_help	CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	no
+nf_nat_snmp_hook	net/ipv4/netfilter/nf_nat_snmp_basic_main.o	net/netfilter/nf_conntrack_snmp.o	snmp_conntrack_help	CONFIG_NF_NAT_SNMP_BASIC and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_SNMP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_SNMP and CONFIG_NETFILTER	no
+init_net	net/ipv4/tcp.o	net/core/netprio_cgroup.o	read_priomap	CONFIG_INET	CONFIG_CGROUP_NET_PRIO and CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_dev.o	dn_dev_devices_off	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_dev.o	dn_dev_devices_on	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_neigh.o	dn_to_neigh_output	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_nsp_in.o	dn_nsp_rx	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_route.o	NF_HOOK.constprop.35	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_route.o	dn_output	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/decnet/dn_route.o	dn_forward	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/ipv4/netfilter/arptable_filter.o	init_module	CONFIG_INET	CONFIG_IP_NF_ARPFILTER and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv4/netfilter/iptable_mangle.o	init_module	CONFIG_INET	CONFIG_IP_NF_MANGLE and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv4/netfilter/iptable_nat.o	init_module	CONFIG_INET	CONFIG_IP_NF_NAT and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv4/netfilter/iptable_security.o	init_module	CONFIG_INET	CONFIG_IP_NF_SECURITY and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv6/addrconf.o	addrconf_cleanup	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv6/netfilter/ip6table_mangle.o	init_module	CONFIG_INET	CONFIG_IP6_NF_MANGLE and CONFIG_NETFILTER and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv6/netfilter/ip6table_nat.o	init_module	CONFIG_INET	CONFIG_IP6_NF_NAT and CONFIG_NETFILTER and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/ipv6/netfilter/ip6table_security.o	init_module	CONFIG_INET	CONFIG_IP6_NF_SECURITY and CONFIG_NETFILTER and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/tcp.o	net/netlink/genetlink.o	genl_ctrl_event	CONFIG_INET	CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/netlink/genetlink.o	genl_register_family	CONFIG_INET	CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/netrom/nr_route.o	nr_dev_first	CONFIG_INET	CONFIG_NETROM	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/netrom/nr_route.o	nr_dev_get	CONFIG_INET	CONFIG_NETROM	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/rose/rose_route.o	rose_dev_first	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+init_net	net/ipv4/tcp.o	net/rose/rose_route.o	rose_dev_get	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/ipv4/ip_tunnel.o	ip_tunnel_init_net	CONFIG_INET	CONFIG_NET_IP_TUNNEL and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv4/sysctl_net_ipv4.o	proc_tcp_early_demux	CONFIG_INET	CONFIG_SYSCTL and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv4/sysctl_net_ipv4.o	proc_udp_early_demux	CONFIG_INET	CONFIG_SYSCTL and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv4/sysctl_net_ipv4.o	ipv4_sysctl_init_net	CONFIG_INET	CONFIG_SYSCTL and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv4/tcp_ipv4.o	tcp_sk_init	CONFIG_INET	CONFIG_INET	CONFIG_NET	no
+totalram_pages	mm/memblock.o	net/ipv4/tcp_metrics.o	tcp_net_metrics_init	CONFIG_HAVE_MEMBLOCK	CONFIG_INET	obj-y	no
+br_fdb_test_addr_hook	net/bridge/br.o	net/atm/lec.o	lec_atm_send	CONFIG_BRIDGE	CONFIG_ATM_LANE and CONFIG_ATM	CONFIG_NET	yes
+nf_ipv6_ops	net/ipv6/netfilter.o	net/netfilter/nf_conntrack_h323_main.o	callforward_do_filter	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nf_ipv6_ops	net/ipv6/netfilter.o	net/netfilter/utils.o	nf_checksum	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nf_ipv6_ops	net/ipv6/netfilter.o	net/netfilter/utils.o	nf_checksum_partial	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nf_ipv6_ops	net/ipv6/netfilter.o	net/netfilter/utils.o	nf_route	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nf_ipv6_ops	net/ipv6/netfilter.o	net/netfilter/utils.o	nf_reroute	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nf_ipv6_ops	net/ipv6/netfilter.o	net/netfilter/xt_addrtype.o	match_type6	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_NETFILTER_XT_MATCH_ADDRTYPE and CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nf_ipv6_ops	net/ipv6/netfilter.o	net/openvswitch/actions.o	ovs_fragment	CONFIG_NETFILTER and CONFIG_IPV6 and CONFIG_NET	CONFIG_OPENVSWITCH	CONFIG_NETFILTER	no
+nf_nat_hook	net/netfilter/nf_nat_core.o	net/xfrm/xfrm_policy.o	__xfrm_policy_check	CONFIG_NF_NAT and CONFIG_NETFILTER	CONFIG_XFRM	CONFIG_NETFILTER	no
+nf_nat_ftp_hook	net/netfilter/nf_nat_ftp.o	net/netfilter/nf_conntrack_ftp.o	help	CONFIG_NF_NAT_FTP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_FTP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_FTP and CONFIG_NETFILTER	no
+nf_br_ops	net/bridge/br_netfilter_hooks.o	net/bridge/br_device.o	br_dev_xmit	CONFIG_BRIDGE_NETFILTER and CONFIG_BRIDGE	CONFIG_BRIDGE	CONFIG_BRIDGE	no
+nf_nat_hook	net/netfilter/nf_nat_core.o	net/netfilter/nf_conntrack_core.o	nf_conntrack_update	CONFIG_NF_NAT and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK and CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nf_nat_hook	net/netfilter/nf_nat_core.o	net/netfilter/nf_conntrack_netlink.o	ctnetlink_parse_nat_setup	CONFIG_NF_NAT and CONFIG_NETFILTER	CONFIG_NF_CT_NETLINK and CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nfnl_ct_hook	net/netfilter/nf_conntrack_netlink.o	net/netfilter/nfnetlink_log.o	nfulnl_recv_config	CONFIG_NF_CT_NETLINK and CONFIG_NETFILTER	CONFIG_NETFILTER_NETLINK_LOG and CONFIG_NETFILTER	CONFIG_NETFILTER	no
+nfnl_ct_hook	net/netfilter/nf_conntrack_netlink.o	net/netfilter/nfnetlink_queue.o	nfqnl_recv_config	CONFIG_NF_CT_NETLINK and CONFIG_NETFILTER	CONFIG_NETFILTER_NETLINK_QUEUE and CONFIG_NETFILTER	CONFIG_NETFILTER	no
+init_net	net/ipv4/udp.o	net/core/netprio_cgroup.o	read_priomap	CONFIG_INET	CONFIG_CGROUP_NET_PRIO and CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_dev.o	dn_dev_devices_off	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_dev.o	dn_dev_devices_on	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_neigh.o	dn_to_neigh_output	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_nsp_in.o	dn_nsp_rx	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_route.o	NF_HOOK.constprop.35	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_route.o	dn_output	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/decnet/dn_route.o	dn_forward	CONFIG_INET	CONFIG_DECNET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/ipv4/netfilter/arptable_filter.o	init_module	CONFIG_INET	CONFIG_IP_NF_ARPFILTER and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv4/netfilter/iptable_mangle.o	init_module	CONFIG_INET	CONFIG_IP_NF_MANGLE and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv4/netfilter/iptable_nat.o	init_module	CONFIG_INET	CONFIG_IP_NF_NAT and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv4/netfilter/iptable_security.o	init_module	CONFIG_INET	CONFIG_IP_NF_SECURITY and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv6/addrconf.o	addrconf_cleanup	CONFIG_INET	CONFIG_IPV6 and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv6/netfilter/ip6table_mangle.o	init_module	CONFIG_INET	CONFIG_IP6_NF_MANGLE and CONFIG_NETFILTER and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv6/netfilter/ip6table_nat.o	init_module	CONFIG_INET	CONFIG_IP6_NF_NAT and CONFIG_NETFILTER and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/ipv6/netfilter/ip6table_security.o	init_module	CONFIG_INET	CONFIG_IP6_NF_SECURITY and CONFIG_NETFILTER and CONFIG_NET	CONFIG_NET	no
+init_net	net/ipv4/udp.o	net/netlink/genetlink.o	genl_ctrl_event	CONFIG_INET	CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/netlink/genetlink.o	genl_register_family	CONFIG_INET	CONFIG_NET	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/netrom/nr_route.o	nr_dev_first	CONFIG_INET	CONFIG_NETROM	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/netrom/nr_route.o	nr_dev_get	CONFIG_INET	CONFIG_NETROM	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/rose/rose_route.o	rose_dev_first	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+init_net	net/ipv4/udp.o	net/rose/rose_route.o	rose_dev_get	CONFIG_INET	CONFIG_ROSE	CONFIG_NET	yes
+br_should_route_hook	net/bridge/netfilter/ebtable_broute.o	net/bridge/br_input.o	br_handle_frame	CONFIG_BRIDGE_EBT_BROUTE and CONFIG_NETFILTER and CONFIG_BRIDGE	CONFIG_BRIDGE	CONFIG_BRIDGE	yes
+set_sig_addr_hook	net/ipv4/netfilter/nf_nat_h323.o	net/netfilter/nf_conntrack_h323_main.o	ras_help	CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	no
+set_ras_addr_hook	net/ipv4/netfilter/nf_nat_h323.o	net/netfilter/nf_conntrack_h323_main.o	ras_help	CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	no
+nat_rtp_rtcp_hook	net/ipv4/netfilter/nf_nat_h323.o	net/netfilter/nf_conntrack_h323_main.o	expect_rtp_rtcp	CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	no
+nat_t120_hook	net/ipv4/netfilter/nf_nat_h323.o	net/netfilter/nf_conntrack_h323_main.o	expect_t120	CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	no
+nat_h245_hook	net/ipv4/netfilter/nf_nat_h323.o	net/netfilter/nf_conntrack_h323_main.o	expect_h245	CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	no
+nat_callforwarding_hook	net/ipv4/netfilter/nf_nat_h323.o	net/netfilter/nf_conntrack_h323_main.o	q931_help	CONFIG_NF_NAT_H323 and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER	no
+nf_nat_pptp_hook_outbound	net/ipv4/netfilter/nf_nat_pptp.o	net/netfilter/nf_conntrack_pptp.o	conntrack_pptp_help	CONFIG_NF_NAT_PPTP and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER	no
+nf_nat_pptp_hook_inbound	net/ipv4/netfilter/nf_nat_pptp.o	net/netfilter/nf_conntrack_pptp.o	conntrack_pptp_help	CONFIG_NF_NAT_PPTP and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER	no
+nf_nat_pptp_hook_exp_gre	net/ipv4/netfilter/nf_nat_pptp.o	net/netfilter/nf_conntrack_pptp.o	exp_gre	CONFIG_NF_NAT_PPTP and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER	no
+nf_nat_pptp_hook_expectfn	net/ipv4/netfilter/nf_nat_pptp.o	net/netfilter/nf_conntrack_pptp.o	pptp_expectfn	CONFIG_NF_NAT_PPTP and CONFIG_NETFILTER and CONFIG_INET	CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_PPTP and CONFIG_NETFILTER	no
+nf_nat_amanda_hook	net/netfilter/nf_nat_amanda.o	net/netfilter/nf_conntrack_amanda.o	amanda_help	CONFIG_NF_NAT_AMANDA and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_AMANDA and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_AMANDA and CONFIG_NETFILTER	no
+nf_nat_irc_hook	net/netfilter/nf_nat_irc.o	net/netfilter/nf_conntrack_irc.o	help	CONFIG_NF_NAT_IRC and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_IRC and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_IRC and CONFIG_NETFILTER	no
+nf_nat_tftp_hook	net/netfilter/nf_nat_tftp.o	net/netfilter/nf_conntrack_tftp.o	tftp_help	CONFIG_NF_NAT_TFTP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_TFTP and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_TFTP and CONFIG_NETFILTER	no
+nf_ct_timeout_find_get_hook	net/netfilter/nfnetlink_cttimeout.o	net/netfilter/xt_CT.o	xt_ct_tg_check	CONFIG_NF_CT_NETLINK_TIMEOUT and CONFIG_NETFILTER	CONFIG_NETFILTER_XT_TARGET_CT and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_TIMEOUT and CONFIG_NF_CONNTRACK and CONFIG_NETFILTER	no
+nf_ct_timeout_put_hook	net/netfilter/nfnetlink_cttimeout.o	net/netfilter/xt_CT.o	xt_ct_tg_destroy.isra.9	CONFIG_NF_CT_NETLINK_TIMEOUT and CONFIG_NETFILTER	CONFIG_NETFILTER_XT_TARGET_CT and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_TIMEOUT and CONFIG_NF_CONNTRACK and CONFIG_NETFILTER	no
+nf_ct_timeout_put_hook	net/netfilter/nfnetlink_cttimeout.o	net/netfilter/xt_CT.o	xt_ct_tg_check	CONFIG_NF_CT_NETLINK_TIMEOUT and CONFIG_NETFILTER	CONFIG_NETFILTER_XT_TARGET_CT and CONFIG_NETFILTER	CONFIG_NF_CONNTRACK_TIMEOUT and CONFIG_NF_CONNTRACK and CONFIG_NETFILTER	no

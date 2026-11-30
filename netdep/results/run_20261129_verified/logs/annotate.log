@@ -1,0 +1,2 @@
+rows: 758 {'NOT_AUDITED': 23, 'NOT_A_BUG': 733, 'GENUINE_UNGUARDED_READER': 2}
+symbols with no verdict: {'ipv6_stub': 6, 'ipv6_bpf_stub': 1, '__fib6_flush_trees': 4, 'node_states': 8, 'netlabel_mgmt_protocount': 2, 'iptun_encaps': 2}

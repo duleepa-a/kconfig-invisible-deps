@@ -1,0 +1,140 @@
+VERIFIED PIPELINE RUN - 29 NOVEMBER 2026
+
+Outcome
+-------
+Fresh extraction and all three current matching scopes completed successfully.
+There are 758 candidate function-pair rows across 50 distinct symbols. These
+are structural candidates, not 758 confirmed bugs.
+
+Scope                  Candidate rows   Symbols   F5 site pairs   F9 exposed sites
+net/, boot writers               244        34             923                  2
+net/, lazy writers               488        44           1,405                 12
+fs/, boot writers                 26         3              85                  0
+
+Current matching collapses access sites into function pairs. The old pipeline
+emitted site pairs, so a direct row-count reduction is not an accuracy measure.
+
+Inputs and scope
+----------------
+Kernel: Ubuntu cosmic commit 66e4c0b796962bc81764f5b7d1425866117dd2f7.
+Resolved .config SHA-256:
+dbbaf4cff8ee83fa24c84c969c78841c392573eb5f3d24405629de61a1e368f0
+Compiler: gcc 7.5.0; Python: 3.6.9; Kconfiglib: 14.1.0.
+Existing /work/cz objects reused; no kernel rebuild or QEMU replay performed.
+Kernel C/header files have no tracked diff from the pinned commit. Makefiles
+retain the preparation edits; their diff statistics are in logs/kernel_diff.log.
+Object counts before exclusions: net 1,423; kernel 259; mm 88; lib 197; fs 1,218.
+Composite exclusions: 97 for net/kernel/mm/lib, 159 with fs.
+Default extraction/matching flags; no full DWARF-field extraction, opt-in
+indirect matching, field-sensitive matching, or preprocessor guard matching.
+F9 uses the historical composed nginx option list, not the resolved build
+.config and not a newly composed/resolved debloated configuration.
+
+Extraction
+----------
+Population              Objects   Definitions    Old refs    New refs
+net/kernel/mm/lib         1,870        39,624     207,254     242,504
+with fs                   3,026        67,257     386,851     447,818
+
+Both runs reported zero unclassified instructions (previously 14 and 78).
+This is not proof of classifier accuracy. The current extractor also reports
+48,465 / 97,464 unresolved section-relative relocations dropped. Access-class
+counts, including newly resolved references and indirect-call classification,
+are recorded in comparison/summary.json.
+
+Verification
+------------
+PASS: extractor's 49 labeled instruction cases and supporting assertions.
+PASS: matcher regression tests.
+PASS: all 14 gcc-generated ELF regression expectations, including struct fields
+      and static data relocations; zero unclassified instructions in the fixture.
+
+One test-harness defect was fixed: its EXPECT parser matched an inline syntax
+example in a block comment. Anchoring it to actual // EXPECT lines removed
+the false failure; no extractor or matcher behavior was changed for this run.
+
+All logged pipeline commands, including Kconfig assignment checks, returned 0.
+manifest.json records exact arguments, timestamps, durations, inputs, and tool
+hashes. inputs/object_hashes.tsv records every retained object's hash.
+tools/ contains the exact scripts run, including the corrected test harness.
+
+Historical comparison
+---------------------
+Variant                                  boot rows   lazy rows   fs rows
+Archived September output                    1,723       2,608       126
+Current --legacy on archived extraction       1,739       2,610       126
+Current --legacy on fresh extraction          1,075       6,737        96
+Current default on fresh extraction             244         488        26
+
+The legacy flag does not revert the extractor or Makefile-condition resolver.
+The fs output on archived extraction matches all original columns after source
+path normalization (row order ignored). Boot/lazy do not match exactly.
+
+On the archived extraction, the newer resolver adds previously missed gates:
+  - IPv6 objects now include CONFIG_IPV6 as well as CONFIG_NET.
+  - H.323 objects include CONFIG_NF_CONNTRACK_H323 and CONFIG_NETFILTER.
+  - Bridge IPv6 filtering includes CONFIG_IPV6, CONFIG_BRIDGE_NETFILTER and
+    CONFIG_BRIDGE, rather than only CONFIG_BRIDGE.
+  - bpfilter writer conditions include CONFIG_BPFILTER_UMH.
+The added boot candidate symbols are ipv6_stub, ipv6_bpf_stub, and
+__fib6_flush_trees (16 added site rows); lazy adds netlabel_mgmt_protocount
+(2 site rows). Existing site keys are retained; conditions/exposure flags change.
+Historical F9 exposed counts of 17/27/0 become 2/12/0 with the newer resolver.
+Therefore the earlier claim that --legacy alone reproduces September is false.
+
+Manual labels and follow-up
+---------------------------
+The historical annotation join labels 733 rows NOT_A_BUG and two rows
+GENUINE_UNGUARDED_READER. These labels were not re-audited in this run, and some
+are based on family resemblance. They must not be treated as fresh validation.
+Both positive rows refer to the same known nf_ipv6_ops reader:
+br_nf_pre_routing_finish_ipv6. One pairs it with ipv6_netfilter_init (score 6),
+the other with ipv6_netfilter_fini (score 2); the latter is a teardown writer.
+This is one known reader, not two newly discovered bugs.
+
+There are 23 rows without a manual verdict, across six symbols:
+  ipv6_stub                  6
+  ipv6_bpf_stub               1
+  __fib6_flush_trees          4
+  node_states                8
+  netlabel_mgmt_protocount    2
+  iptun_encaps               2
+See unaudited.csv for the review queue. This means no matching historical
+verdict exists; it does not mean every symbol was unknown to earlier work.
+
+The 14 exposed function-pair rows concern crc32c_csum_stub, nf_nat_hook,
+arp_tbl, nf_ct_hook, and ip_ct_attach. None carries a historical positive label.
+The VXLAN reader is outside this run's scope: drivers/ was not extracted.
+
+Kconfig assignment attempts
+---------------------------
+Scope        Assignment found   Assignment not found
+boot                      142                    102
+lazy                      232                    256
+fs                          3                     23
+
+The saved kconfig_attempts.tsv files retain the tool's raw yes/no wording.
+Its method tries one assignment strategy and reads resolved Kconfig values.
+A no result is not an UNSAT proof; a yes result does not validate linking,
+module loading, path reachability, or safety. Treat these as triage evidence.
+
+Artifacts and reproduction
+--------------------------
+readable.csv: tool-generated candidate presentation.
+current/{boot,lazy,fs}/candidates.tsv: complete evidence columns.
+distinct_variables.csv: 50-symbol summary.
+annotated.csv and by_symbol.csv: historical labels joined to current rows.
+comparison/counts.csv and summary.json: all four variants and extraction counts.
+raw/: fresh extraction; archived_raw/: decompressed September extraction.
+logs/: test, extraction, matching, scoring, and Kconfig command output.
+manifest.json and hashes.sha256: provenance and original run checksums.
+verification.json: export checksum and table-invariant verification.
+
+Run inside the reference container, choosing a new output directory:
+python3 /Cozart/research/netdep/verify_pipeline.py --root /work/cz --out /work/run_new_verification
+
+The portable export omits temporary globals.tsv/xref.tsv symlinks in matching
+directories because Windows could not create them. Their data remain in raw/
+and archived_raw/. The original run checksum manifest covers regular files,
+not those links. To manually rerun a matcher, copy/link the appropriate raw
+tables into a new output directory, or use verify_pipeline.py.

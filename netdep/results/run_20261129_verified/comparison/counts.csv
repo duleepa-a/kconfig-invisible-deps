@@ -1,0 +1,13 @@
+scope,variant,candidate_rows,distinct_symbols,F5_site_pairs,F9_exposed_site_pairs
+boot,archived,1723,31,1723,17
+boot,current,244,34,923,2
+boot,legacy_fresh,1075,42,1075,2
+boot,legacy_archived,1739,34,1739,2
+lazy,archived,2608,41,2608,27
+lazy,current,488,44,1405,12
+lazy,legacy_fresh,6737,58,6737,12
+lazy,legacy_archived,2610,42,2610,12
+fs,archived,126,4,126,0
+fs,current,26,3,85,0
+fs,legacy_fresh,96,6,96,0
+fs,legacy_archived,126,4,126,0

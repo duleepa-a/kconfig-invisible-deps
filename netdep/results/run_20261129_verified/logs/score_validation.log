@@ -1,0 +1,15 @@
+audited rows: 735 (2 genuine); skipped (unaudited or uncertain): 23
+base rate: 0.003
+
+feature                      with: n / genuine / prec without: n / genuine / prec
+sole_writer                       30 /    0 /  0.00     705 /    2 /  0.00
+risky_section                     37 /    0 /  0.00     698 /    2 /  0.00
+unguarded                        487 /    2 /  0.00     248 /    0 /  0.00
+cozart_exposed                    14 /    0 /  0.00     721 /    2 /  0.00
+pointer_sized                    137 /    2 /  0.01     598 /    0 /  0.00
+addr_taken                       571 /    0 /  0.00     164 /    2 /  0.01
+exposed_if_module_unloaded         0 /    - /     -     735 /    2 /  0.00
+
+score rank of genuine rows (1 = highest score, 735 audited rows):
+  #73   score=6   nf_ipv6_ops  reader=br_nf_pre_routing_finish_ipv6
+  #545  score=2   nf_ipv6_ops  reader=br_nf_pre_routing_finish_ipv6

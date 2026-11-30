@@ -1,0 +1,10 @@
+class                      tp  fp  fn  precision  recall
+ADDR                        4   0   0      1.00    1.00
+CALL                        2   0   0      1.00    1.00
+INDIRECT_CALL_READ          3   0   0      1.00    1.00
+LOAD                       14   0   0      1.00    1.00
+RMW                        18   0   0      1.00    1.00
+STORE                       7   0   0      1.00    1.00
+UNKNOWN                     1   0   0      1.00    1.00
+
+all self-tests passed (49 labeled instructions)
