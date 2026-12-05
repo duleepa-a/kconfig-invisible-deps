@@ -3,3 +3,4 @@
 
 # Frozen evidence includes checksums over exact bytes, including CSV line endings.
 netdep/results/run_20261129_verified/** -text
+netdep/results/audit_20261205/** -text

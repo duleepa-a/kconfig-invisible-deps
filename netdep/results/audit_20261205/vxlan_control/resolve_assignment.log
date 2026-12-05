@@ -1,0 +1,4 @@
+scripts/kconfig/conf  --olddefconfig Kconfig
+#
+# configuration written to /work/vxlan_control_20261206/assignment.config
+#

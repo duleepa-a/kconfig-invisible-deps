@@ -97,3 +97,12 @@ Verified in the Linux container on 29 November 2026; logs and frozen tools are i
   attempts, not SAT/UNSAT proofs.
 * Still not done in this verification: a new kernel build, QEMU replay, full-population `--dwarf-fields`,
   opt-in field/indirect/ifdef matching, a fresh manual audit, or exhaustive Kconfig solving.
+
+December follow-up (`results/audit_20261205/`, completed 6 December): individually audited the
+23 previously unlabeled rows (15 readers), recording 20 NOT_A_BUG and three UNCERTAIN decisions.
+Other historical labels were not re-audited. A new single-object VXLAN extraction finds the known
+`route_shortcircuit` reader; a separate `olddefconfig` assignment preserves `VXLAN=y, IPV6=m`.
+No new VM reproduction was performed. Four audit-derived compiler cases pass and demonstrate
+that an outer-pointer guard hint cannot distinguish a safe callback from an unchecked NULL member.
+In the cosmic tree the `ipv6_stub` outer pointer has an initialized fallback, but `nd_tbl` is omitted:
+an initialized `.data` pointer is therefore not itself evidence that every reader is safe.

@@ -1,0 +1,5 @@
+﻿audit_guarded: global guard hint=True (expected True)
+audit_unguarded: global guard hint=False (expected False)
+audit_outer_only: global guard hint=True (expected True)
+audit_both_levels: global guard hint=True (expected True)
+PASS: initialized outer pointer and a guard hint do not establish member safety

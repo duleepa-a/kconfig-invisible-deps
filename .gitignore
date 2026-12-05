@@ -3,3 +3,7 @@ __pycache__/
 
 # Portable exports duplicate the versioned, unpacked experiment bundles.
 /netdep/results/run_*.tar.gz
+
+# Temporary concatenations of an already-versioned baseline and driver tables.
+/netdep/results/audit_*/vxlan_control/match/globals.tsv
+/netdep/results/audit_*/vxlan_control/match/xref.tsv

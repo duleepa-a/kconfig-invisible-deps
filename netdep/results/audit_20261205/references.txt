@@ -1,0 +1,124 @@
+drivers/net/vxlan.c:1344:		ret = ipv6_stub->ipv6_sock_mc_join(sk, ifindex,
+drivers/net/vxlan.c:1378:		ret = ipv6_stub->ipv6_sock_mc_drop(sk, ifindex,
+drivers/net/vxlan.c:1839:	n = neigh_lookup(ipv6_stub->nd_tbl, &msg->target, dev);
+drivers/net/vxlan.c:1921:		n = neigh_lookup(ipv6_stub->nd_tbl, &pip6->daddr, dev);
+drivers/net/vxlan.c:2139:	err = ipv6_stub->ipv6_dst_lookup(vxlan->net,
+include/linux/cpuset.h:194:#define cpuset_current_mems_allowed (node_states[N_MEMORY])
+include/linux/nodemask.h:391:enum node_states {
+include/linux/nodemask.h:410:extern nodemask_t node_states[NR_NODE_STATES];
+include/linux/nodemask.h:413:static inline int node_state(int node, enum node_states state)
+include/linux/nodemask.h:415:	return node_isset(node, node_states[state]);
+include/linux/nodemask.h:418:static inline void node_set_state(int node, enum node_states state)
+include/linux/nodemask.h:420:	__node_set(node, &node_states[state]);
+include/linux/nodemask.h:423:static inline void node_clear_state(int node, enum node_states state)
+include/linux/nodemask.h:425:	__node_clear(node, &node_states[state]);
+include/linux/nodemask.h:428:static inline int num_node_state(enum node_states state)
+include/linux/nodemask.h:430:	return nodes_weight(node_states[state]);
+include/linux/nodemask.h:434:	for_each_node_mask((__node), node_states[__state])
+include/linux/nodemask.h:436:#define first_online_node	first_node(node_states[N_ONLINE])
+include/linux/nodemask.h:437:#define first_memory_node	first_node(node_states[N_MEMORY])
+include/linux/nodemask.h:440:	return next_node(nid, node_states[N_ONLINE]);
+include/linux/nodemask.h:444:	return next_node(nid, node_states[N_MEMORY]);
+include/linux/nodemask.h:464:static inline int node_state(int node, enum node_states state)
+include/linux/nodemask.h:469:static inline void node_set_state(int node, enum node_states state)
+include/linux/nodemask.h:473:static inline void node_clear_state(int node, enum node_states state)
+include/linux/nodemask.h:477:static inline int num_node_state(enum node_states state)
+include/linux/nodemask.h:505:#define node_online_map 	node_states[N_ONLINE]
+include/linux/nodemask.h:506:#define node_possible_map 	node_states[N_POSSIBLE]
+include/net/addrconf.h:232:struct ipv6_stub {
+include/net/addrconf.h:261:extern const struct ipv6_stub *ipv6_stub __read_mostly;
+include/net/addrconf.h:263:/* A stub used by bpf helpers. Similarly ugly as ipv6_stub */
+include/net/addrconf.h:264:struct ipv6_bpf_stub {
+include/net/addrconf.h:268:extern const struct ipv6_bpf_stub *ipv6_bpf_stub __read_mostly;
+include/net/ip_tunnels.h:347:		iptun_encaps[MAX_IPTUN_ENCAP_OPS];
+include/net/ip_tunnels.h:369:	ops = rcu_dereference(iptun_encaps[e->type]);
+include/net/ip_tunnels.h:390:	ops = rcu_dereference(iptun_encaps[t->encap.type]);
+include/net/net_namespace.h:410:extern void (*__fib6_flush_trees)(struct net *net);
+include/net/net_namespace.h:413:	if (__fib6_flush_trees)
+include/net/net_namespace.h:414:		__fib6_flush_trees(net);
+include/net/udp_tunnel.h:170:		ipv6_stub->udpv6_encap_enable();
+mm/hugetlb.c:1821:		if (!free_pool_huge_page(h, &node_states[N_MEMORY], 1))
+mm/hugetlb.c:2101:	for_each_node_mask_to_alloc(h, nr_nodes, node, &node_states[N_MEMORY]) {
+mm/hugetlb.c:2179:					 &node_states[N_MEMORY]))
+mm/hugetlb.c:2425:			nodes_allowed = &node_states[N_MEMORY];
+mm/hugetlb.c:2435:		nodes_allowed = &node_states[N_MEMORY];
+mm/hugetlb.c:2439:	if (nodes_allowed != &node_states[N_MEMORY])
+mm/memcontrol.c:1261:	memcg->scan_nodes = node_states[N_MEMORY];
+mm/memcontrol.c:1263:	for_each_node_mask(nid, node_states[N_MEMORY]) {
+mm/memory-failure.c:1614:	return new_page_nodemask(p, nid, &node_states[N_MEMORY]);
+mm/memory_hotplug.c:688:/* check which state of node_states will be changed when online memory */
+mm/memory_hotplug.c:689:static void node_states_check_changes_online(unsigned long nr_pages,
+mm/memory_hotplug.c:696:	 * If we have HIGHMEM or movable node, node_states[N_NORMAL_MEMORY]
+mm/memory_hotplug.c:701:	 * node_states[N_NORMAL_MEMORY] contains nodes which have zones of
+mm/memory_hotplug.c:710:	 * need to set the node to node_states[N_NORMAL_MEMORY] after
+mm/memory_hotplug.c:720:	 * If we have movable node, node_states[N_HIGH_MEMORY]
+mm/memory_hotplug.c:724:	 * If we don't have movable node, node_states[N_NORMAL_MEMORY]
+mm/memory_hotplug.c:742:	 * set the node to node_states[N_MEMORY] after the memory
+mm/memory_hotplug.c:751:static void node_states_set_node(int node, struct memory_notify *arg)
+mm/memory_hotplug.c:922:	node_states_check_changes_online(nr_pages, zone, &arg);
+mm/memory_hotplug.c:954:		node_states_set_node(nid, &arg);
+mm/memory_hotplug.c:1373:	nodemask_t nmask = node_states[N_MEMORY];
+mm/memory_hotplug.c:1524:/* check which state of node_states will be changed when offline memory */
+mm/memory_hotplug.c:1525:static void node_states_check_changes_offline(unsigned long nr_pages,
+mm/memory_hotplug.c:1533:	 * If we have HIGHMEM or movable node, node_states[N_NORMAL_MEMORY]
+mm/memory_hotplug.c:1538:	 * node_states[N_NORMAL_MEMORY] contains nodes which have zones of
+mm/memory_hotplug.c:1545:	 * check whether node_states[N_NORMAL_MEMORY] will be changed.
+mm/memory_hotplug.c:1549:	 * need to clear the node from node_states[N_NORMAL_MEMORY].
+mm/memory_hotplug.c:1560:	 * If we have movable node, node_states[N_HIGH_MEMORY]
+mm/memory_hotplug.c:1564:	 * If we don't have movable node, node_states[N_NORMAL_MEMORY]
+mm/memory_hotplug.c:1583:	 * node_states[N_HIGH_MEMORY] contains nodes which have 0...ZONE_MOVABLE
+mm/memory_hotplug.c:1588:	 * check whether node_states[N_HIGH_MEMORY] will be changed
+mm/memory_hotplug.c:1591:	 * node_states[N_HIGH_MEMORY].
+mm/memory_hotplug.c:1601:static void node_states_clear_node(int node, struct memory_notify *arg)
+mm/memory_hotplug.c:1648:	node_states_check_changes_offline(nr_pages, zone, &arg);
+mm/memory_hotplug.c:1705:	node_states_clear_node(node, &arg);
+mm/mempolicy.c:213:		  cpuset_current_mems_allowed, node_states[N_MEMORY]);
+mm/mempolicy.c:1430:	nodes_and(*new, *new, node_states[N_MEMORY]);
+mm/mempolicy.c:1694:	 * policy->v.nodes is intersect with node_states[N_MEMORY].
+mm/mempolicy.c:1698:	if (!nodes_intersects(policy->v.nodes, node_states[N_HIGH_MEMORY]))
+mm/mempolicy.c:2741:		if (!nodes_subset(nodes, node_states[N_MEMORY]))
+mm/mempolicy.c:2775:			nodes = node_states[N_MEMORY];
+mm/oom_kill.c:285:	    !nodes_subset(node_states[N_MEMORY], *oc->nodemask)) {
+mm/page_alloc.c:111:nodemask_t node_states[NR_NODE_STATES] __read_mostly = {
+mm/page_alloc.c:123:EXPORT_SYMBOL(node_states);
+mm/page_alloc.c:6553:	nodemask_t saved_node_state = node_states[N_MEMORY];
+mm/page_alloc.c:6555:	int usable_nodes = nodes_weight(node_states[N_MEMORY]);
+mm/page_alloc.c:6751:	node_states[N_MEMORY] = saved_node_state;
+mm/page_isolation.c:314:	return new_page_nodemask(page, numa_node_id(), &node_states[N_MEMORY]);
+net/bridge/br_arp_nd_proxy.c:436:	n = neigh_lookup(ipv6_stub->nd_tbl, &msg->target, vlandev);
+net/core/filter.c:4080:const struct ipv6_bpf_stub *ipv6_bpf_stub __read_mostly;
+net/core/filter.c:4081:EXPORT_SYMBOL_GPL(ipv6_bpf_stub);
+net/core/filter.c:4106:		/* ipv6_bpf_stub cannot be NULL, since it's called from
+net/core/filter.c:4109:		return ipv6_bpf_stub->inet6_bind(sk, addr, addr_len, true, false);
+net/core/filter.c:4341:		tb = ipv6_stub->fib6_get_table(net, tbid);
+net/core/filter.c:4345:		f6i = ipv6_stub->fib6_table_lookup(net, tb, oif, &fl6, strict);
+net/core/filter.c:4352:		f6i = ipv6_stub->fib6_lookup(net, oif, &fl6, strict);
+net/core/filter.c:4375:		f6i = ipv6_stub->fib6_multipath_select(net, f6i, &fl6,
+net/core/filter.c:4380:		mtu = ipv6_stub->ip6_mtu_from_fib6(f6i, dst, src);
+net/core/filter.c:4398:	neigh = ___neigh_lookup_noref(ipv6_stub->nd_tbl, neigh_key_eq128,
+net/ipv4/ip_tunnel.c:456:			&iptun_encaps[num],
+net/ipv4/ip_tunnel.c:470:		       &iptun_encaps[num],
+net/ipv4/ip_tunnel_core.c:52:		iptun_encaps[MAX_IPTUN_ENCAP_OPS] __read_mostly;
+net/ipv4/ip_tunnel_core.c:53:EXPORT_SYMBOL(iptun_encaps);
+net/ipv6/addrconf_core.c:15:void (*__fib6_flush_trees)(struct net *);
+net/ipv6/addrconf_core.c:16:EXPORT_SYMBOL(__fib6_flush_trees);
+net/ipv6/addrconf_core.c:171:const struct ipv6_stub *ipv6_stub __read_mostly = &(struct ipv6_stub) {
+net/ipv6/addrconf_core.c:179:EXPORT_SYMBOL_GPL(ipv6_stub);
+net/ipv6/af_inet6.c:889:static const struct ipv6_stub ipv6_stub_impl = {
+net/ipv6/af_inet6.c:903:static const struct ipv6_bpf_stub ipv6_bpf_stub_impl = {
+net/ipv6/af_inet6.c:1062:	ipv6_stub = &ipv6_stub_impl;
+net/ipv6/af_inet6.c:1063:	ipv6_bpf_stub = &ipv6_bpf_stub_impl;
+net/ipv6/ip6_fib.c:2237:	__fib6_flush_trees = fib6_flush_trees;
+net/mpls/af_mpls.c:623:	if (!ipv6_stub)
+net/mpls/af_mpls.c:628:	err = ipv6_stub->ipv6_dst_lookup(net, NULL, &dst, &fl6);
+net/netlabel/netlabel_calipso.c:129:		atomic_inc(&netlabel_mgmt_protocount);
+net/netlabel/netlabel_calipso.c:312:			atomic_dec(&netlabel_mgmt_protocount);
+net/netlabel/netlabel_cipso_v4.c:436:		atomic_inc(&netlabel_mgmt_protocount);
+net/netlabel/netlabel_cipso_v4.c:723:			atomic_dec(&netlabel_mgmt_protocount);
+net/netlabel/netlabel_kapi.c:964:	return (atomic_read(&netlabel_mgmt_protocount) > 0);
+net/netlabel/netlabel_mgmt.c:53:atomic_t netlabel_mgmt_protocount = ATOMIC_INIT(0);
+net/netlabel/netlabel_mgmt.h:237:extern atomic_t netlabel_mgmt_protocount;
+net/netlabel/netlabel_unlabeled.c:449:		atomic_inc(&netlabel_mgmt_protocount);
+net/netlabel/netlabel_unlabeled.c:688:		atomic_dec(&netlabel_mgmt_protocount);
+net/tipc/udp_media.c:193:		err = ipv6_stub->ipv6_dst_lookup(net, ub->ubsock->sk, &ndst,
+net/tipc/udp_media.c:395:		err = ipv6_stub->ipv6_sock_mc_join(sk, ub->ifindex,

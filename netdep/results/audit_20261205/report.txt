@@ -1,0 +1,145 @@
+READER AUDIT AND VXLAN DETECTOR CONTROL
+Started 5 December 2026; completed 6 December 2026 (Asia/Colombo)
+
+Result
+------
+The 23 previously unlabeled November candidate rows have been reviewed at the
+reader level: 20 NOT_A_BUG and 3 UNCERTAIN. There are 15 distinct readers across
+six symbols. No new runtime crash or newly discovered vulnerability is claimed.
+
+The November candidate and annotation files remain unchanged. Updating the
+manual-verdict input and rejoining it produces 758 annotated rows:
+  753 NOT_A_BUG, 3 UNCERTAIN, 2 historical GENUINE_UNGUARDED_READER rows.
+The latter two refer to one known nf_ipv6_ops reader, not two new bugs.
+Only the original 23-row review queue was newly audited; the other historical
+verdicts retain their original evidence limitations, including family inference.
+
+Decisions
+---------
+Symbol                      Rows   NOT_A_BUG   UNCERTAIN
+ipv6_stub                      6           4           2
+ipv6_bpf_stub                  1           0           1
+__fib6_flush_trees             4           4           0
+node_states                    8           8           0
+netlabel_mgmt_protocount        2           2           0
+iptun_encaps                   2           2           0
+
+reader_audit.json contains the authored per-reader reasoning and exact source
+citations. audited_rows.csv expands those decisions to the 23 writer/reader
+pairs. NOT_A_BUG means the audited absence-of-writer scenario is defended;
+it is not a proof against races, arbitrary corruption, or every kernel bug.
+
+Defenses directly checked
+-------------------------
+- bpf_ipv6_fib_lookup checks failures from initialized fallback lookup methods
+  before reaching the later nd_tbl use. A default table must be checked member
+  by member; simply observing that its outer pointer is non-NULL is insufficient.
+- setup_udp_tunnel_sock only invokes the IPv6 hook for a PF_INET6 socket.
+  Provider absence or early administrative disable prevents creating that socket.
+  Races during provider initialization are outside this audit's verdict.
+- tipc_udp_xmit and the MPLS reader check the error-returning default lookup.
+- All four __fib6_flush_trees readers use the NULL-checking inline wrapper;
+  three are additionally in the same IPv6 composite as the writer.
+- ovs_flow_alloc queries online state to choose a preferred allocation node or
+  NUMA_NO_NODE and checks allocation failure. pktgen_if_write reads N_POSSIBLE,
+  a different array element from the selected hotplug updates. Both states have
+  static initializers independent of the optional hotplug writers.
+- netlabel_mgmt_protocount starts at zero and represents configured protocols;
+  removing CALIPSO updates does not remove its initialization.
+- sit_tunnel_xmit uses a checked registration-table lookup and checked callback;
+  the absent registration returns an error which its caller handles.
+
+Three unresolved readers
+------------------------
+1. ipv6_stub / br_do_suppress_nd
+   The fallback table omits nd_tbl, and the reader passes that field to
+   neigh_lookup. Compile-time and module dependencies constrain provider absence,
+   but ipv6.disable=1 exits before installation of the real table. A complete
+   caller/packet trace or controlled runtime experiment is still required.
+
+2. ipv6_bpf_stub / bpf_bind
+   The comment assumes an IPv6 connect hook, but the helper is exposed to both
+   IPv4 and IPv6 connect attachments. It chooses its branch using a supplied
+   sockaddr family, not the socket's family. The zero-initialized stub is not
+   checked. An IPv4 attachment supplying AF_INET6 needs verifier and runtime
+   validation; the comment is not accepted as proof that this cannot occur.
+
+3. ipv6_stub / tipc_udp_enable
+   Inlined enable_mcast chooses IPv6 handling from the remote address family;
+   socket creation uses the local family. No equality check occurs in the
+   inspected parser/enable path. The default table omits ipv6_sock_mc_join.
+   Same-family IPv6 socket creation is a prerequisite, but mixed IPv4-local /
+   IPv6-remote behavior and module dependencies still need end-to-end checking.
+
+Source evidence
+---------------
+The source/ snapshot contains 47 files from Ubuntu cosmic commit
+66e4c0b796962bc81764f5b7d1425866117dd2f7. source_manifest.json records per-file
+SHA-256 hashes and the source root. references.txt records symbol search hits.
+Each cited file and line was checked against this snapshot by apply_reader_audit.py.
+Decisions apply to the named reader functions; no symbol-wide verdicts were added.
+
+VXLAN positive control
+----------------------
+The existing reference kernel configuration was used to compile only
+drivers/net/vxlan.o. That object was extracted in isolation and its tables were
+joined with the frozen November net/kernel/mm/lib tables. Matching was restricted
+to readers in drivers/net/vxlan.o, with boot-time writers.
+
+The object contains 77 definitions and 481 reference sites, zero unclassified
+instructions, and 65 dropped unresolved section-relative relocations.
+The detector finds five ipv6_stub readers: vxlan6_get_route, vxlan_open,
+vxlan_stop, route_shortcircuit, and vxlan_xmit. The regression assertion requires
+route_shortcircuit specifically; other reader hits alone do not count as success.
+Its writer is inet6_init; score=8; guard evidence=none; Cozart exposure=False.
+
+A separate configuration passed make olddefconfig and resolved to:
+  CONFIG_IPV6=m
+  CONFIG_VXLAN=y
+  CONFIG_NET_UDP_TUNNEL=y
+The base .config SHA-256 is unchanged before/after. The object was compiled
+under the reference base config, not this separate assignment. This is detector
+coverage plus Kconfig acceptance, not a new witness build/link or runtime test.
+
+The previously saved crash witness uses vanilla Linux 4.18.20, whereas this
+control uses Ubuntu cosmic. In cosmic, ipv6_stub has a non-NULL fallback object
+whose nd_tbl member is NULL. That differs from the old witness report's NULL
+outer pointer. The unchecked source operation is present in both, but the new
+cosmic state has not been booted here and the old log must not be relabeled.
+
+Guard regression cases
+----------------------
+tests/audit_guard_cases.c and tests/test_audit_guards.py compile four examples:
+  checked global callback; unchecked global callback; checked outer pointer
+  with unchecked NULL member; checks of both outer pointer and callback.
+All expected extractor guard hints pass (guard_tests.log). Both outer-only and
+fully checked cases receive a global guard hint. This explicitly captures the
+heuristic's limitation and supplies cases for future member-sensitive/CFG work.
+No Stage 3 safety classifier was implemented in this audit.
+
+Reproduction
+------------
+From the research repository, apply the authored decisions using the original
+review queue and original verdict snapshot (not an already-extended verdict file):
+python -B netdep/apply_reader_audit.py --audit-dir netdep/results/audit_20261205 --queue netdep/results/run_20261129_verified/unaudited.csv --verdicts netdep/results/run_20261129_verified/inputs/manual_verdicts.csv --out-verdicts netdep/results/manual_verdicts.csv
+
+Run the compiler tests in the Linux container:
+python3 -B /Cozart/research/netdep/tests/test_audit_guards.py
+
+Run the VXLAN control with a new output directory:
+python3 -B /Cozart/research/netdep/verify_vxlan_control.py --out /work/vxlan_control_new
+
+Use annotate.py with the unchanged November candidates and the extended verdict
+file to regenerate annotated.csv and by_symbol.csv. The original commands and
+hashes for the VXLAN control are in vxlan_control/manifest.json; the tools used
+for this audit are frozen in tools/. Source bytes and outputs are checksummed.
+The concatenated match/globals.tsv and match/xref.tsv are temporary local inputs,
+excluded from Git and the audit checksum list. verify_vxlan_control.py recreates
+them from the versioned November raw tables and the new driver_raw tables.
+
+Next work
+---------
+Test the three unresolved paths individually, recording whether prerequisites
+block them or a runtime trigger reaches the unchecked access. Use the audited
+defenses and guard fixtures to guide Stage 3, while keeping initialization,
+member validity, and path dominance separate from simple comparison hints.

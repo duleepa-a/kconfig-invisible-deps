@@ -602,6 +602,21 @@ Results: [report](results/run_20261129_verified/report.txt),
 [commands, inputs and tool hashes](results/run_20261129_verified/manifest.json).
 Historical annotations are carried forward, not re-audited: 23 rows across six symbols have no verdict.
 
+The follow-up audit, started 5 December and completed 6 December 2026, reviews those 23 rows
+individually across 15 distinct readers: **20 NOT_A_BUG and 3 UNCERTAIN**, with source citations.
+The uncertain readers are bridge neighbor suppression, BPF bind, and TIPC multicast setup.
+See the [audit report](results/audit_20261205/report.txt) and
+[row-level decisions](results/audit_20261205/audited_rows.csv). New annotations are saved in
+`results/audit_20261205/annotated.csv`; the November bundle remains unchanged. Historical labels
+outside this review queue were not re-audited.
+
+A separate single-object VXLAN control found the known `ipv6_stub` / `route_shortcircuit` pair.
+`make olddefconfig` accepted `VXLAN=y, IPV6=m` in a separate configuration. This validates detector
+coverage and the assignment, not a new runtime crash; the existing witness uses Linux 4.18.20,
+whereas this extraction uses Ubuntu cosmic. Both evidence sets must retain their version labels.
+`verify_vxlan_control.py` reproduces the control; `tests/test_audit_guards.py` checks compiler-generated
+guard examples, including a non-NULL outer pointer whose callback is still NULL.
+
 Reproduce the verification in the existing reference container with a **new** output directory:
 
 ```bash

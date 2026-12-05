@@ -1,0 +1,482 @@
+sym	obj	func	func_section	access	reloc_type	src_file	src_line	insn	addr	off	field	sym_bind	guard
+__fentry__	drivers/net/vxlan.o	vxlan_vs_find_vni	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	394	callq  5 <vxlan_vs_find_vni+0x5>	0	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_set_multicast_list	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2718	callq  75 <vxlan_set_multicast_list+0x5>	70	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_get_size	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3726	callq  85 <vxlan_get_size+0x5>	80	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_get_link_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3872	callq  95 <vxlan_get_link_net+0x5>	90	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_init_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3973	callq  b5 <vxlan_init_net+0x5>	b0	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_init_net	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%edx	b5	0		LOCAL	
+__fentry__	drivers/net/vxlan.o	vxlan_find_sock	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	378	callq  105 <vxlan_find_sock+0x5>	100	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_find_sock	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%r9d	105	0		LOCAL	
+__fentry__	drivers/net/vxlan.o	vxlan_get_drvinfo	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2997	callq  185 <vxlan_get_drvinfo+0x5>	180	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_config_apply	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3309	callq  1b5 <vxlan_config_apply+0x5>	1b0	0		EXT	
+vxlan_netdev_ether_ops	drivers/net/vxlan.o	vxlan_config_apply	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2894	movq   $0x0,0x1f8(%rdi)	1d7	0		LOCAL	
+vxlan_netdev_raw_ops	drivers/net/vxlan.o	vxlan_config_apply	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2904	movq   $0x0,0x1f8(%rdi)	39a	0		LOCAL	
+__fentry__	drivers/net/vxlan.o	vxlan_change_mtu	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2722	callq  3b5 <vxlan_change_mtu+0x5>	3b0	0		EXT	
+__dev_get_by_index	drivers/net/vxlan.o	vxlan_change_mtu	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2725	callq  3d4 <vxlan_change_mtu+0x24>	3cf	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_parse	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	972	callq  415 <vxlan_fdb_parse+0x5>	410	0		EXT	
+__dev_get_by_index	drivers/net/vxlan.o	vxlan_fdb_parse	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1023	callq  50f <vxlan_fdb_parse+0xff>	50a	0		EXT	
+in6addr_any	drivers/net/vxlan.o	vxlan_fdb_parse	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	987	mov    0x0(%rip),%rax	54d	0		EXT	
+in6addr_any	drivers/net/vxlan.o	vxlan_fdb_parse	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	987	mov    0x0(%rip),%rdx	554	8		EXT	
+nla_memcpy	drivers/net/vxlan.o	vxlan_fdb_parse	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1244	callq  5eb <vxlan_fdb_parse+0x1db>	5e6	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_fdb_parse	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1031	callq  645 <vxlan_fdb_parse+0x235>	640	0		EXT	
+neigh_destroy	drivers/net/vxlan.o	neigh_release	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/neighbour.h	417	callq  667 <neigh_release+0x17>	662	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_build_skb	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1991	callq  675 <vxlan_build_skb+0x5>	670	0		EXT	
+iptunnel_handle_offloads	drivers/net/vxlan.o	vxlan_build_skb	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2017	callq  73b <vxlan_build_skb+0xcb>	736	0		EXT	
+pskb_expand_head	drivers/net/vxlan.o	vxlan_build_skb	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2894	callq  87d <vxlan_build_skb+0x20d>	878	0		EXT	
+iptunnel_handle_offloads	drivers/net/vxlan.o	vxlan_build_skb	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2017	callq  88c <vxlan_build_skb+0x21c>	887	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_free	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	928	callq  955 <vxlan_fdb_free+0x5>	950	0		EXT	
+dst_cache_destroy	drivers/net/vxlan.o	vxlan_fdb_free	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	933	callq  986 <vxlan_fdb_free+0x36>	981	0		EXT	
+kfree	drivers/net/vxlan.o	vxlan_fdb_free	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	934	callq  991 <vxlan_fdb_free+0x41>	98c	0		EXT	
+kfree	drivers/net/vxlan.o	vxlan_fdb_free	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	936	callq  9aa <vxlan_fdb_free+0x5a>	9a5	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_dst_free	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	954	callq  9c5 <vxlan_dst_free+0x5>	9c0	0		EXT	
+dst_cache_destroy	drivers/net/vxlan.o	vxlan_dst_free	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	957	callq  9d7 <vxlan_dst_free+0x17>	9d2	0		EXT	
+kfree	drivers/net/vxlan.o	vxlan_dst_free	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	958	callq  9df <vxlan_dst_free+0x1f>	9da	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_gro_complete	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	794	callq  9f5 <vxlan_gro_complete+0x5>	9f0	0		EXT	
+eth_gro_complete	drivers/net/vxlan.o	vxlan_gro_complete	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	798	callq  a04 <vxlan_gro_complete+0x14>	9ff	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_init	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2622	callq  a15 <vxlan_init+0x5>	a10	0		EXT	
+__alloc_percpu_gfp	drivers/net/vxlan.o	vxlan_init	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2623	callq  a35 <vxlan_init+0x25>	a30	0		EXT	
+__cpu_possible_mask	drivers/net/vxlan.o	vxlan_init	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2623	mov    $0x0,%rbx	a42	0		EXT	
+cpumask_next	drivers/net/vxlan.o	vxlan_init	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2623	callq  a53 <vxlan_init+0x43>	a4e	0		EXT	
+nr_cpu_ids	drivers/net/vxlan.o	vxlan_init	.text	LOAD_GUARD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2623	cmp    0x0(%rip),%eax	a53	0		EXT	cmp_mem
+__fentry__	drivers/net/vxlan.o	vxlan_setup	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2850	callq  a95 <vxlan_setup+0x5>	a90	0		EXT	
+get_random_bytes	drivers/net/vxlan.o	vxlan_setup	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/etherdevice.h	229	callq  aba <vxlan_setup+0x2a>	ab5	0		EXT	
+ether_setup	drivers/net/vxlan.o	vxlan_setup	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2855	callq  ad1 <vxlan_setup+0x41>	acc	0		EXT	
+vxlan_type	drivers/net/vxlan.o	vxlan_setup	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2858	movq   $0x0,0x598(%rbx)	b01	0		LOCAL	
+init_timer_key	drivers/net/vxlan.o	vxlan_setup	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2878	callq  b76 <vxlan_setup+0xe6>	b71	0		EXT	
+gro_cells_init	drivers/net/vxlan.o	vxlan_setup	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2882	callq  b8c <vxlan_setup+0xfc>	b87	0		EXT	
+__fentry__	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3085	callq  bd5 <__vxlan_sock_add+0x5>	bd0	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	__vxlan_sock_add	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3086	mov    0x0(%rip),%eax	c09	0		LOCAL	
+_raw_spin_lock	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	310	callq  c30 <__vxlan_sock_add+0x60>	c2b	0		EXT	
+pv_lock_ops	drivers/net/vxlan.o	__vxlan_sock_add	.text	INDIRECT_CALL_READ	R_X86_64_32S	/work/cz/./arch/x86/include/asm/paravirt.h	679	callq  *0x0	c9f	8		EXT	
+vxlan_net_id	drivers/net/vxlan.o	__vxlan_sock_add	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3100	mov    0x0(%rip),%eax	cb7	0		LOCAL	
+kmalloc_order_trace	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/slab.h	447	callq  cfd <__vxlan_sock_add+0x12d>	cf8	0		EXT	
+udp_sock_create4	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/udp_tunnel.h	58	callq  d7e <__vxlan_sock_add+0x1ae>	d79	0		EXT	
+_raw_spin_lock	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	310	callq  de0 <__vxlan_sock_add+0x210>	ddb	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	__vxlan_sock_add	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%edx	de0	0		LOCAL	
+udp_tunnel_notify_add_rx_port	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3064	callq  e40 <__vxlan_sock_add+0x270>	e3b	0		EXT	
+pv_lock_ops	drivers/net/vxlan.o	__vxlan_sock_add	.text	INDIRECT_CALL_READ	R_X86_64_32S	/work/cz/./arch/x86/include/asm/paravirt.h	679	callq  *0x0	e47	8		EXT	
+setup_udp_tunnel_sock	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3079	callq  ea8 <__vxlan_sock_add+0x2d8>	ea3	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	__vxlan_sock_add	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%edx	ed5	0		LOCAL	
+_raw_spin_lock	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	310	callq  f09 <__vxlan_sock_add+0x339>	f04	0		EXT	
+pv_lock_ops	drivers/net/vxlan.o	__vxlan_sock_add	.text	INDIRECT_CALL_READ	R_X86_64_32S	/work/cz/./arch/x86/include/asm/paravirt.h	679	callq  *0x0	f2c	8		EXT	
+udp_sock_create6	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/udp_tunnel.h	61	callq  fb3 <__vxlan_sock_add+0x3e3>	fae	0		EXT	
+kfree	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3054	callq  1003 <__vxlan_sock_add+0x433>	ffe	0		EXT	
+pv_lock_ops	drivers/net/vxlan.o	__vxlan_sock_add	.text	INDIRECT_CALL_READ	R_X86_64_32S	/work/cz/./arch/x86/include/asm/paravirt.h	679	callq  *0x0	1015	8		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	__vxlan_sock_add	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3117	callq  102b <__vxlan_sock_add+0x45b>	1026	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_offload_rx_ports	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2823	callq  1035 <vxlan_offload_rx_ports+0x5>	1030	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_offload_rx_ports	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%edx	104f	0		LOCAL	
+_raw_spin_lock	drivers/net/vxlan.o	vxlan_offload_rx_ports	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	310	callq  1073 <vxlan_offload_rx_ports+0x43>	106e	0		EXT	
+udp_tunnel_push_rx_port	drivers/net/vxlan.o	vxlan_offload_rx_ports	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2840	callq  1082 <vxlan_offload_rx_ports+0x52>	107d	0		EXT	
+udp_tunnel_drop_rx_port	drivers/net/vxlan.o	vxlan_offload_rx_ports	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2842	callq  10a9 <vxlan_offload_rx_ports+0x79>	10a4	0		EXT	
+pv_lock_ops	drivers/net/vxlan.o	vxlan_offload_rx_ports	.text	INDIRECT_CALL_READ	R_X86_64_32S	/work/cz/./arch/x86/include/asm/paravirt.h	679	callq  *0x0	10bd	8		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4028	callq  10d5 <vxlan_exit_batch_net+0x5>	10d0	0		EXT	
+rtnl_lock	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4032	callq  110d <vxlan_exit_batch_net+0x3d>	1108	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%edx	111d	0		LOCAL	
+vxlan_link_ops	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4010	cmpq   $0x0,0x840(%rdi)	1165	0		LOCAL	
+unregister_netdevice_queue	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4011	callq  117a <vxlan_exit_batch_net+0xaa>	1175	0		EXT	
+gro_cells_destroy	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4018	callq  11a9 <vxlan_exit_batch_net+0xd9>	11a4	0		EXT	
+unregister_netdevice_queue	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4019	callq  11b5 <vxlan_exit_batch_net+0xe5>	11b0	0		EXT	
+unregister_netdevice_many	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4036	callq  120d <vxlan_exit_batch_net+0x13d>	1208	0		EXT	
+rtnl_unlock	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4037	callq  1212 <vxlan_exit_batch_net+0x142>	120d	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_exit_batch_net	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4038	callq  1235 <vxlan_exit_batch_net+0x165>	1230	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan6_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2112	callq  1245 <vxlan6_get_route+0x5>	1240	0		EXT	
+dst_cache_get_ip6	drivers/net/vxlan.o	vxlan6_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2124	callq  12f3 <vxlan6_get_route+0xb3>	12ee	0		EXT	
+ipv6_stub	drivers/net/vxlan.o	vxlan6_get_route	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2139	mov    0x0(%rip),%rax	140a	0		EXT	
+__x86_indirect_thunk_rax	drivers/net/vxlan.o	vxlan6_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2139	callq  141e <vxlan6_get_route+0x1de>	1419	0		EXT	
+dst_cache_set_ip6	drivers/net/vxlan.o	vxlan6_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2155	callq  1469 <vxlan6_get_route+0x229>	1464	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan6_get_route	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2143	mov    $0x0,%rdi	149e	224		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan6_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2143	callq  14aa <vxlan6_get_route+0x26a>	14a5	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan6_get_route	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2148	mov    $0x0,%rdi	14c7	168		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan6_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2148	callq  14d3 <vxlan6_get_route+0x293>	14ce	0		EXT	
+dst_release	drivers/net/vxlan.o	vxlan6_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2149	callq  14e2 <vxlan6_get_route+0x2a2>	14dd	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan6_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2157	callq  14f3 <vxlan6_get_route+0x2b3>	14ee	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_validate	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2940	callq  1505 <vxlan_validate+0x5>	1500	0		EXT	
+__msg.66352	drivers/net/vxlan.o	vxlan_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2943	movq   $0x0,(%rdx)	1522	0		LOCAL	
+__msg.66354	drivers/net/vxlan.o	vxlan_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2949	movq   $0x0,(%rdx)	1544	0		LOCAL	
+__msg.66357	drivers/net/vxlan.o	vxlan_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2959	movq   $0x0,(%rdx)	1582	0		LOCAL	
+__msg.66362	drivers/net/vxlan.o	vxlan_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2975	movq   $0x0,(%rdx)	15b8	0		LOCAL	
+__msg.66359	drivers/net/vxlan.o	vxlan_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2966	movq   $0x0,(%rdx)	15d7	0		LOCAL	
+__msg.66365	drivers/net/vxlan.o	vxlan_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2986	movq   $0x0,(%rdx)	1616	0		LOCAL	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_append.part.48	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	677	callq  1635 <vxlan_fdb_append.part.48+0x5>	1630	0		EXT	
+kmalloc_caches	drivers/net/vxlan.o	vxlan_fdb_append.part.48	.text	LOAD	R_X86_64_PC32	/work/cz/./include/linux/slab.h	513	mov    0x0(%rip),%rdi	165c	8		EXT	
+kmem_cache_alloc_trace	drivers/net/vxlan.o	vxlan_fdb_append.part.48	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/slab.h	513	callq  166f <vxlan_fdb_append.part.48+0x3f>	166a	0		EXT	
+dst_cache_init	drivers/net/vxlan.o	vxlan_fdb_append.part.48	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	691	callq  1686 <vxlan_fdb_append.part.48+0x56>	1681	0		EXT	
+kfree	drivers/net/vxlan.o	vxlan_fdb_append.part.48	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	692	callq  1701 <vxlan_fdb_append.part.48+0xd1>	16fc	0		EXT	
+__fentry__	drivers/net/vxlan.o	__vxlan_sock_release_prep	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1270	callq  1715 <__vxlan_sock_release_prep+0x5>	1710	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	__vxlan_sock_release_prep	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%edx	1747	0		LOCAL	
+_raw_spin_lock	drivers/net/vxlan.o	__vxlan_sock_release_prep	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	310	callq  1772 <__vxlan_sock_release_prep+0x62>	176d	0		EXT	
+udp_tunnel_notify_del_rx_port	drivers/net/vxlan.o	__vxlan_sock_release_prep	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1281	callq  17a8 <__vxlan_sock_release_prep+0x98>	17a3	0		EXT	
+pv_lock_ops	drivers/net/vxlan.o	__vxlan_sock_release_prep	.text	INDIRECT_CALL_READ	R_X86_64_32S	/work/cz/./arch/x86/include/asm/paravirt.h	679	callq  *0x0	17ab	8		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_sock_release	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1291	callq  17c5 <vxlan_sock_release+0x5>	17c0	0		EXT	
+synchronize_net	drivers/net/vxlan.o	vxlan_sock_release	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1300	callq  17f0 <vxlan_sock_release+0x30>	17eb	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_sock_release	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%edx	17f4	0		LOCAL	
+_raw_spin_lock	drivers/net/vxlan.o	vxlan_sock_release	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	310	callq  1814 <vxlan_sock_release+0x54>	180f	0		EXT	
+pv_lock_ops	drivers/net/vxlan.o	vxlan_sock_release	.text	INDIRECT_CALL_READ	R_X86_64_32S	/work/cz/./arch/x86/include/asm/paravirt.h	679	callq  *0x0	1858	8		EXT	
+udp_tunnel_sock_release	drivers/net/vxlan.o	vxlan_sock_release	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1311	callq  1880 <vxlan_sock_release+0xc0>	187b	0		EXT	
+kfree	drivers/net/vxlan.o	vxlan_sock_release	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1312	callq  1888 <vxlan_sock_release+0xc8>	1883	0		EXT	
+udp_tunnel_sock_release	drivers/net/vxlan.o	vxlan_sock_release	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1305	callq  189a <vxlan_sock_release+0xda>	1895	0		EXT	
+kfree	drivers/net/vxlan.o	vxlan_sock_release	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1306	callq  18a2 <vxlan_sock_release+0xe2>	189d	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	438	callq  18b5 <vxlan_fdb_info+0x5>	18b0	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_fdb_info	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	439	mov    0x0(%rip),%rax	18e0	0		EXT	
+__nlmsg_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	478	callq  192d <vxlan_fdb_info+0x7d>	1928	0		EXT	
+peernet2id	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	466	callq  19b7 <vxlan_fdb_info+0x107>	19b2	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	984	callq  19cf <vxlan_fdb_info+0x11f>	19ca	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	806	callq  1a2c <vxlan_fdb_info+0x17c>	1a27	0		EXT	
+jiffies_to_clock_t	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	490	callq  1a7d <vxlan_fdb_info+0x1cd>	1a78	0		EXT	
+jiffies_to_clock_t	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	492	callq  1a94 <vxlan_fdb_info+0x1e4>	1a8f	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	495	callq  1ab3 <vxlan_fdb_info+0x203>	1aae	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	858	callq  1b1c <vxlan_fdb_info+0x26c>	1b17	0		EXT	
+skb_trim	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	550	callq  1b46 <vxlan_fdb_info+0x296>	1b41	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	845	callq  1b68 <vxlan_fdb_info+0x2b8>	1b63	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	845	callq  1b90 <vxlan_fdb_info+0x2e0>	1b8b	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	470	callq  1c0c <vxlan_fdb_info+0x35c>	1c07	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	845	callq  1c3c <vxlan_fdb_info+0x38c>	1c37	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1064	callq  1c7b <vxlan_fdb_info+0x3cb>	1c76	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_fdb_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	504	callq  1c90 <vxlan_fdb_dump>	1c8b	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_dump	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1131	callq  1c95 <vxlan_fdb_dump+0x5>	1c90	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_notify	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	520	callq  1d85 <vxlan_fdb_notify+0x5>	1d80	0		EXT	
+__alloc_skb	drivers/net/vxlan.o	vxlan_fdb_notify	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	987	callq  1dc3 <vxlan_fdb_notify+0x43>	1dbe	0		EXT	
+kfree_skb	drivers/net/vxlan.o	vxlan_fdb_notify	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	533	callq  1dfe <vxlan_fdb_notify+0x7e>	1df9	0		EXT	
+rtnl_set_sk_err	drivers/net/vxlan.o	vxlan_fdb_notify	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	541	callq  1e0e <vxlan_fdb_notify+0x8e>	1e09	0		EXT	
+rtnl_notify	drivers/net/vxlan.o	vxlan_fdb_notify	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	537	callq  1e38 <vxlan_fdb_notify+0xb8>	1e33	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_ip_miss	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	545	callq  1e65 <vxlan_ip_miss+0x5>	1e60	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_ip_miss	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	556	callq  1f28 <vxlan_ip_miss+0xc8>	1f23	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_miss	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	559	callq  1f35 <vxlan_fdb_miss+0x5>	1f30	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_fdb_miss	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	568	callq  1fcd <vxlan_fdb_miss+0x9d>	1fc8	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_destroy	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	941	callq  1fd5 <vxlan_fdb_destroy+0x5>	1fd0	0		EXT	
+call_rcu_sched	drivers/net/vxlan.o	vxlan_fdb_destroy	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	950	callq  202b <vxlan_fdb_destroy+0x5b>	2026	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_fdb_destroy	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	942	mov    $0x0,%rdi	2041	448		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_fdb_destroy	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	942	callq  204d <vxlan_fdb_destroy+0x7d>	2048	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_flush	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2678	callq  2085 <vxlan_flush+0x5>	2080	0		EXT	
+_raw_spin_lock_bh	drivers/net/vxlan.o	vxlan_flush	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	315	callq  20bf <vxlan_flush+0x3f>	20ba	0		EXT	
+_raw_spin_unlock_bh	drivers/net/vxlan.o	vxlan_flush	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	355	callq  210f <vxlan_flush+0x8f>	210a	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_dellink	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3715	callq  2125 <vxlan_dellink+0x5>	2120	0		EXT	
+gro_cells_destroy	drivers/net/vxlan.o	vxlan_dellink	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3720	callq  214f <vxlan_dellink+0x2f>	214a	0		EXT	
+unregister_netdevice_queue	drivers/net/vxlan.o	vxlan_dellink	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3722	callq  218d <vxlan_dellink+0x6d>	2188	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_netdevice_event	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3951	callq  21a5 <vxlan_netdevice_event+0x5>	21a0	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_netdevice_event	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%edx	2215	0		LOCAL	
+unregister_netdevice_many	drivers/net/vxlan.o	vxlan_netdevice_event	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3946	callq  2285 <vxlan_netdevice_event+0xe5>	2280	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_netdevice_event	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3966	callq  22ba <vxlan_netdevice_event+0x11a>	22b5	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_cleanup	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2557	callq  22c5 <vxlan_cleanup+0x5>	22c0	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_cleanup	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2559	mov    0x0(%rip),%r13	22da	0		EXT	
+_raw_spin_lock_bh	drivers/net/vxlan.o	vxlan_cleanup	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	315	callq  2325 <vxlan_cleanup+0x65>	2320	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_cleanup	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2581	mov    0x0(%rip),%rcx	2374	0		EXT	
+_raw_spin_unlock_bh	drivers/net/vxlan.o	vxlan_cleanup	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	355	callq  23a0 <vxlan_cleanup+0xe0>	239b	0		EXT	
+mod_timer	drivers/net/vxlan.o	vxlan_cleanup	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2593	callq  23b5 <vxlan_cleanup+0xf5>	23b0	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_cleanup	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2582	mov    $0x0,%rdi	23d4	0		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_cleanup	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2582	callq  23e0 <vxlan_cleanup+0x120>	23db	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3756	callq  23f5 <vxlan_fill_info+0x5>	23f0	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	845	callq  2457 <vxlan_fill_info+0x67>	2452	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1281	callq  24ed <vxlan_fill_info+0xfd>	24e8	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3812	callq  2547 <vxlan_fill_info+0x157>	2542	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  25ab <vxlan_fill_info+0x1bb>	25a6	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  25d4 <vxlan_fill_info+0x1e4>	25cf	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  25fe <vxlan_fill_info+0x20e>	25f9	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	858	callq  2627 <vxlan_fill_info+0x237>	2622	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  2654 <vxlan_fill_info+0x264>	264f	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  2682 <vxlan_fill_info+0x292>	267d	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  26b1 <vxlan_fill_info+0x2c1>	26ac	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  26e0 <vxlan_fill_info+0x2f0>	26db	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  270f <vxlan_fill_info+0x31f>	270a	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  273e <vxlan_fill_info+0x34e>	2739	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	845	callq  2767 <vxlan_fill_info+0x377>	2762	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	845	callq  2790 <vxlan_fill_info+0x3a0>	278b	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	806	callq  27bb <vxlan_fill_info+0x3cb>	27b6	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  27ed <vxlan_fill_info+0x3fd>	27e8	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  281a <vxlan_fill_info+0x42a>	2815	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  2849 <vxlan_fill_info+0x459>	2844	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  2878 <vxlan_fill_info+0x488>	2873	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	780	callq  28a7 <vxlan_fill_info+0x4b7>	28a2	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3850	callq  28c5 <vxlan_fill_info+0x4d5>	28c0	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1021	callq  2903 <vxlan_fill_info+0x513>	28fe	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	858	callq  2935 <vxlan_fill_info+0x545>	2930	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	845	callq  2966 <vxlan_fill_info+0x576>	2961	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1064	callq  29b1 <vxlan_fill_info+0x5c1>	29ac	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	858	callq  29dd <vxlan_fill_info+0x5ed>	29d8	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1064	callq  2a1a <vxlan_fill_info+0x62a>	2a15	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1021	callq  2a38 <vxlan_fill_info+0x648>	2a33	0		EXT	
+nla_put	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1021	callq  2a5e <vxlan_fill_info+0x66e>	2a59	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_fill_info	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3869	callq  2a78 <vxlan_fill_info+0x688>	2a73	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fan_find_map	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	96	callq  2a85 <vxlan_fan_find_map+0x5>	2a80	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_find_rdst	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	639	callq  2af5 <vxlan_fdb_find_rdst+0x5>	2af0	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_open	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2652	callq  2b75 <vxlan_open+0x5>	2b70	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_open	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2671	mov    0x0(%rip),%rsi	2c68	0		EXT	
+mod_timer	drivers/net/vxlan.o	vxlan_open	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2671	callq  2c82 <vxlan_open+0x112>	2c7d	0		EXT	
+lock_sock_nested	drivers/net/vxlan.o	vxlan_open	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/sock.h	1474	callq  2cb5 <vxlan_open+0x145>	2cb0	0		EXT	
+ipv6_stub	drivers/net/vxlan.o	vxlan_open	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1344	mov    0x0(%rip),%rax	2cb5	0		EXT	
+__x86_indirect_thunk_rax	drivers/net/vxlan.o	vxlan_open	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1344	callq  2cd1 <vxlan_open+0x161>	2ccc	0		EXT	
+release_sock	drivers/net/vxlan.o	vxlan_open	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1346	callq  2cdc <vxlan_open+0x16c>	2cd7	0		EXT	
+lock_sock_nested	drivers/net/vxlan.o	vxlan_open	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/sock.h	1474	callq  2d39 <vxlan_open+0x1c9>	2d34	0		EXT	
+ip_mc_join_group	drivers/net/vxlan.o	vxlan_open	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1336	callq  2d45 <vxlan_open+0x1d5>	2d40	0		EXT	
+release_sock	drivers/net/vxlan.o	vxlan_open	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1337	callq  2d50 <vxlan_open+0x1e0>	2d4b	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_open	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2674	callq  2d57 <vxlan_open+0x1e7>	2d52	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_nl2conf	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3432	callq  2d65 <vxlan_nl2conf+0x5>	2d60	0		EXT	
+kmalloc_caches	drivers/net/vxlan.o	vxlan_nl2conf	.text	LOAD	R_X86_64_PC32	/work/cz/./include/linux/slab.h	513	mov    0x0(%rip),%rdi	2f68	48		EXT	
+kmem_cache_alloc_trace	drivers/net/vxlan.o	vxlan_nl2conf	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/slab.h	513	callq  2f80 <vxlan_nl2conf+0x220>	2f7b	0		EXT	
+kfree_call_rcu	drivers/net/vxlan.o	vxlan_nl2conf	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	131	callq  30b7 <vxlan_nl2conf+0x357>	30b2	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_nl2conf	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	144	mov    $0x0,%rdi	30c8	840		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_nl2conf	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	144	callq  30e8 <vxlan_nl2conf+0x388>	30e3	0		EXT	
+kfree_call_rcu	drivers/net/vxlan.o	vxlan_nl2conf	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	118	callq  352d <vxlan_nl2conf+0x7cd>	3528	0		EXT	
+nla_memcpy	drivers/net/vxlan.o	vxlan_nl2conf	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1244	callq  35d4 <vxlan_nl2conf+0x874>	35cf	0		EXT	
+nla_memcpy	drivers/net/vxlan.o	vxlan_nl2conf	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/netlink.h	1244	callq  3626 <vxlan_nl2conf+0x8c6>	3621	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_nl2conf	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3644	callq  37a5 <vxlan_nl2conf+0xa45>	37a0	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2057	callq  37b5 <vxlan_get_route+0x5>	37b0	0		EXT	
+dst_cache_get_ip4	drivers/net/vxlan.o	vxlan_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2068	callq  382e <vxlan_get_route+0x7e>	3829	0		EXT	
+ip_route_output_flow	drivers/net/vxlan.o	vxlan_get_route	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/route.h	134	callq  38e9 <vxlan_get_route+0x139>	38e4	0		EXT	
+dst_cache_set_ip4	drivers/net/vxlan.o	vxlan_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2093	callq  3916 <vxlan_get_route+0x166>	3911	0		EXT	
+dst_release	drivers/net/vxlan.o	vxlan_get_route	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/route.h	239	callq  392c <vxlan_get_route+0x17c>	3927	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_get_route	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2086	mov    $0x0,%rdi	3946	336		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2086	callq  3956 <vxlan_get_route+0x1a6>	3951	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_get_route	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2095	mov    $0x0,%rdi	397b	280		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2095	callq  3987 <vxlan_get_route+0x1d7>	3982	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_get_route	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2099	callq  3998 <vxlan_get_route+0x1e8>	3993	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_stop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2699	callq  39a5 <vxlan_stop+0x5>	39a0	0		EXT	
+del_timer_sync	drivers/net/vxlan.o	vxlan_stop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2708	callq  3a0f <vxlan_stop+0x6f>	3a0a	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_stop	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%eax	3a7a	0		LOCAL	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_stop	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%eax	3b37	0		LOCAL	
+lock_sock_nested	drivers/net/vxlan.o	vxlan_stop	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/sock.h	1474	callq  3b76 <vxlan_stop+0x1d6>	3b71	0		EXT	
+ipv6_stub	drivers/net/vxlan.o	vxlan_stop	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1378	mov    0x0(%rip),%rax	3b76	0		EXT	
+__x86_indirect_thunk_rax	drivers/net/vxlan.o	vxlan_stop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1378	callq  3b93 <vxlan_stop+0x1f3>	3b8e	0		EXT	
+release_sock	drivers/net/vxlan.o	vxlan_stop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1380	callq  3b9e <vxlan_stop+0x1fe>	3b99	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_stop	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%eax	3be3	0		LOCAL	
+lock_sock_nested	drivers/net/vxlan.o	vxlan_stop	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/sock.h	1474	callq  3c2a <vxlan_stop+0x28a>	3c25	0		EXT	
+ip_mc_leave_group	drivers/net/vxlan.o	vxlan_stop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1370	callq  3c36 <vxlan_stop+0x296>	3c31	0		EXT	
+release_sock	drivers/net/vxlan.o	vxlan_stop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1371	callq  3c41 <vxlan_stop+0x2a1>	3c3c	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_stop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2714	callq  3c4b <vxlan_stop+0x2ab>	3c46	0		EXT	
+__fentry__	drivers/net/vxlan.o	__vxlan_find_mac	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	605	callq  3c55 <__vxlan_find_mac+0x5>	3c50	0		EXT	
+vxlan_salt	drivers/net/vxlan.o	__vxlan_find_mac	.text	LOAD	R_X86_64_PC32	/work/cz/./include/linux/jhash.h	166	mov    0x0(%rip),%eax	3c6d	0		LOCAL	
+__fentry__	drivers/net/vxlan.o	vxlan_uninit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2642	callq  3d45 <vxlan_uninit+0x5>	3d40	0		EXT	
+_raw_spin_lock_bh	drivers/net/vxlan.o	vxlan_uninit	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	315	callq  3d70 <vxlan_uninit+0x30>	3d6b	0		EXT	
+all_zeros_mac	drivers/net/vxlan.o	vxlan_uninit	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2635	mov    $0x0,%rsi	3d73	0		LOCAL	
+_raw_spin_unlock_bh	drivers/net/vxlan.o	vxlan_uninit	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	355	callq  3d9f <vxlan_uninit+0x5f>	3d9a	0		EXT	
+free_percpu	drivers/net/vxlan.o	vxlan_uninit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2647	callq  3dab <vxlan_uninit+0x6b>	3da6	0		EXT	
+__fentry__	drivers/net/vxlan.o	__vxlan_fdb_delete.constprop.57	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1070	callq  3dc5 <__vxlan_fdb_delete.constprop.57+0x5>	3dc0	0		EXT	
+jiffies	drivers/net/vxlan.o	__vxlan_fdb_delete.constprop.57	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	630	mov    0x0(%rip),%rax	3dfb	0		EXT	
+call_rcu_sched	drivers/net/vxlan.o	__vxlan_fdb_delete.constprop.57	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	966	callq  3e93 <__vxlan_fdb_delete.constprop.57+0xd3>	3e8e	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_delete	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1107	callq  3ed5 <vxlan_fdb_delete+0x5>	3ed0	0		EXT	
+_raw_spin_lock_bh	drivers/net/vxlan.o	vxlan_fdb_delete	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	315	callq  3f41 <vxlan_fdb_delete+0x71>	3f3c	0		EXT	
+_raw_spin_unlock_bh	drivers/net/vxlan.o	vxlan_fdb_delete	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	355	callq  3f8f <vxlan_fdb_delete+0xbf>	3f8a	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_fdb_delete	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1125	callq  3fb7 <vxlan_fdb_delete+0xe7>	3fb2	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	825	callq  3fc5 <vxlan_fdb_create+0x5>	3fc0	0		EXT	
+kmalloc_caches	drivers/net/vxlan.o	vxlan_fdb_create	.text	LOAD	R_X86_64_PC32	/work/cz/./include/linux/slab.h	513	mov    0x0(%rip),%rdi	4028	8		EXT	
+kmem_cache_alloc_trace	drivers/net/vxlan.o	vxlan_fdb_create	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/slab.h	513	callq  403e <vxlan_fdb_create+0x7e>	4039	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_fdb_create	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	812	mov    0x0(%rip),%rax	406d	0		EXT	
+vxlan_salt	drivers/net/vxlan.o	vxlan_fdb_create	.text	LOAD	R_X86_64_PC32	/work/cz/./include/linux/jhash.h	166	mov    0x0(%rip),%eax	40be	0		LOCAL	
+__verbose	drivers/net/vxlan.o	vxlan_fdb_create	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	834	mov    $0x0,%rdi	4176	616		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_fdb_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	834	callq  4182 <vxlan_fdb_create+0x1c2>	417d	0		EXT	
+kfree	drivers/net/vxlan.o	vxlan_fdb_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	841	callq  41da <vxlan_fdb_create+0x21a>	41d5	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_fdb_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	852	callq  41fb <vxlan_fdb_create+0x23b>	41f6	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_update	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	860	callq  4205 <vxlan_fdb_update+0x5>	4200	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_fdb_update	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	875	mov    0x0(%rip),%rax	4279	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_fdb_update	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	880	mov    0x0(%rip),%rax	4290	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_fdb_update	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/dst_cache.h	79	mov    0x0(%rip),%rdx	430a	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_fdb_update	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	869	mov    $0x0,%rdi	4437	560		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_fdb_update	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	869	callq  4443 <vxlan_fdb_update+0x243>	443e	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_fdb_update	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	910	mov    $0x0,%rdi	4460	504		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_fdb_update	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	910	callq  446c <vxlan_fdb_update+0x26c>	4467	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_fdb_update	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	925	callq  451d <vxlan_fdb_update+0x31d>	4518	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fdb_add	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1037	callq  4525 <vxlan_fdb_add+0x5>	4520	0		EXT	
+_raw_spin_lock_bh	drivers/net/vxlan.o	vxlan_fdb_add	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	315	callq  45c4 <vxlan_fdb_add+0xa4>	45bf	0		EXT	
+_raw_spin_unlock_bh	drivers/net/vxlan.o	vxlan_fdb_add	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	355	callq  4602 <vxlan_fdb_add+0xe2>	45fd	0		EXT	
+printk	drivers/net/vxlan.o	vxlan_fdb_add	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1047	callq  463f <vxlan_fdb_add+0x11f>	463a	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_fdb_add	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1068	callq  464b <vxlan_fdb_add+0x12b>	4646	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_snoop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1169	callq  4655 <vxlan_snoop+0x5>	4650	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_snoop	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	630	mov    0x0(%rip),%rax	46a7	0		EXT	
+_raw_spin_lock	drivers/net/vxlan.o	vxlan_snoop	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	310	callq  471f <vxlan_snoop+0xcf>	471a	0		EXT	
+pv_lock_ops	drivers/net/vxlan.o	vxlan_snoop	.text	INDIRECT_CALL_READ	R_X86_64_32S	/work/cz/./arch/x86/include/asm/paravirt.h	679	callq  *0x0	472f	8		EXT	
+__ipv6_addr_type	drivers/net/vxlan.o	vxlan_snoop	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/ipv6.h	383	callq  4753 <vxlan_snoop+0x103>	474e	0		EXT	
+net_ratelimit	drivers/net/vxlan.o	vxlan_snoop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1192	callq  4765 <vxlan_snoop+0x115>	4760	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_snoop	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1198	mov    0x0(%rip),%rax	479b	0		EXT	
+netdev_info	drivers/net/vxlan.o	vxlan_snoop	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1193	callq  47e6 <vxlan_snoop+0x196>	47e1	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_config_validate	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3146	callq  4835 <vxlan_config_validate+0x5>	4830	0		EXT	
+__msg.66461	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3159	movq   $0x0,(%r8)	4860	0		LOCAL	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_config_validate	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%esi	4887	0		LOCAL	
+__msg.66483	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3253	movq   $0x0,(%r8)	490b	0		LOCAL	
+__msg.66463	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3176	movq   $0x0,(%r8)	4928	0		LOCAL	
+__msg.66465	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3182	movq   $0x0,(%r8)	4961	0		LOCAL	
+__ipv6_addr_type	drivers/net/vxlan.o	vxlan_config_validate	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/ipv6.h	383	callq  49bd <vxlan_config_validate+0x18d>	49b8	0		EXT	
+__ipv6_addr_type	drivers/net/vxlan.o	vxlan_config_validate	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/ipv6.h	383	callq  49c9 <vxlan_config_validate+0x199>	49c4	0		EXT	
+__msg.66475	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3224	movq   $0x0,(%r8)	4a09	0		LOCAL	
+__msg.66485	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3261	movq   $0x0,(%r8)	4a3e	0		LOCAL	
+__dev_get_by_index	drivers/net/vxlan.o	vxlan_config_validate	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3232	callq  4a63 <vxlan_config_validate+0x233>	4a5e	0		EXT	
+__msg.66481	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3243	movq   $0x0,(%r8)	4aa1	0		LOCAL	
+__msg.66500	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3296	movq   $0x0,(%r8)	4b33	0		LOCAL	
+__msg.66478	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3234	movq   $0x0,(%r8)	4b6d	0		LOCAL	
+vxlan_port	drivers/net/vxlan.o	vxlan_config_validate	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3274	movzwl 0x0(%rip),%eax	4b79	0		LOCAL	
+__msg.66473	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3213	movq   $0x0,(%r8)	4ba7	0		LOCAL	
+__msg.66471	drivers/net/vxlan.o	vxlan_config_validate	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3204	movq   $0x0,(%r8)	4bc1	0		LOCAL	
+__fentry__	drivers/net/vxlan.o	vxlan_changelink	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3663	callq  4be5 <vxlan_changelink+0x5>	4be0	0		EXT	
+_raw_spin_lock_bh	drivers/net/vxlan.o	vxlan_changelink	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	315	callq  4d93 <vxlan_changelink+0x1b3>	4d8e	0		EXT	
+all_zeros_mac	drivers/net/vxlan.o	vxlan_changelink	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3694	mov    $0x0,%rsi	4dd9	0		LOCAL	
+_raw_spin_unlock_bh	drivers/net/vxlan.o	vxlan_changelink	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	355	callq  4e2e <vxlan_changelink+0x24e>	4e29	0		EXT	
+_raw_spin_lock_bh	drivers/net/vxlan.o	vxlan_changelink	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	315	callq  4e48 <vxlan_changelink+0x268>	4e43	0		EXT	
+all_zeros_mac	drivers/net/vxlan.o	vxlan_changelink	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3686	mov    $0x0,%rsi	4ea3	0		LOCAL	
+_raw_spin_unlock_bh	drivers/net/vxlan.o	vxlan_changelink	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	355	callq  4efa <vxlan_changelink+0x31a>	4ef5	0		EXT	
+_raw_spin_lock_bh	drivers/net/vxlan.o	vxlan_changelink	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/spinlock.h	315	callq  4f33 <vxlan_changelink+0x353>	4f2e	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_changelink	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3712	callq  4f3d <vxlan_changelink+0x35d>	4f38	0		EXT	
+__fentry__	drivers/net/vxlan.o	__vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3381	callq  4f45 <__vxlan_dev_create+0x5>	4f40	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	__vxlan_dev_create	.text	LOAD	R_X86_64_PC32	/work/cz/./include/net/netns/generic.h	46	mov    0x0(%rip),%edx	4f6c	0		LOCAL	
+vxlan_ethtool_ops	drivers/net/vxlan.o	__vxlan_dev_create	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3391	movq   $0x0,0x200(%rbx)	4fe3	0		LOCAL	
+all_zeros_mac	drivers/net/vxlan.o	__vxlan_dev_create	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3395	mov    $0x0,%rsi	5022	0		LOCAL	
+register_netdevice	drivers/net/vxlan.o	__vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3407	callq  5051 <__vxlan_dev_create+0x111>	504c	0		EXT	
+rtnl_configure_link	drivers/net/vxlan.o	__vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3411	callq  5097 <__vxlan_dev_create+0x157>	5092	0		EXT	
+unregister_netdevice_queue	drivers/net/vxlan.o	__vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/netdevice.h	2555	callq  50f0 <__vxlan_dev_create+0x1b0>	50eb	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	__vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3427	callq  50fd <__vxlan_dev_create+0x1bd>	50f8	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_newlink	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3649	callq  5105 <vxlan_newlink+0x5>	5100	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_newlink	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3658	callq  517a <vxlan_newlink+0x7a>	5175	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3896	callq  5185 <vxlan_dev_create+0x5>	5180	0		EXT	
+vxlan_link_ops	drivers/net/vxlan.o	vxlan_dev_create	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	3903	mov    $0x0,%rcx	51bf	0		LOCAL	
+rtnl_create_link	drivers/net/vxlan.o	vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3903	callq  51ce <vxlan_dev_create+0x4e>	51c9	0		EXT	
+rtnl_configure_link	drivers/net/vxlan.o	vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3914	callq  51f7 <vxlan_dev_create+0x77>	51f2	0		EXT	
+free_netdev	drivers/net/vxlan.o	vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3910	callq  5229 <vxlan_dev_create+0xa9>	5224	0		EXT	
+unregister_netdevice_many	drivers/net/vxlan.o	vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3919	callq  5260 <vxlan_dev_create+0xe0>	525b	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_dev_create	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	3924	callq  526e <vxlan_dev_create+0xee>	5269	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_encap_bypass.isra.51	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2161	callq  5275 <vxlan_encap_bypass.isra.51+0x5>	5270	0		EXT	
+this_cpu_off	drivers/net/vxlan.o	vxlan_encap_bypass.isra.51	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2170	add    %gs:0x0(%rip),%r12	52b9	0		EXT	
+this_cpu_off	drivers/net/vxlan.o	vxlan_encap_bypass.isra.51	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2171	add    %gs:0x0(%rip),%r13	52cc	0		EXT	
+in6addr_loopback	drivers/net/vxlan.o	vxlan_encap_bypass.isra.51	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2182	mov    0x0(%rip),%rax	5333	0		EXT	
+in6addr_loopback	drivers/net/vxlan.o	vxlan_encap_bypass.isra.51	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2182	mov    0x0(%rip),%rdx	5345	8		EXT	
+netif_rx	drivers/net/vxlan.o	vxlan_encap_bypass.isra.51	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2196	callq  5372 <vxlan_encap_bypass.isra.51+0x102>	536d	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_encap_bypass.isra.51	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2204	callq  53f3 <vxlan_encap_bypass.isra.51+0x183>	53ee	0		EXT	
+__fentry__	drivers/net/vxlan.o	encap_bypass_if_local	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2212	callq  5405 <encap_bypass_if_local+0x5>	5400	0		EXT	
+dst_release	drivers/net/vxlan.o	encap_bypass_if_local	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2225	callq  5455 <encap_bypass_if_local+0x55>	5450	0		EXT	
+kfree_skb	drivers/net/vxlan.o	encap_bypass_if_local	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2231	callq  54bf <encap_bypass_if_local+0xbf>	54ba	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2245	callq  54d5 <vxlan_xmit_one+0x5>	54d0	0		EXT	
+consume_skb	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2431	callq  559c <vxlan_xmit_one+0xcc>	5597	0		EXT	
+__x86_indirect_thunk_rax	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/dst.h	210	callq  5832 <vxlan_xmit_one+0x362>	582d	0		EXT	
+__x86_indirect_thunk_r8	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/dst.h	513	callq  5857 <vxlan_xmit_one+0x387>	5852	0		EXT	
+skb_scrub_packet	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2413	callq  589a <vxlan_xmit_one+0x3ca>	5895	0		EXT	
+dst_release	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2440	callq  58ed <vxlan_xmit_one+0x41d>	58e8	0		EXT	
+kfree_skb	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2443	callq  58fd <vxlan_xmit_one+0x42d>	58f8	0		EXT	
+__x86_indirect_thunk_rax	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/dst.h	210	callq  5aef <vxlan_xmit_one+0x61f>	5aea	0		EXT	
+__x86_indirect_thunk_r8	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/dst.h	513	callq  5b14 <vxlan_xmit_one+0x644>	5b0f	0		EXT	
+udp_tunnel_xmit_skb	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2377	callq  5bf2 <vxlan_xmit_one+0x722>	5bed	0		EXT	
+__skb_get_hash	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	1228	callq  5c18 <vxlan_xmit_one+0x748>	5c13	0		EXT	
+inet_get_local_port_range	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/udp.h	221	callq  5c5a <vxlan_xmit_one+0x78a>	5c55	0		EXT	
+udp_tunnel6_xmit_skb	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2419	callq  5cc7 <vxlan_xmit_one+0x7f7>	5cc2	0		EXT	
+ip6_dst_hoplimit	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2412	callq  5d2d <vxlan_xmit_one+0x85d>	5d28	0		EXT	
+__warned.66017	drivers/net/vxlan.o	vxlan_xmit_one	.text	LOAD_GUARD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2302	cmpb   $0x0,0x0(%rip)	5d45	0		LOCAL	cmp_mem
+__warned.66017	drivers/net/vxlan.o	vxlan_xmit_one	.text	STORE	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2302	movb   $0x1,0x0(%rip)	5d5c	0		LOCAL	
+__warn_printk	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2302	callq  5d68 <vxlan_xmit_one+0x898>	5d63	0		EXT	
+dst_release	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/route.h	239	callq  5f7a <vxlan_xmit_one+0xaaa>	5f75	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_xmit_one	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2346	mov    $0x0,%rdi	6017	112		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2346	callq  6027 <vxlan_xmit_one+0xb57>	6022	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_xmit_one	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2444	callq  6031 <vxlan_xmit_one+0xb61>	602c	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_fill_metadata_dst	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2744	callq  6045 <vxlan_fill_metadata_dst+0x5>	6040	0		EXT	
+dst_release	drivers/net/vxlan.o	vxlan_fill_metadata_dst	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2775	callq  6170 <vxlan_fill_metadata_dst+0x130>	616b	0		EXT	
+__skb_get_hash	drivers/net/vxlan.o	vxlan_fill_metadata_dst	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	1228	callq  61de <vxlan_fill_metadata_dst+0x19e>	61d9	0		EXT	
+inet_get_local_port_range	drivers/net/vxlan.o	vxlan_fill_metadata_dst	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/udp.h	221	callq  62d4 <vxlan_fill_metadata_dst+0x294>	62cf	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_fill_metadata_dst	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2783	callq  62f6 <vxlan_fill_metadata_dst+0x2b6>	62f1	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1527	callq  6305 <vxlan_rcv+0x5>	6300	0		EXT	
+kfree_skb	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1644	callq  6381 <vxlan_rcv+0x81>	637c	0		EXT	
+CSWTCH.442	drivers/net/vxlan.o	vxlan_rcv	.text	LOAD	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	1457	movzwl 0x0(%rax,%rax,1),%edx	643d	0		LOCAL	reg_test
+__verbose	drivers/net/vxlan.o	vxlan_rcv	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	1546	mov    $0x0,%rdi	647b	392		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1546	callq  6489 <vxlan_rcv+0x189>	6484	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  64a6 <vxlan_rcv+0x1a6>	64a1	0		EXT	
+__iptunnel_pull_header	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1574	callq  64e5 <vxlan_rcv+0x1e5>	64e0	0		EXT	
+this_cpu_off	drivers/net/vxlan.o	vxlan_rcv	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1633	add    %gs:0x0(%rip),%rax	65c2	0		EXT	
+gro_cells_receive	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1639	callq  65e7 <vxlan_rcv+0x2e7>	65e2	0		EXT	
+udp_tun_rx_dst	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1581	callq  6617 <vxlan_rcv+0x317>	6612	0		EXT	
+csum_partial	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/checksum.h	170	callq  66f1 <vxlan_rcv+0x3f1>	66ec	0		EXT	
+eth_type_trans	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1476	callq  67f5 <vxlan_rcv+0x4f5>	67f0	0		EXT	
+log_ecn_error	drivers/net/vxlan.o	vxlan_rcv	.text	LOAD_GUARD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1513	cmpb   $0x0,0x0(%rip)	697a	0		LOCAL	cmp_mem
+net_ratelimit	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1519	callq  699c <vxlan_rcv+0x69c>	6997	0		EXT	
+csum_partial	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	3070	callq  6afa <vxlan_rcv+0x7fa>	6af5	0		EXT	
+log_ecn_error	drivers/net/vxlan.o	vxlan_rcv	.text	LOAD_GUARD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1513	cmpb   $0x0,0x0(%rip)	6b85	0		LOCAL	cmp_mem
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1646	callq  6ba2 <vxlan_rcv+0x8a2>	6b9d	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  6bd5 <vxlan_rcv+0x8d5>	6bd0	0		EXT	
+__skb_checksum_complete	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	3789	callq  6c88 <vxlan_rcv+0x988>	6c83	0		EXT	
+net_ratelimit	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1515	callq  6d51 <vxlan_rcv+0xa51>	6d4c	0		EXT	
+printk	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1515	callq  6d74 <vxlan_rcv+0xa74>	6d6f	0		EXT	
+csum_partial	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	3070	callq  6da3 <vxlan_rcv+0xaa3>	6d9e	0		EXT	
+printk	drivers/net/vxlan.o	vxlan_rcv	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1519	callq  6def <vxlan_rcv+0xaef>	6dea	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_gro_receive	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	736	callq  6e05 <vxlan_gro_receive+0x5>	6e00	0		EXT	
+csum_partial	drivers/net/vxlan.o	vxlan_gro_receive	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/netdevice.h	2632	callq  6e9a <vxlan_gro_receive+0x9a>	6e95	0		EXT	
+eth_gro_receive	drivers/net/vxlan.o	vxlan_gro_receive	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/netdevice.h	2268	callq  6f32 <vxlan_gro_receive+0x132>	6f2d	0		EXT	
+csum_partial	drivers/net/vxlan.o	vxlan_gro_receive	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/checksum.h	170	callq  704d <vxlan_gro_receive+0x24d>	7048	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	vxlan_gro_receive	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  70e1 <vxlan_gro_receive+0x2e1>	70dc	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	vxlan_gro_receive	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  71a0 <vxlan_gro_receive+0x3a0>	719b	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	vxlan_gro_receive	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  71d2 <vxlan_gro_receive+0x3d2>	71cd	0		EXT	
+__fentry__	drivers/net/vxlan.o	route_shortcircuit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1884	callq  71f5 <route_shortcircuit+0x5>	71f0	0		EXT	
+ipv6_stub	drivers/net/vxlan.o	route_shortcircuit	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1921	mov    0x0(%rip),%rax	7299	0		EXT	
+neigh_lookup	drivers/net/vxlan.o	route_shortcircuit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1921	callq  72b4 <route_shortcircuit+0xc4>	72af	0		EXT	
+neigh_destroy	drivers/net/vxlan.o	route_shortcircuit	.text	CALL	R_X86_64_PC32	/work/cz/./include/net/neighbour.h	417	callq  7394 <route_shortcircuit+0x1a4>	738f	0		EXT	
+arp_tbl	drivers/net/vxlan.o	route_shortcircuit	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	1900	mov    $0x0,%rdi	73bc	0		EXT	
+neigh_lookup	drivers/net/vxlan.o	route_shortcircuit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1900	callq  73d3 <route_shortcircuit+0x1e3>	73ce	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	route_shortcircuit	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  7502 <route_shortcircuit+0x312>	74fd	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	route_shortcircuit	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  752f <route_shortcircuit+0x33f>	752a	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	route_shortcircuit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1953	callq  75b0 <vxlan_xmit>	75ab	0		EXT	
+__fentry__	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2453	callq  75b5 <vxlan_xmit+0x5>	75b0	0		EXT	
+kfree_skb	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2504	callq  7621 <vxlan_xmit+0x71>	761c	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_xmit	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	2500	mov    $0x0,%rdi	780b	56		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2500	callq  7817 <vxlan_xmit+0x267>	7812	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_xmit	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	630	mov    0x0(%rip),%rax	7879	0		EXT	
+skb_clone	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2543	callq  78e4 <vxlan_xmit+0x334>	78df	0		EXT	
+ipv6_stub	drivers/net/vxlan.o	vxlan_xmit	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1839	mov    0x0(%rip),%rax	79b0	0		EXT	
+neigh_lookup	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1839	callq  79c8 <vxlan_xmit+0x418>	79c3	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_xmit	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	630	mov    0x0(%rip),%rdx	7a09	0		EXT	
+__alloc_skb	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	987	callq  7a9d <vxlan_xmit+0x4ed>	7a98	0		EXT	
+skb_push	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1755	callq  7afb <vxlan_xmit+0x54b>	7af6	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_xmit	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	250	mov    $0x0,%rdi	7ba4	672		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	250	callq  7bb0 <vxlan_xmit+0x600>	7bab	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_xmit	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	229	mov    $0x0,%rdi	7bdb	728		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	229	callq  7be7 <vxlan_xmit+0x637>	7be2	0		EXT	
+__verbose	drivers/net/vxlan.o	vxlan_xmit	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	220	mov    $0x0,%rdi	7bfa	784		EXT	
+__dynamic_netdev_dbg	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	220	callq  7c2e <vxlan_xmit+0x67e>	7c29	0		EXT	
+arp_tbl	drivers/net/vxlan.o	vxlan_xmit	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	1684	mov    $0x0,%rdi	7d07	0		EXT	
+neigh_lookup	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1684	callq  7d13 <vxlan_xmit+0x763>	7d0e	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_xmit	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	630	mov    0x0(%rip),%rdx	7d68	0		EXT	
+arp_create	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1702	callq  7db3 <vxlan_xmit+0x803>	7dae	0		EXT	
+netif_rx_ni	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1715	callq  7e2e <vxlan_xmit+0x87e>	7e29	0		EXT	
+consume_skb	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1878	callq  7e43 <vxlan_xmit+0x893>	7e3e	0		EXT	
+jiffies	drivers/net/vxlan.o	vxlan_xmit	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	630	mov    0x0(%rip),%rax	7ebe	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  7ef4 <vxlan_xmit+0x944>	7eef	0		EXT	
+all_zeros_mac	drivers/net/vxlan.o	vxlan_xmit	.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	628	mov    $0x0,%rsi	7f19	0		LOCAL	
+jiffies	drivers/net/vxlan.o	vxlan_xmit	.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	630	mov    0x0(%rip),%rax	7f30	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  7f86 <vxlan_xmit+0x9d6>	7f81	0		EXT	
+__stack_chk_fail	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	2553	callq  7fa9 <vxlan_xmit+0x9f9>	7fa4	0		EXT	
+__pskb_pull_tail	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2110	callq  7fc3 <vxlan_xmit+0xa13>	7fbe	0		EXT	
+skb_pull	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1776	callq  80a4 <vxlan_xmit+0xaf4>	809f	0		EXT	
+skb_put	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1778	callq  80c6 <vxlan_xmit+0xb16>	80c1	0		EXT	
+skb_pull	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1791	callq  8161 <vxlan_xmit+0xbb1>	815c	0		EXT	
+skb_put	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/./include/linux/skbuff.h	2045	callq  8183 <vxlan_xmit+0xbd3>	817e	0		EXT	
+csum_partial	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1805	callq  8205 <vxlan_xmit+0xc55>	8200	0		EXT	
+csum_ipv6_magic	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1805	callq  821f <vxlan_xmit+0xc6f>	821a	0		EXT	
+skb_push	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1811	callq  823f <vxlan_xmit+0xc8f>	823a	0		EXT	
+netif_rx_ni	drivers/net/vxlan.o	vxlan_xmit	.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	1865	callq  8269 <vxlan_xmit+0xcb9>	8264	0		EXT	
+__fentry__	drivers/net/vxlan.o	init_module	.init.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4048	callq  5 <init_module+0x5>	0	0		EXT	
+vxlan_salt	drivers/net/vxlan.o	init_module	.init.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4051	mov    $0x0,%rdi	b	0		LOCAL	
+get_random_bytes	drivers/net/vxlan.o	init_module	.init.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4051	callq  1b <init_module+0x1b>	16	0		EXT	
+vxlan_net_ops	drivers/net/vxlan.o	init_module	.init.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4053	mov    $0x0,%rdi	1b	0		LOCAL	
+register_pernet_subsys	drivers/net/vxlan.o	init_module	.init.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4053	callq  27 <init_module+0x27>	22	0		EXT	
+vxlan_notifier_block	drivers/net/vxlan.o	init_module	.init.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4057	mov    $0x0,%rdi	2d	0		LOCAL	
+register_netdevice_notifier	drivers/net/vxlan.o	init_module	.init.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4057	callq  39 <init_module+0x39>	34	0		EXT	
+vxlan_link_ops	drivers/net/vxlan.o	init_module	.init.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4061	mov    $0x0,%rdi	3f	0		LOCAL	
+rtnl_link_register	drivers/net/vxlan.o	init_module	.init.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4061	callq  4b <init_module+0x4b>	46	0		EXT	
+vxlan_fan_sysctls	drivers/net/vxlan.o	init_module	.init.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4066	mov    $0x0,%rdx	51	0		LOCAL	
+init_net	drivers/net/vxlan.o	init_module	.init.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4066	mov    $0x0,%rdi	5f	0		EXT	
+register_net_sysctl	drivers/net/vxlan.o	init_module	.init.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4066	callq  6b <init_module+0x6b>	66	0		EXT	
+vxlan_fan_header	drivers/net/vxlan.o	init_module	.init.text	STORE	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4066	mov    %rax,0x0(%rip)	6e	0		LOCAL	
+vxlan_link_ops	drivers/net/vxlan.o	init_module	.init.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4077	mov    $0x0,%rdi	77	0		LOCAL	
+rtnl_link_unregister	drivers/net/vxlan.o	init_module	.init.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4077	callq  88 <init_module+0x88>	83	0		EXT	
+vxlan_notifier_block	drivers/net/vxlan.o	init_module	.init.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4080	mov    $0x0,%rdi	88	0		LOCAL	
+unregister_netdevice_notifier	drivers/net/vxlan.o	init_module	.init.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4080	callq  94 <init_module+0x94>	8f	0		EXT	
+vxlan_net_ops	drivers/net/vxlan.o	init_module	.init.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4082	mov    $0x0,%rdi	94	0		LOCAL	
+unregister_pernet_subsys	drivers/net/vxlan.o	init_module	.init.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4082	callq  a0 <init_module+0xa0>	9b	0		EXT	
+vxlan_fan_header	drivers/net/vxlan.o	cleanup_module	.exit.text	LOAD	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4091	mov    0x0(%rip),%rdi	1	0		LOCAL	
+unregister_net_sysctl_table	drivers/net/vxlan.o	cleanup_module	.exit.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4091	callq  10 <cleanup_module+0x10>	b	0		EXT	
+vxlan_link_ops	drivers/net/vxlan.o	cleanup_module	.exit.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4093	mov    $0x0,%rdi	10	0		LOCAL	
+rtnl_link_unregister	drivers/net/vxlan.o	cleanup_module	.exit.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4093	callq  1c <cleanup_module+0x1c>	17	0		EXT	
+vxlan_notifier_block	drivers/net/vxlan.o	cleanup_module	.exit.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4094	mov    $0x0,%rdi	1c	0		LOCAL	
+unregister_netdevice_notifier	drivers/net/vxlan.o	cleanup_module	.exit.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4094	callq  28 <cleanup_module+0x28>	23	0		EXT	
+vxlan_net_ops	drivers/net/vxlan.o	cleanup_module	.exit.text	ADDR	R_X86_64_32S	/work/cz/drivers/net/vxlan.c	4095	mov    $0x0,%rdi	28	0		LOCAL	
+unregister_pernet_subsys	drivers/net/vxlan.o	cleanup_module	.exit.text	CALL	R_X86_64_PC32	/work/cz/drivers/net/vxlan.c	4095	callq  34 <cleanup_module+0x34>	2f	0		EXT	
+vxlan_net_id	drivers/net/vxlan.o	vxlan_net_ops	.data	DATAREF	R_X86_64_64		0		28	0		LOCAL	
+vxlan_fan_version	drivers/net/vxlan.o	vxlan_fan_sysctls	.data	DATAREF	R_X86_64_64		0		48	0		LOCAL	
+proc_dointvec	drivers/net/vxlan.o	vxlan_fan_sysctls	.data	DATAREF	R_X86_64_64		0		60	0		EXT	
+ethtool_op_get_link	drivers/net/vxlan.o	vxlan_ethtool_ops	.rodata	DATAREF	R_X86_64_64		0		590	0		EXT	
+ip_tunnel_get_stats64	drivers/net/vxlan.o	vxlan_netdev_raw_ops	.rodata	DATAREF	R_X86_64_64		0		9c0	0		EXT	
+eth_mac_addr	drivers/net/vxlan.o	vxlan_netdev_ether_ops	.rodata	DATAREF	R_X86_64_64		0		be8	0		EXT	
+eth_validate_addr	drivers/net/vxlan.o	vxlan_netdev_ether_ops	.rodata	DATAREF	R_X86_64_64		0		bf0	0		EXT	
+ip_tunnel_get_stats64	drivers/net/vxlan.o	vxlan_netdev_ether_ops	.rodata	DATAREF	R_X86_64_64		0		c20	0		EXT	
+vxlan_policy	drivers/net/vxlan.o	vxlan_link_ops	.data..read_mostly	DATAREF	R_X86_64_64		0		50	0		LOCAL	

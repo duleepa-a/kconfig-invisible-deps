@@ -1,0 +1,12 @@
+{
+  "audit_rows": 23,
+  "distinct_reader_pairs": 15,
+  "defended_rows": 20,
+  "uncertain_rows": 3,
+  "historical_verdict_rows_preserved": 46,
+  "frozen_november_checksums_verified": 106,
+  "vxlan_exact_reader_found": true,
+  "base_config_unchanged": true,
+  "all_control_commands_passed": true,
+  "new_annotated_rows": 758
+}

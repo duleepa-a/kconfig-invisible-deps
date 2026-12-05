@@ -1,0 +1,2 @@
+  DESCEND  objtool
+  CALL    scripts/checksyscalls.sh

@@ -1,0 +1,122 @@
+[
+  {
+    "symbol": "ipv6_stub",
+    "reader_func_match": "br_do_suppress_nd",
+    "verdict": "UNCERTAIN",
+    "mechanism": "partial fallback; runtime-disable reachability unresolved",
+    "reason": "The default ipv6_stub is non-NULL but omits nd_tbl. br_do_suppress_nd passes this field to neigh_lookup without checking it. IPV6=n removes the reader and BRIDGE depends on IPV6 || IPV6=n, but inet6_init exits before installing the real table when ipv6.disable=1. A complete caller/packet trace or runtime witness for this path is still needed.",
+    "evidence": ["net/bridge/br_arp_nd_proxy.c:225", "net/bridge/br_arp_nd_proxy.c:384", "net/bridge/br_arp_nd_proxy.c:436", "net/bridge/Kconfig:9", "net/ipv6/addrconf_core.c:171", "net/ipv6/af_inet6.c:918"]
+  },
+  {
+    "symbol": "ipv6_stub",
+    "reader_func_match": "bpf_ipv6_fib_lookup",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "checked failure from initialized fallback methods",
+    "reason": "Without inet6_init the default table provides fib6_get_table and fib6_lookup implementations returning NULL. The direct branch checks tb and the other branch checks f6i with IS_ERR_OR_NULL, returning before the later nd_tbl use. There is also an earlier inet6-device/forwarding check. Verdict concerns removal or absence of this writer, not concurrent initialization races.",
+    "evidence": ["net/ipv6/addrconf_core.c:137", "net/ipv6/addrconf_core.c:149", "net/ipv6/addrconf_core.c:171", "net/core/filter.c:4314", "net/core/filter.c:4341", "net/core/filter.c:4355", "net/core/filter.c:4398"]
+  },
+  {
+    "symbol": "ipv6_stub",
+    "reader_func_match": "setup_udp_tunnel_sock",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "IPv6 socket prerequisite and compile-time guard",
+    "reason": "The inlined udp_tunnel_encap_enable dereference is compiled only with IPV6 enabled and runs only for a PF_INET6 socket. With IPv6 absent or administratively disabled before socket-family registration, creating that socket fails. IPv4 sockets take udp_encap_enable instead. This addresses provider absence; concurrency during IPv6 initialization is outside this verdict.",
+    "evidence": ["include/net/udp_tunnel.h:166", "net/ipv4/udp_tunnel.c:75", "net/ipv6/ip6_udp_tunnel.c:22", "net/ipv6/af_inet6.c:918", "net/ipv6/af_inet6.c:953"]
+  },
+  {
+    "symbol": "ipv6_stub",
+    "reader_func_match": "tipc_udp_xmit.isra.16",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "error-returning default route lookup",
+    "reason": "The default ipv6_dst_lookup returns -EAFNOSUPPORT. tipc_udp_xmit tests err immediately and jumps to tx_error before using ndst; IPv4 uses a separate path. The constant-propagation suffix is the exact ELF reader name in this build.",
+    "evidence": ["net/ipv6/addrconf_core.c:130", "net/ipv6/addrconf_core.c:171", "net/tipc/udp_media.c:184", "net/tipc/udp_media.c:193", "net/tipc/udp_media.c:206"]
+  },
+  {
+    "symbol": "ipv6_stub",
+    "reader_func_match": "tipc_udp_enable",
+    "verdict": "UNCERTAIN",
+    "mechanism": "mixed-family setup not ruled out",
+    "reason": "enable_mcast is inlined into this reader and calls ipv6_sock_mc_join, which the default stub leaves NULL. Local address family determines socket creation while remote family chooses multicast handling; the inspected parser/enable path has no equality check between the two. Same-family IPv6 setup requires successful IPv6 socket creation, but IPv4-local/IPv6-remote setup and its dependencies have not been validated end to end. Do not infer safety from socket creation alone.",
+    "evidence": ["net/ipv6/addrconf_core.c:171", "net/tipc/udp_media.c:383", "net/tipc/udp_media.c:562", "net/tipc/udp_media.c:674", "net/tipc/udp_media.c:699", "net/tipc/udp_media.c:730", "net/tipc/udp_media.c:744"]
+  },
+  {
+    "symbol": "ipv6_stub",
+    "reader_func_match": "mpls_nh_assign_dev",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "checked NULL and error-returning fallback",
+    "reason": "The inlined inet6_fib_lookup_dev rejects a NULL outer pointer and checks the result of ipv6_dst_lookup before using dst. The initialized fallback returns -EAFNOSUPPORT; the IPV6-disabled source branch also returns this error.",
+    "evidence": ["net/mpls/af_mpls.c:614", "net/mpls/af_mpls.c:623", "net/mpls/af_mpls.c:628", "net/mpls/af_mpls.c:638", "net/ipv6/addrconf_core.c:130"]
+  },
+  {
+    "symbol": "ipv6_bpf_stub",
+    "reader_func_match": "bpf_bind",
+    "verdict": "UNCERTAIN",
+    "mechanism": "comment's IPv6-only assumption not established",
+    "reason": "The stub is zero-initialized and bpf_bind dispatches using the supplied sockaddr family, without checking the pointer. Its comment assumes an IPv6 connect hook, but sock_addr_func_proto permits BPF_FUNC_bind from both IPv4 and IPv6 connect hooks, and the address argument is ARG_PTR_TO_MEM. An IPv4 attachment supplying AF_INET6 deserves a targeted verifier/runtime check; this audit does not claim a confirmed crash or new vulnerability.",
+    "evidence": ["net/core/filter.c:4080", "net/core/filter.c:4100", "net/core/filter.c:4106", "net/core/filter.c:4117", "net/core/filter.c:4790", "net/ipv4/tcp_ipv4.c:197", "net/ipv6/af_inet6.c:1063"]
+  },
+  {
+    "symbol": "__fib6_flush_trees",
+    "reader_func_match": "xfrm_policy_insert",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "NULL-checked optional callback",
+    "reason": "xfrm_policy_insert calls rt_genid_bump_ipv6; the inline wrapper checks __fib6_flush_trees before invoking it. An absent IPv6 writer leaves a valid no-op.",
+    "evidence": ["net/xfrm/xfrm_policy.c:778", "include/net/net_namespace.h:410"]
+  },
+  {
+    "symbol": "__fib6_flush_trees",
+    "reader_func_match": "__ipv6_ifa_notify",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "NULL-checked callback and shared IPv6 build unit",
+    "reason": "The call at addrconf.c:5709 uses the NULL-checking rt_genid_bump_ipv6 wrapper. Reader addrconf.o and writer ip6_fib.o are also members of the same ipv6 composite object.",
+    "evidence": ["net/ipv6/addrconf.c:5709", "include/net/net_namespace.h:410", "net/ipv6/Makefile:6", "net/ipv6/Makefile:8"]
+  },
+  {
+    "symbol": "__fib6_flush_trees",
+    "reader_func_match": "add_addr",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "NULL-checked callback and shared IPv6 build unit",
+    "reason": "The call at addrconf.c:3034 uses the NULL-checking rt_genid_bump_ipv6 wrapper. Reader addrconf.o and writer ip6_fib.o belong to the same ipv6 composite object.",
+    "evidence": ["net/ipv6/addrconf.c:3034", "include/net/net_namespace.h:410", "net/ipv6/Makefile:8"]
+  },
+  {
+    "symbol": "__fib6_flush_trees",
+    "reader_func_match": "addrconf_dad_completed",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "NULL-checked callback and shared IPv6 build unit",
+    "reason": "The call at addrconf.c:4152 uses the NULL-checking rt_genid_bump_ipv6 wrapper. Reader addrconf.o and writer ip6_fib.o belong to the same ipv6 composite object.",
+    "evidence": ["net/ipv6/addrconf.c:4152", "include/net/net_namespace.h:410", "net/ipv6/Makefile:8"]
+  },
+  {
+    "symbol": "node_states",
+    "reader_func_match": "ovs_flow_alloc",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "initialized state query with allocation fallback",
+    "reason": "The reader tests node_online(0) and chooses 0 or NUMA_NO_NODE for allocation; allocation failure is checked. N_ONLINE has a static node-zero initializer, independent of MEMORY_HOTPLUG. The four candidate writers update state for hotplug operations rather than supply the only initialization.",
+    "evidence": ["mm/page_alloc.c:111", "include/linux/nodemask.h:510", "net/openvswitch/flow_table.c:79", "net/openvswitch/flow_table.c:93"]
+  },
+  {
+    "symbol": "node_states",
+    "reader_func_match": "pktgen_if_write",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "different array element and valid static default",
+    "reason": "pktgen_if_write queries node_possible(value), which reads N_POSSIBLE, initialized to NODE_MASK_ALL. The selected hotplug writers alter online or memory states, not this element. The query selects either acceptance or an error response rather than dereferencing uninitialized state.",
+    "evidence": ["mm/page_alloc.c:112", "include/linux/nodemask.h:511", "net/core/pktgen.c:1158", "mm/memory_hotplug.c:754", "mm/memory_hotplug.c:1081", "mm/memory_hotplug.c:1883"]
+  },
+  {
+    "symbol": "netlabel_mgmt_protocount",
+    "reader_func_match": "netlbl_enabled",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "initialized optional-protocol counter",
+    "reason": "ATOMIC_INIT(0) represents no configured labeled protocols. netlbl_enabled returns whether the counter is positive. CALIPSO add/remove update it only after successful changes; CIPSOv4 and unlabeled mappings have other writers. Omitting CALIPSO is not missing initialization.",
+    "evidence": ["net/netlabel/netlabel_mgmt.c:53", "net/netlabel/netlabel_kapi.c:949", "net/netlabel/netlabel_kapi.c:964", "net/netlabel/netlabel_calipso.c:128", "net/netlabel/netlabel_calipso.c:309", "net/netlabel/netlabel_cipso_v4.c:436", "net/netlabel/netlabel_unlabeled.c:449"]
+  },
+  {
+    "symbol": "iptun_encaps",
+    "reader_func_match": "sit_tunnel_xmit",
+    "verdict": "NOT_A_BUG",
+    "mechanism": "checked optional registration table and callback",
+    "reason": "The inlined ip_tunnel_encap returns zero for NONE, rejects out-of-range types, then checks both ops and ops->build_header under RCU. A missing registration returns -EINVAL; sit_tunnel_xmit handles a negative return via tx_error. Both add and delete writers are optional registration changes.",
+    "evidence": ["include/net/ip_tunnels.h:377", "include/net/ip_tunnels.h:390", "net/ipv6/sit.c:983", "net/ipv4/ip_tunnel.c:449", "net/ipv4/ip_tunnel.c:461"]
+  }
+]

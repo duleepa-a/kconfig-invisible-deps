@@ -1,0 +1,3 @@
+1 object files found
+done: 77 global symbols, 481 reference sites, 0 unclassified instructions, 65 section-relative relocations unresolvable to an OBJECT symbol (dropped)
+  by access: ADDR=59, CALL=347, DATAREF=9, INDIRECT_CALL_READ=8, LOAD=52, LOAD_GUARD=4, STORE=2
