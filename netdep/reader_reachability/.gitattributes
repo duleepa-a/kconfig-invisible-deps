@@ -1,0 +1,5 @@
+*.c text eol=lf
+*.patch text eol=lf
+*.sh text eol=lf
+README.md text eol=lf
+init text eol=lf

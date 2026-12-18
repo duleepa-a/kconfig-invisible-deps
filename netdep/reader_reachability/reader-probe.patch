@@ -1,0 +1,36 @@
+diff --git a/net/bridge/br_arp_nd_proxy.c b/net/bridge/br_arp_nd_proxy.c
+--- a/net/bridge/br_arp_nd_proxy.c
++++ b/net/bridge/br_arp_nd_proxy.c
+@@ -436,1 +436,6 @@
+-	n = neigh_lookup(ipv6_stub->nd_tbl, &msg->target, vlandev);
++#ifdef COZART_READER_PROBE
++	pr_info("COZART_READER_PROBE: bridge br_do_suppress_nd reached; nd_tbl=%s; lookup skipped\n",
++		ipv6_stub && ipv6_stub->nd_tbl ? "present" : "missing");
++	return;
++#endif
++	n = neigh_lookup(ipv6_stub->nd_tbl, &msg->target, vlandev);
+diff --git a/net/core/filter.c b/net/core/filter.c
+--- a/net/core/filter.c
++++ b/net/core/filter.c
+@@ -4109,1 +4109,6 @@
+-		return ipv6_bpf_stub->inet6_bind(sk, addr, addr_len, true, false);
++#ifdef COZART_READER_PROBE
++		pr_info("COZART_READER_PROBE: bpf_bind AF_INET6 branch reached; ipv6_bpf_stub=%s; callback skipped\n",
++			ipv6_bpf_stub ? "present" : "missing");
++		return -EOPNOTSUPP;
++#endif
++		return ipv6_bpf_stub->inet6_bind(sk, addr, addr_len, true, false);
+diff --git a/net/tipc/udp_media.c b/net/tipc/udp_media.c
+--- a/net/tipc/udp_media.c
++++ b/net/tipc/udp_media.c
+@@ -395,2 +395,8 @@
+-		err = ipv6_stub->ipv6_sock_mc_join(sk, ub->ifindex,
+-						   &remote->ipv6);
++#ifdef COZART_READER_PROBE
++		pr_info("COZART_READER_PROBE: TIPC enable_mcast IPv6 branch reached; ipv6_sock_mc_join=%s; callback skipped\n",
++			ipv6_stub && ipv6_stub->ipv6_sock_mc_join ? "present" : "missing");
++		return -EOPNOTSUPP;
++#else
++		err = ipv6_stub->ipv6_sock_mc_join(sk, ub->ifindex,
++						   &remote->ipv6);
++#endif

@@ -1,0 +1,62 @@
+#!/bin/sh
+set -eu
+PATH=/sbin:/bin
+export PATH
+
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mount -t devtmpfs devtmpfs /dev
+mount -t cgroup2 none /sys/fs/cgroup
+mkdir /sys/fs/cgroup/reader-probe
+
+release=4.18.20-reader-probe
+modules=/lib/modules/$release
+insmod "$modules/net/llc/llc.ko"
+insmod "$modules/net/802/stp.ko"
+insmod "$modules/net/ipv4/udp_tunnel.ko"
+
+assert_ipv6_unloaded()
+{
+	if grep -q '^ipv6 ' /proc/modules; then
+		echo "FAIL: IPv6 module unexpectedly loaded"
+		exit 1
+	fi
+	echo "IPv6_MODULE_ABSENT"
+}
+
+assert_ipv6_unloaded
+if insmod "$modules/net/bridge/bridge.ko"; then
+	echo "FAIL: bridge module loaded without its IPv6 dependencies"
+	exit 1
+fi
+if ! dmesg | grep -q 'Unknown symbol ipv6_chk_addr'; then
+	echo "FAIL: Bridge did not fail on the expected IPv6 dependency"
+	exit 1
+fi
+echo "BRIDGE_BLOCKED_NO_IPV6_MODULE"
+assert_ipv6_unloaded
+
+if insmod "$modules/net/tipc/tipc.ko"; then
+	echo "FAIL: TIPC module loaded without its IPv6 dependencies"
+	exit 1
+fi
+if ! dmesg | grep -q 'Unknown symbol udp_sock_create6'; then
+	echo "FAIL: TIPC did not fail on the expected IPv6 dependency"
+	exit 1
+fi
+echo "TIPC_BLOCKED_NO_IPV6_MODULE"
+assert_ipv6_unloaded
+
+ifconfig lo up
+mkdir /sys/fs/cgroup/reader-probe/bpf
+echo $$ > /sys/fs/cgroup/reader-probe/bpf/cgroup.procs
+if ! bpf_bind_probe; then
+	echo "FAIL: BPF reader probe did not execute"
+	poweroff -f
+	exit 1
+fi
+assert_ipv6_unloaded
+
+dmesg | grep 'COZART_READER_PROBE:'
+echo "BPF_GUARDED_PROBE_REACHED"
+poweroff -f
