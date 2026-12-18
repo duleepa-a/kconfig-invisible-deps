@@ -764,16 +764,33 @@ analyses, rather than as a test of whether a dependency is real.
 
 \section{Stage 3 - Guard Classification (designed)}
 
-For each reader surviving Stage 2, a Clang AST pass determines whether a test of
-the variable dominates its use, that is, whether every path from function entry
-to the dereference passes through a check. The analysis follows the value through
-a local variable when the reader assigns the global before use, and through
-inline accessor functions. Each reader is classified as guarded, unguarded, or
-unclear, and unclear cases are reported rather than silently resolved.
+The first experiment will revisit manually reviewed readers with known guard
+outcomes, then apply the same method to the Stage 2 shortlist. For each reader,
+a Clang-based tool will parse its translation unit using the build flags and
+generated headers for the configuration under study. The abstract syntax tree
+identifies the value used at each dereference or indirect call. Clang's
+control-flow graph (CFG) records the branches that can lead to that use.
 
-The classifier will be calibrated on readers whose status has first been
-established by inspecting the source, so that its verdicts can be compared
-against a known answer before it is relied upon.
+The unit of analysis is a use site. A site is \emph{guarded} when every
+modelled path reaching it establishes the required condition on the same value,
+and that condition still holds at the use. For example, an early return on a
+null local pointer protects a later dereference of that local. A check on an
+operations-table pointer alone leaves its callback unchecked. The analysis
+must therefore distinguish the table access from the callback invocation and
+account for assignments between a check and a use.
+
+A site is \emph{unguarded} when a feasible path within the analysed function
+reaches the use without the required guard. Unresolved aliases, caller
+preconditions, unsupported build flags and uncertain path feasibility receive
+an \emph{unclear} verdict. A reader compiled out in the selected configuration
+is recorded separately. Each result will identify the configuration, function,
+source line, value used and the CFG branches supporting the verdict.
+
+Calibration will start with the four existing guard fixtures: a checked
+callback, an unchecked callback, a table-only check and a check of both table
+and callback. The first reportable result will be a comparison of the tool's
+per-site verdicts with those expected by source inspection, including any
+disagreements and their annotated graphs.
 
 \section{Stage 4 - Build-Time Safety Check (designed)}
 
@@ -928,8 +945,8 @@ confirmed when all of the following hold:
 \begin{enumerate}[leftmargin=*, label=\textbf{C\arabic*.}]
   \item the call graph contains a path from a kernel entry point to the reader
         that does not require the writer's initialisation path to have executed;
-  \item the Stage 3 guard analysis finds no test of the variable dominating the
-        read;
+  \item the Stage 3 guard analysis identifies an unguarded use site as
+        defined above;
   \item a KConfig solver reports that a configuration enabling the reader's
         option while disabling the writer's option is satisfiable.
 \end{enumerate}
@@ -1169,7 +1186,8 @@ Candidate set &
 Months 6--7 &
   Implement Stage 3 guard
   classification; fix confirmation criteria and denominator in writing &
-  Guard status for every reader of every candidate \\
+  Annotated control-flow graphs for calibration cases and per-site guard
+  verdicts for shortlisted readers \\
 \addlinespace
 Months 8--9 &
   Call graph with an external tool; KConfig satisfiability for each candidate;
