@@ -1,0 +1,15 @@
+{
+  "unit": "/Cozart/research/netdep/tests/audit_guard_cases.c",
+  "function": "audit_unguarded",
+  "callee": "audit_hook",
+  "out": "/work/guard_calibration_dec18_final/audit_unguarded.json",
+  "line": 15,
+  "clang": "clang-10",
+  "source": null,
+  "root": null,
+  "source_sha256": "119200b1ae90c4a93c4c96b1349823726286ccb0c07c02561982dfadc48788a3",
+  "clang_version": "clang version 10.0.0-4ubuntu1~18.04.2 \nTarget: x86_64-pc-linux-gnu\nThread model: posix\nInstalledDir: /usr/bin\n",
+  "cfg": "void audit_unguarded()\n [B2 (ENTRY)]\n   Succs (1): B1\n\n [B1]\n   1: audit_hook\n   2: [B1.1] (ImplicitCastExpr, LValueToRValue, void (*)(void))\n   3: [B1.2]()\n   Preds (1): B2\n   Succs (1): B0\n\n [B0 (EXIT)]\n   Preds (1): B1\n\n",
+  "diagnostics": "ANALYZE (Syntax): /tmp/tmpmo_m7o8d/audit_guard_cases.c audit_unguarded\nANALYZE (Path,  Inline_Regular): /tmp/tmpmo_m7o8d/audit_guard_cases.c audit_unguarded\n/tmp/tmpmo_m7o8d/audit_guard_cases.c:15:5: warning: Called function pointer is null (null dereference)\n    ({ __auto_type __netdep_fn = (audit_hook);\n    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmpmo_m7o8d/audit_guard_cases.c:16:18: warning: REACHABLE\nif (__netdep_fn) clang_analyzer_warnIfReached(); /* NETDEP_NONNULL */\n                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmpmo_m7o8d/audit_guard_cases.c:17:6: warning: REACHABLE\nelse clang_analyzer_warnIfReached(); /* NETDEP_NULL */\n     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n3 warnings generated.\n",
+  "verdict": "unguarded"
+}

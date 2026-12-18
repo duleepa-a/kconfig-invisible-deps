@@ -1,0 +1,15 @@
+{
+  "unit": "/Cozart/research/netdep/tests/audit_guard_cases.c",
+  "function": "audit_outer_only",
+  "callee": "ops->call",
+  "out": "/work/guard_calibration_dec18_final/audit_outer_only.json",
+  "line": 26,
+  "clang": "clang-10",
+  "source": null,
+  "root": null,
+  "source_sha256": "119200b1ae90c4a93c4c96b1349823726286ccb0c07c02561982dfadc48788a3",
+  "clang_version": "clang version 10.0.0-4ubuntu1~18.04.2 \nTarget: x86_64-pc-linux-gnu\nThread model: posix\nInstalledDir: /usr/bin\n",
+  "cfg": "void audit_outer_only()\n [B3 (ENTRY)]\n   Succs (1): B2\n\n [B1]\n   1: ops\n   2: [B1.1] (ImplicitCastExpr, LValueToRValue, struct audit_ops *)\n   3: [B1.2]->call\n   4: [B1.3] (ImplicitCastExpr, LValueToRValue, void (*)(void))\n   5: [B1.4]()\n   Preds (1): B2\n   Succs (1): B0\n\n [B2]\n   1: audit_ops_ptr\n   2: [B2.1] (ImplicitCastExpr, LValueToRValue, struct audit_ops *)\n   3: struct audit_ops *ops = audit_ops_ptr;\n   4: ops\n   5: [B2.4] (ImplicitCastExpr, LValueToRValue, struct audit_ops *)\n   T: if [B2.5]\n   Preds (1): B3\n   Succs (2): B1 B0\n\n [B0 (EXIT)]\n   Preds (2): B1 B2\n\n",
+  "diagnostics": "ANALYZE (Syntax): /tmp/tmp_is2e2ij/audit_guard_cases.c audit_outer_only\nANALYZE (Path,  Inline_Regular): /tmp/tmp_is2e2ij/audit_guard_cases.c audit_outer_only\n/tmp/tmp_is2e2ij/audit_guard_cases.c:26:9: warning: Called function pointer is null (null dereference)\n        ({ __auto_type __netdep_fn = (ops->call);\n        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp_is2e2ij/audit_guard_cases.c:27:18: warning: REACHABLE\nif (__netdep_fn) clang_analyzer_warnIfReached(); /* NETDEP_NONNULL */\n                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp_is2e2ij/audit_guard_cases.c:28:6: warning: REACHABLE\nelse clang_analyzer_warnIfReached(); /* NETDEP_NULL */\n     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n3 warnings generated.\n",
+  "verdict": "unguarded"
+}

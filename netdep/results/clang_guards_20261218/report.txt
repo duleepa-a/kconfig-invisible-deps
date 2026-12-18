@@ -1,0 +1,24 @@
+Clang callback guard calibration, 18 December 2026
+
+Container: netdep. Compiler: clang-10. Tool commit: d746d25.
+The four fixture verdicts matched the expectations asserted in the runner.
+The kernel control is the callback in ip_tunnel_encap, an inline helper
+in the sit.c translation unit. On explored paths only the non-null marker
+was reached at include/net/ip_tunnels.h:392. The CFG and probe diagnostics
+are in the JSON; the DOT file presents the uninstrumented function graph.
+The saved .o.cmd, omitted GCC flags, config digest and source digest are
+recorded in the kernel JSON. Clang parsed the source against the existing
+generated headers; the kernel was not rebuilt.
+
+Reproduce in netdep with a new output directory:
+cd /Cozart/research/netdep
+bash tests/run_clang_guard_cases.sh /work/guard_run
+python3 clang_guard_site.py --root /work/cz --unit net/ipv6/sit.c --source include/net/ip_tunnels.h --function ip_tunnel_encap --line 392 --callee 'ops->build_header' --out /work/guard_run/ip_tunnel_encap.json
+python3 guard_cfg_dot.py /work/guard_run/ip_tunnel_encap.json > /work/guard_run/ip_tunnel_encap.dot
+
+Scope: reviewed simple callback expressions, one source line and one function
+per run. A reachable null marker is an analyzer-model result. A non-null-only
+observation is bounded by Clang's path exploration. Neither establishes global
+kernel reachability, concurrency safety or Kconfig separability. Failure to
+parse or observe the site is reported as unclear. Ordinary data reads and
+cross-function guard proofs are outside this prototype.

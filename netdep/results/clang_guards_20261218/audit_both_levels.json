@@ -1,0 +1,15 @@
+{
+  "unit": "/Cozart/research/netdep/tests/audit_guard_cases.c",
+  "function": "audit_both_levels",
+  "callee": "ops->call",
+  "out": "/work/guard_calibration_dec18_final/audit_both_levels.json",
+  "line": 34,
+  "clang": "clang-10",
+  "source": null,
+  "root": null,
+  "source_sha256": "119200b1ae90c4a93c4c96b1349823726286ccb0c07c02561982dfadc48788a3",
+  "clang_version": "clang version 10.0.0-4ubuntu1~18.04.2 \nTarget: x86_64-pc-linux-gnu\nThread model: posix\nInstalledDir: /usr/bin\n",
+  "cfg": "void audit_both_levels()\n [B4 (ENTRY)]\n   Succs (1): B3\n\n [B1]\n   1: ops\n   2: [B1.1] (ImplicitCastExpr, LValueToRValue, struct audit_ops *)\n   3: [B1.2]->call\n   4: [B1.3] (ImplicitCastExpr, LValueToRValue, void (*)(void))\n   5: [B1.4]()\n   Preds (1): B2\n   Succs (1): B0\n\n [B2]\n   1: ops\n   2: [B2.1] (ImplicitCastExpr, LValueToRValue, struct audit_ops *)\n   3: [B2.2]->call\n   4: [B2.3] (ImplicitCastExpr, LValueToRValue, void (*)(void))\n   T: if [B3.5] && [B2.4]\n   Preds (1): B3\n   Succs (2): B1 B0\n\n [B3]\n   1: audit_ops_ptr\n   2: [B3.1] (ImplicitCastExpr, LValueToRValue, struct audit_ops *)\n   3: struct audit_ops *ops = audit_ops_ptr;\n   4: ops\n   5: [B3.4] (ImplicitCastExpr, LValueToRValue, struct audit_ops *)\n   T: [B3.5] && ...\n   Preds (1): B4\n   Succs (2): B2 B0\n\n [B0 (EXIT)]\n   Preds (3): B1 B2 B3\n\n",
+  "diagnostics": "ANALYZE (Syntax): /tmp/tmpb1mfcgrw/audit_guard_cases.c audit_both_levels\nANALYZE (Path,  Inline_Regular): /tmp/tmpb1mfcgrw/audit_guard_cases.c audit_both_levels\n/tmp/tmpb1mfcgrw/audit_guard_cases.c:35:18: warning: REACHABLE\nif (__netdep_fn) clang_analyzer_warnIfReached(); /* NETDEP_NONNULL */\n                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n1 warning generated.\n",
+  "verdict": "guarded_on_explored_paths"
+}
